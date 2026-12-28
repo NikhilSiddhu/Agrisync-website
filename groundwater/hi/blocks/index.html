@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-qOhFsq0QMV2REqNwk5hGH5bZE9SkX6gt6yeyKdYPv+U='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self' https://data.agrisync.tech; worker-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>विकास खंड · AgriSync</title>
+<meta property="og:image" content="https://agrisync.tech/groundwater/static/og.png">
+<meta property="og:title" content="विकास खंड · AgriSync">
+<meta property="og:url" content="https://agrisync.tech/groundwater/hi/blocks/">
+<link rel="canonical" href="https://agrisync.tech/groundwater/hi/blocks/">
+<link rel="alternate" hreflang="en" href="https://agrisync.tech/groundwater/blocks/">
+<link rel="stylesheet" href="/groundwater/static/gw.css">
+<script defer src="/groundwater/static/nav.js"></script>
+<link rel="icon" href="/_ag/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/_ag/fonts/faces.css"><link rel="stylesheet" href="/_ag/family.css"><script defer src="/_ag/family.js"></script></head>
+<body id="ag-page-start" class="page-blocks">
+<a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
+<script>document.documentElement.classList.add("js")</script>
+<header class="nav on-paper">
+  <div class="nav-in">
+    <a class="brand" href="/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4.5 19.5C4.5 10.5 10 5 19.5 4.5c-.5 9.5-6 15-15 15Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4.5 19.5 14 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="20" cy="20" r="1.8" fill="currentColor"/></svg><span>AgriSync</span></a>
+    <a class="ag-site-nojs" href="/#family-h">साइटें</a>
+    <button type="button" class="ag-site" aria-expanded="false" aria-controls="ag-family">
+      <span>भूजल</span>
+      <svg class="ag-site-chev" aria-hidden="true" viewBox="0 0 12 12"><path d="m2.5 4.5 3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div id="ag-family" class="ag-family">
+      <nav aria-label="AgriSync साइटें">
+        <div class="ag-fam-cols">
+          <div class="ag-fam-col">
+  <p class="ag-k">सीज़न</p>
+  <ul>    <li><a class="ag-fam-row" data-site="potato" href="/hi/potato/2026-27/">
+  <span class="ag-fam-name">आलू 2026–27</span>    <span class="ag-fam-blurb">पछेती झुलसा की संभावना और खेत की रीडिंग</span>
+</a></li>    <li><a class="ag-fam-row" data-site="cabbage-2026" href="/hi/cabbage/2026/">
+  <span class="ag-fam-name">पत्तागोभी 2026</span>  <span class="ag-state" data-state="archive">संग्रह</span>  <span class="ag-fam-blurb">पूरा हो चुका सीज़न, जैसा खत्म हुआ</span>
+</a></li>  </ul>
+</div>
+          <div class="ag-fam-col">
+  <p class="ag-k">साइटें</p>
+  <ul>    <li><a class="ag-fam-row" data-site="home" href="/hi/">
+  <span class="ag-fam-name">AgriSync</span>  <span class="ag-fam-blurb">फ़सल के हिसाब से पूरा प्रोजेक्ट</span>
+</a></li>    <li><a class="ag-fam-row" data-site="dash" href="/dashboard/hi/">
+  <span class="ag-fam-name">डैशबोर्ड</span>    <span class="ag-fam-blurb">खेत के स्टेशन की हर रीडिंग</span>
+</a></li>    <li><a class="ag-fam-row" data-site="weather" href="/weather/hi/">
+  <span class="ag-fam-name">मौसम</span>  <span class="ag-state" data-state="beta">बीटा</span>  <span class="ag-fam-blurb">खेत और ज़िले का पूर्वानुमान</span>
+</a></li>    <li><a class="ag-fam-row" data-site="water" href="/groundwater/" aria-current="page">
+  <span class="ag-fam-name">भूजल</span>  <span class="ag-fam-blurb">ज़िले भर में भूजल का स्तर</span>
+</a></li>    <li><a class="ag-fam-row" data-site="greenhouse" href="/greenhouse/">
+  <span class="ag-fam-name">ग्रीनहाउस प्रभाव</span>  <span class="ag-fam-blurb">ग्रीनहाउस प्रभाव कैसे काम करता है</span>
+</a></li>  </ul>
+</div>
+        </div>
+      </nav>
+    </div>
+    <nav class="links" aria-label="यह पेज">      <a href="/groundwater/hi/">हापुड़ का भूजल</a>      <a href="/groundwater/hi/wells/">कुएँ</a>      <a href="/groundwater/hi/method/">तरीका</a>    </nav>
+    <div class="nav-right">
+      <a class="dash-btn" href="/groundwater/hi/tubewell/">नलकूप में बची गहराई</a>      <a class="ag-lang" href="/groundwater/blocks/" lang="en" hreflang="en" aria-label="EN · English">EN</a>      <button type="button" class="menu-btn" id="menu-open" aria-expanded="false" aria-controls="menu" aria-label="मेनू खोलें" data-label-open="मेनू खोलें" data-label-close="मेनू बंद करें">
+        <svg class="i-menu" aria-hidden="true" viewBox="0 0 18 18"><path d="M2 6h14M2 12h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <svg class="i-x" aria-hidden="true" viewBox="0 0 16 16"><path d="m3.5 3.5 9 9m0-9-9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="menu" class="sheet" aria-hidden="true">    <div class="sheet-group">
+      <p class="ag-k">इस पेज पर</p>
+      <nav class="sheet-local" aria-label="इस पेज पर">        <a href="/groundwater/hi/">हापुड़ का भूजल</a>        <a href="/groundwater/hi/wells/">कुएँ</a>        <a href="/groundwater/hi/method/">तरीका</a>      </nav>
+    </div>    <div class="sheet-group">
+      <p class="ag-k">AgriSync</p>
+      <nav class="sheet-family" aria-label="AgriSync साइटें">        <a class="ag-fam-compact" data-site="home" href="/hi/">
+  <span class="ag-fam-name">AgriSync</span>  <span class="ag-fam-blurb">फ़सल के हिसाब से पूरा प्रोजेक्ट</span>
+</a>        <a class="ag-fam-compact" data-site="potato" href="/hi/potato/2026-27/">
+  <span class="ag-fam-name">आलू 2026–27</span>    <span class="ag-fam-blurb">पछेती झुलसा की संभावना और खेत की रीडिंग</span>
+</a>        <a class="ag-fam-compact" data-site="cabbage-2026" href="/hi/cabbage/2026/">
+  <span class="ag-fam-name">पत्तागोभी 2026</span>  <span class="ag-state" data-state="archive">संग्रह</span>  <span class="ag-fam-blurb">पूरा हो चुका सीज़न, जैसा खत्म हुआ</span>
+</a>        <a class="ag-fam-compact" data-site="dash" href="/dashboard/hi/">
+  <span class="ag-fam-name">डैशबोर्ड</span>    <span class="ag-fam-blurb">खेत के स्टेशन की हर रीडिंग</span>
+</a>        <a class="ag-fam-compact" data-site="weather" href="/weather/hi/">
+  <span class="ag-fam-name">मौसम</span>  <span class="ag-state" data-state="beta">बीटा</span>  <span class="ag-fam-blurb">खेत और ज़िले का पूर्वानुमान</span>
+</a>        <a class="ag-fam-compact" data-site="water" href="/groundwater/" aria-current="page">
+  <span class="ag-fam-name">भूजल</span>  <span class="ag-fam-blurb">ज़िले भर में भूजल का स्तर</span>
+</a>        <a class="ag-fam-compact" data-site="greenhouse" href="/greenhouse/">
+  <span class="ag-fam-name">ग्रीनहाउस प्रभाव</span>  <span class="ag-fam-blurb">ग्रीनहाउस प्रभाव कैसे काम करता है</span>
+</a>      </nav>
+    </div>
+    <div class="sheet-actions sheet-group">
+      <a class="sheet-pill" href="/groundwater/hi/tubewell/">नलकूप में बची गहराई</a>    </div>
+  </div>
+</header>
+<main id="main">
+<p class="ag-label"><a href="/groundwater/hi/">पश्चिमी उत्तर प्रदेश</a> <span>आँकड़ों की तारीख़ <time datetime="2026-12-24">24 दिस॰ 2026</time></span></p>
+<h1>विकास खंड</h1>
+<p>सरकारी श्रेणी पूरे खंड में निकाले गए और फिर से जमा हुए पानी की तुलना करती है। इससे किसी एक कुएँ का जलस्तर पता नहीं चलता।</p>
+<h2 id="assessment">सालाना पानी का हिसाब</h2>
+<p>प्रतिशत से पता चलता है कि एक साल में उपलब्ध भूजल का कितना हिस्सा निकाला गया। पानी की मात्रा हेक्टेयर-मीटर में है। डैश का मतलब आँकड़ा उपलब्ध नहीं है।</p><p>* साल 2020 की रिपोर्ट में हापुड़ और सिंभावली का आँकड़ा एक जैसा है। कुल मात्रा में घरेलू उपयोग के कुछ संदिग्ध अनुमान भी हैं। अलग-अलग वर्षों की तुलना करते समय इसका ध्यान रखें।</p>
+<div class="scroll" tabindex="0" role="region" aria-label="सालाना पानी का हिसाब"><table>
+<thead><tr><th scope="col">वर्ष</th><th scope="col">खंड</th>
+<th scope="col">आकलन</th><th scope="col">निकासी का प्रतिशत</th><th scope="col">निकालने योग्य</th><th scope="col">निकासी</th><th scope="col">स्रोत</th></tr></thead>
+<tbody><tr class="num" data-src="CGWB" data-kind="official_estimate" data-date="2025-03-31" data-fp="गढ़ मुक्तेश्वर">
+<td>2025</td><th scope="row">गढ़ मुक्तेश्वर</th><td>संकटपूर्ण</td><td>98.22%</td>
+<td>16254.46</td><td>15964.93</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/2125">CGWB · 264; 294</a></td></tr><tr class="num" data-src="CGWB" data-kind="official_estimate" data-date="2025-03-31" data-fp="धौलाना">
+<td>2025</td><th scope="row">धौलाना</th><td>अर्ध-संकटपूर्ण</td><td>84.73%</td>
+<td>8932.83</td><td>7569.21</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/2125">CGWB · 264; 293</a></td></tr><tr class="num" data-src="CGWB" data-kind="official_estimate" data-date="2025-03-31" data-fp="सिंभावली">
+<td>2025</td><th scope="row">सिंभावली</th><td>संकटपूर्ण</td><td>95.17%</td>
+<td>13141.3</td><td>12506.29</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/2125">CGWB · 264; 294</a></td></tr><tr class="num" data-src="CGWB" data-kind="official_estimate" data-date="2025-03-31" data-fp="हापुड़">
+<td>2025</td><th scope="row">हापुड़</th><td>संकटपूर्ण</td><td>93.49%</td>
+<td>9176.23</td><td>8578.96</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/2125">CGWB · 264; 294</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2024-03-31" data-fp="गढ़ मुक्तेश्वर">
+<td>2024</td><th scope="row">गढ़ मुक्तेश्वर</th><td>संकटपूर्ण</td><td>98.7%</td>
+<td>17399.08</td><td>17172.61</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/1534">CGWB · 293; 326</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2024-03-31" data-fp="धौलाना">
+<td>2024</td><th scope="row">धौलाना</th><td>अर्ध-संकटपूर्ण</td><td>86.76%</td>
+<td>8824.93</td><td>7656.69</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/1534">CGWB · 293; 326</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2024-03-31" data-fp="सिंभावली">
+<td>2024</td><th scope="row">सिंभावली</th><td>संकटपूर्ण</td><td>97.15%</td>
+<td>11544.88</td><td>11216.3</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/1534">CGWB · 293; 326</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2024-03-31" data-fp="हापुड़">
+<td>2024</td><th scope="row">हापुड़</th><td>संकटपूर्ण</td><td>96.98%</td>
+<td>8867.14</td><td>8599.27</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/1534">CGWB · 293; 326</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2023-03-31" data-fp="गढ़ मुक्तेश्वर">
+<td>2023</td><th scope="row">गढ़ मुक्तेश्वर</th><td>अतिदोहित</td><td>104.39%</td>
+<td>16335.03</td><td>17052.61</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/1292">CGWB · 294; 327</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2023-03-31" data-fp="धौलाना">
+<td>2023</td><th scope="row">धौलाना</th><td>अर्ध-संकटपूर्ण</td><td>88.97%</td>
+<td>8375.27</td><td>7451.23</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/1292">CGWB · 294; 327</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2023-03-31" data-fp="सिंभावली">
+<td>2023</td><th scope="row">सिंभावली</th><td>संकटपूर्ण</td><td>96.22%</td>
+<td>11411.23</td><td>10979.94</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/1292">CGWB · 294; 327</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2023-03-31" data-fp="हापुड़">
+<td>2023</td><th scope="row">हापुड़</th><td>संकटपूर्ण</td><td>97.12%</td>
+<td>9834.79</td><td>9551.56</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/1292">CGWB · 294; 327</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2022-03-31" data-fp="गढ़ मुक्तेश्वर">
+<td>2022</td><th scope="row">गढ़ मुक्तेश्वर</th><td>अतिदोहित</td><td>110.13%</td>
+<td>16092.25</td><td>17722.54</td>
+<td><a href="https://upgwd.gov.in/MediaGallery/ER22Eng.pdf">CGWB · 202; 255; 275</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2022-03-31" data-fp="धौलाना">
+<td>2022</td><th scope="row">धौलाना</th><td>अर्ध-संकटपूर्ण</td><td>89.68%</td>
+<td>8584.53</td><td>7698.81</td>
+<td><a href="https://upgwd.gov.in/MediaGallery/ER22Eng.pdf">CGWB · 202; 255; 275</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2022-03-31" data-fp="सिंभावली">
+<td>2022</td><th scope="row">सिंभावली</th><td>संकटपूर्ण</td><td>94.92%</td>
+<td>11944.03</td><td>11337.52</td>
+<td><a href="https://upgwd.gov.in/MediaGallery/ER22Eng.pdf">CGWB · 202; 255; 275</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2022-03-31" data-fp="हापुड़">
+<td>2022</td><th scope="row">हापुड़</th><td>संकटपूर्ण</td><td>94.75%</td>
+<td>7070.93</td><td>6699.45</td>
+<td><a href="https://upgwd.gov.in/MediaGallery/ER22Eng.pdf">CGWB · 202; 255; 275</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2020-03-31" data-fp="गढ़ मुक्तेश्वर">
+<td>2020</td><th scope="row">गढ़ मुक्तेश्वर</th><td>अतिदोहित</td><td>—</td>
+<td>—</td><td>—</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686115196211680191file.pdf">CGWB · 160</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2020-03-31" data-fp="धौलाना">
+<td>2020</td><th scope="row">धौलाना</th><td>अर्ध-संकटपूर्ण</td><td>—</td>
+<td>—</td><td>—</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686115196211680191file.pdf">CGWB · 160</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2020-03-31" data-fp="सिंभावली">
+<td>2020</td><th scope="row">सिंभावली</th><td>संकटपूर्ण</td><td>96.87% *</td>
+<td>—</td><td>—</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf">CGWB · 390</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2020-03-31" data-fp="हापुड़">
+<td>2020</td><th scope="row">हापुड़</th><td>संकटपूर्ण</td><td>96.87% *</td>
+<td>—</td><td>—</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf">CGWB · 390</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2017-03-31" data-fp="गढ़ मुक्तेश्वर">
+<td>2017</td><th scope="row">गढ़ मुक्तेश्वर</th><td>अतिदोहित</td><td>—</td>
+<td>—</td><td>—</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686056081379723679file.pdf">CGWB · 107</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2017-03-31" data-fp="धौलाना">
+<td>2017</td><th scope="row">धौलाना</th><td>अर्ध-संकटपूर्ण</td><td>—</td>
+<td>—</td><td>—</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686056081379723679file.pdf">CGWB · 107</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2017-03-31" data-fp="सिंभावली">
+<td>2017</td><th scope="row">सिंभावली</th><td>अतिदोहित</td><td>102.44%</td>
+<td>—</td><td>—</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf">CGWB · 390</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2017-03-31" data-fp="हापुड़">
+<td>2017</td><th scope="row">हापुड़</th><td>अतिदोहित</td><td>112.42%</td>
+<td>—</td><td>—</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf">CGWB · 390</a></td></tr></tbody></table></div>
+<details><summary>सात ज़िलों का आकलन</summary><div class="scroll" tabindex="0" role="region" aria-label="सात ज़िलों का आकलन"><table>
+<thead><tr><th scope="col">वर्ष</th><th scope="col">ज़िला</th>
+<th scope="col">निकासी का प्रतिशत</th><th scope="col">निकालने योग्य</th><th scope="col">निकासी</th><th scope="col">स्रोत</th></tr></thead>
+<tbody><tr class="num" data-src="CGWB" data-kind="official_estimate" data-date="2025-03-31" data-fp="अमरोहा">
+<td>2025</td><th scope="row">अमरोहा</th><td>93.08%</td>
+<td>49625.42</td><td>46188.96</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/1741">CGWB · 199</a></td></tr><tr class="num" data-src="CGWB" data-kind="official_estimate" data-date="2025-03-31" data-fp="गाज़ियाबाद">
+<td>2025</td><th scope="row">गाज़ियाबाद</th><td>123.75%</td>
+<td>37947.69</td><td>46960.59</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/1741">CGWB · 199</a></td></tr><tr class="num" data-src="CGWB" data-kind="official_estimate" data-date="2025-03-31" data-fp="गौतम बुद्ध नगर">
+<td>2025</td><th scope="row">गौतम बुद्ध नगर</th><td>105.21%</td>
+<td>46373.89</td><td>48788.68</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/1741">CGWB · 199</a></td></tr><tr class="num" data-src="CGWB" data-kind="official_estimate" data-date="2025-03-31" data-fp="बागपत">
+<td>2025</td><th scope="row">बागपत</th><td>95.91%</td>
+<td>32081.15</td><td>30768.84</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/1741">CGWB · 199</a></td></tr><tr class="num" data-src="CGWB" data-kind="official_estimate" data-date="2025-03-31" data-fp="बुलंदशहर">
+<td>2025</td><th scope="row">बुलंदशहर</th><td>93.14%</td>
+<td>147761.22</td><td>137622.32</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/1741">CGWB · 199</a></td></tr><tr class="num" data-src="CGWB" data-kind="official_estimate" data-date="2025-03-31" data-fp="मेरठ">
+<td>2025</td><th scope="row">मेरठ</th><td>78.89%</td>
+<td>80421.9</td><td>63441.9</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/1741">CGWB · 200</a></td></tr><tr class="num" data-src="CGWB" data-kind="official_estimate" data-date="2025-03-31" data-fp="हापुड़">
+<td>2025</td><th scope="row">हापुड़</th><td>93.93%</td>
+<td>47504.82</td><td>44619.39</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/download/1741">CGWB · 199</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2024-03-31" data-fp="अमरोहा">
+<td>2024</td><th scope="row">अमरोहा</th><td>95.89%</td>
+<td>50307.38</td><td>48240.68</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17387543101433268167file.pdf">CGWB · 195</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2024-03-31" data-fp="गाज़ियाबाद">
+<td>2024</td><th scope="row">गाज़ियाबाद</th><td>124.04%</td>
+<td>38539.92</td><td>47805.78</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17387543101433268167file.pdf">CGWB · 195</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2024-03-31" data-fp="गौतम बुद्ध नगर">
+<td>2024</td><th scope="row">गौतम बुद्ध नगर</th><td>107.06%</td>
+<td>44663.98</td><td>47817.71</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17387543101433268167file.pdf">CGWB · 195</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2024-03-31" data-fp="बागपत">
+<td>2024</td><th scope="row">बागपत</th><td>95.94%</td>
+<td>32735.71</td><td>31407.67</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17387543101433268167file.pdf">CGWB · 195</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2024-03-31" data-fp="बुलंदशहर">
+<td>2024</td><th scope="row">बुलंदशहर</th><td>94.98%</td>
+<td>145393.42</td><td>138101.49</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17387543101433268167file.pdf">CGWB · 195</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2024-03-31" data-fp="मेरठ">
+<td>2024</td><th scope="row">मेरठ</th><td>76.92%</td>
+<td>77691.2</td><td>59761.67</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17387543101433268167file.pdf">CGWB · 196</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2024-03-31" data-fp="हापुड़">
+<td>2024</td><th scope="row">हापुड़</th><td>95.73%</td>
+<td>46636.03</td><td>44644.87</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17387543101433268167file.pdf">CGWB · 195</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2023-03-31" data-fp="अमरोहा">
+<td>2023</td><th scope="row">अमरोहा</th><td>91.75%</td>
+<td>73366.5</td><td>67310.1</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17056512151889452705file.pdf">CGWB · 191</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2023-03-31" data-fp="गाज़ियाबाद">
+<td>2023</td><th scope="row">गाज़ियाबाद</th><td>123.15%</td>
+<td>37507.76</td><td>46191.34</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17056512151889452705file.pdf">CGWB · 191</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2023-03-31" data-fp="गौतम बुद्ध नगर">
+<td>2023</td><th scope="row">गौतम बुद्ध नगर</th><td>104.79%</td>
+<td>47178.39</td><td>49440.49</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17056512151889452705file.pdf">CGWB · 191</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2023-03-31" data-fp="बागपत">
+<td>2023</td><th scope="row">बागपत</th><td>97.12%</td>
+<td>33550.58</td><td>32585.21</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17056512151889452705file.pdf">CGWB · 191</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2023-03-31" data-fp="बुलंदशहर">
+<td>2023</td><th scope="row">बुलंदशहर</th><td>95.56%</td>
+<td>145062.77</td><td>138628.73</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17056512151889452705file.pdf">CGWB · 191</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2023-03-31" data-fp="मेरठ">
+<td>2023</td><th scope="row">मेरठ</th><td>77.27%</td>
+<td>75403.27</td><td>58262.16</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17056512151889452705file.pdf">CGWB · 192</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2023-03-31" data-fp="हापुड़">
+<td>2023</td><th scope="row">हापुड़</th><td>98.0%</td>
+<td>45956.32</td><td>45035.34</td>
+<td><a href="https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17056512151889452705file.pdf">CGWB · 191</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2022-03-31" data-fp="अमरोहा">
+<td>2022</td><th scope="row">अमरोहा</th><td>93.93%</td>
+<td>50455.1</td><td>47390.04</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686215995950835934file.pdf">CGWB · 154</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2022-03-31" data-fp="गाज़ियाबाद">
+<td>2022</td><th scope="row">गाज़ियाबाद</th><td>122.75%</td>
+<td>37874.88</td><td>46490.4</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686215995950835934file.pdf">CGWB · 154</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2022-03-31" data-fp="गौतम बुद्ध नगर">
+<td>2022</td><th scope="row">गौतम बुद्ध नगर</th><td>103.72%</td>
+<td>47661.1</td><td>49434.12</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686215995950835934file.pdf">CGWB · 154</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2022-03-31" data-fp="बागपत">
+<td>2022</td><th scope="row">बागपत</th><td>103.29%</td>
+<td>33433.21</td><td>34533.64</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686215995950835934file.pdf">CGWB · 154</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2022-03-31" data-fp="बुलंदशहर">
+<td>2022</td><th scope="row">बुलंदशहर</th><td>96.31%</td>
+<td>144590.97</td><td>139261.6</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686215995950835934file.pdf">CGWB · 154</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2022-03-31" data-fp="मेरठ">
+<td>2022</td><th scope="row">मेरठ</th><td>76.82%</td>
+<td>76990.66</td><td>59145.36</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686215995950835934file.pdf">CGWB · 155</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2022-03-31" data-fp="हापुड़">
+<td>2022</td><th scope="row">हापुड़</th><td>99.47%</td>
+<td>43691.74</td><td>43458.32</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686215995950835934file.pdf">CGWB · 154</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2020-03-31" data-fp="अमरोहा">
+<td>2020</td><th scope="row">अमरोहा</th><td>96.4%</td>
+<td>50821.88</td><td>48990.55</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf">CGWB · 139</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2020-03-31" data-fp="गाज़ियाबाद">
+<td>2020</td><th scope="row">गाज़ियाबाद</th><td>113.97%</td>
+<td>39537.27</td><td>45062.54</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf">CGWB · 139</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2020-03-31" data-fp="गौतम बुद्ध नगर">
+<td>2020</td><th scope="row">गौतम बुद्ध नगर</th><td>101.52%</td>
+<td>61235.19</td><td>62164.81</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf">CGWB · 139</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2020-03-31" data-fp="बागपत">
+<td>2020</td><th scope="row">बागपत</th><td>97.9%</td>
+<td>35906.31</td><td>35151.61</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf">CGWB · 139</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2020-03-31" data-fp="बुलंदशहर">
+<td>2020</td><th scope="row">बुलंदशहर</th><td>91.38%</td>
+<td>151760.0</td><td>138676.25</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf">CGWB · 139</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2020-03-31" data-fp="मेरठ">
+<td>2020</td><th scope="row">मेरठ</th><td>77.69%</td>
+<td>79096.17</td><td>61453.22</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf">CGWB · 140</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2020-03-31" data-fp="हापुड़">
+<td>2020</td><th scope="row">हापुड़</th><td>100.18%</td>
+<td>49239.51</td><td>49330.07</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf">CGWB · 139</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2017-03-31" data-fp="अमरोहा">
+<td>2017</td><th scope="row">अमरोहा</th><td>104.58%</td>
+<td>47037.04</td><td>49189.05</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1687259373143689384file.pdf">CGWB · 110</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2017-03-31" data-fp="गाज़ियाबाद">
+<td>2017</td><th scope="row">गाज़ियाबाद</th><td>128.36%</td>
+<td>37028.97</td><td>47530.76</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1687259373143689384file.pdf">CGWB · 110</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2017-03-31" data-fp="गौतम बुद्ध नगर">
+<td>2017</td><th scope="row">गौतम बुद्ध नगर</th><td>109.66%</td>
+<td>60546.55</td><td>66395.26</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1687259373143689384file.pdf">CGWB · 110</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2017-03-31" data-fp="बागपत">
+<td>2017</td><th scope="row">बागपत</th><td>92.84%</td>
+<td>37773.55</td><td>35067.77</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1687259373143689384file.pdf">CGWB · 110</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2017-03-31" data-fp="बुलंदशहर">
+<td>2017</td><th scope="row">बुलंदशहर</th><td>89.48%</td>
+<td>158312.47</td><td>141664.36</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1687259373143689384file.pdf">CGWB · 110</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2017-03-31" data-fp="मेरठ">
+<td>2017</td><th scope="row">मेरठ</th><td>84.01%</td>
+<td>71928.34</td><td>60428.57</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1687259373143689384file.pdf">CGWB · 111</a></td></tr><tr class="num earlier" data-src="CGWB" data-kind="official_estimate" data-date="2017-03-31" data-fp="हापुड़">
+<td>2017</td><th scope="row">हापुड़</th><td>107.34%</td>
+<td>45780.67</td><td>49141.16</td>
+<td><a href="http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1687259373143689384file.pdf">CGWB · 110</a></td></tr></tbody></table></div>
+</details><h2 class="browse">आँकड़े समझें</h2><nav class="list" aria-label="आँकड़े समझें"><a href="/groundwater/hi/">हापुड़ का भूजल</a><a href="/groundwater/hi/wells/">कुएँ</a><a href="/groundwater/hi/region/">क्षेत्र में जमा पानी</a><a href="/groundwater/hi/rain/">मानसून की बारिश</a><a href="/groundwater/hi/tubewell/">नलकूप में बची गहराई</a><a href="/groundwater/hi/crops/">फ़सल और पानी</a><a href="/groundwater/hi/questions/">सवाल</a><a href="/groundwater/hi/method/">तरीका</a><a href="/groundwater/hi/changelog/">बदलाव</a></nav>
+<footer><a href="mailto:hello@agrisync.tech?subject=Groundwater">कोई ग़लती दिखी?</a>
+<p>इस पेज का संदर्भ · AgriSync, विकास खंड, 2026-12-24 · <a href="/groundwater/hi/blocks/">agrisync.tech/groundwater/hi/blocks/</a></p></footer>
+</main><footer class="ag-foot night">
+  <div class="ag-foot-wrap">
+    <p class="ag-foot-line">एक व्यक्ति ने बनाया, हापुड़, पश्चिमी उत्तर प्रदेश में एक परिवार के खेत से</p>
+    <nav class="ag-foot-groups" aria-label="सभी AgriSync साइटें">      <div class="ag-foot-col">
+        <p class="ag-k">सीज़न</p>
+        <ul>          <li><a data-site="potato" href="/hi/potato/2026-27/">आलू 2026–27</a></li>          <li><a data-site="cabbage-2026" href="/hi/cabbage/2026/">पत्तागोभी 2026</a></li>        </ul>
+      </div>      <div class="ag-foot-col">
+        <p class="ag-k">साइटें</p>
+        <ul>          <li><a data-site="home" href="/hi/">AgriSync</a></li>          <li><a data-site="dash" href="/dashboard/hi/">डैशबोर्ड</a></li>          <li><a data-site="weather" href="/weather/hi/">मौसम</a></li>          <li><a data-site="water" href="/groundwater/" aria-current="page">भूजल</a></li>          <li><a data-site="greenhouse" href="/greenhouse/">ग्रीनहाउस प्रभाव</a></li>        </ul>
+      </div>    </nav>
+    <p class="ag-foot-ver">© 2026 AgriSync<a class="ag-return" href="#ag-page-start">ऊपर जाएँ <span aria-hidden="true">↑</span></a></p>
+    <p class="ag-wordmark" aria-hidden="true">AgriSync</p>
+  </div>
+</footer></body>
+</html>

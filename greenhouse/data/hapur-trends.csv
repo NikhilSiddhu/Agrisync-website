@@ -1,0 +1,4 @@
+measure,years,n_years,slope_c_per_decade,standard_error_c_per_decade,source
+annual_mean,1951-2024,74,0.027,0.022,"IMD grid, Srivastava et al. (2009)"
+annual_tmax,1951-2024,74,-0.045,0.028,"IMD grid, Srivastava et al. (2009)"
+annual_tmin,1951-2024,74,0.099,0.023,"IMD grid, Srivastava et al. (2009)"

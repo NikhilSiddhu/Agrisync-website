@@ -1,0 +1,137 @@
+/* AgriSync design system 1.0.0 : tokens (design-system-spec section 3).
+   Core tokens carry the --ag- prefix. The short names below stay as aliases for one major version. */
+:root {
+  /* Colour */
+  --ag-paper: #f4f2ec;
+  --ag-paper-2: #ebe8df;
+  --ag-paper-3: #e2dfd4;
+  --ag-card: #fbfaf6;
+  --ag-ink: #0e1b12;
+  --ag-ink-2: #3c4a40;
+  --ag-ink-3: #5f6a60;
+  --ag-rule: rgba(14, 27, 18, .14);
+  --ag-rule-2: rgba(14, 27, 18, .08);
+  --ag-leaf: #3f5e39;
+  --ag-night: #0b160f;
+  --ag-on-night: #f1efe7;
+  --ag-on-night-2: rgba(241, 239, 231, .68);
+  --ag-on-night-3: rgba(241, 239, 231, .42);
+  --ag-night-rule: rgba(241, 239, 231, .16);
+  --ag-sprout: #c3dc9c;
+  --ag-water: #2f5f86;
+  --ag-water-2: #5b86a8;
+
+  /* Levels: fills are for graphics (3:1), text inks are for words (4.5:1). Never colour alone. */
+  --ag-low: #4a8a6a;
+  --ag-mid: #a8761c;
+  --ag-high: #7e3218;
+  --ag-low-text: #3f6b33;
+  --ag-mid-text: #85600f;  /* spec said #8a6414: 4.38:1 on paper-2, fails AA. This is 4.66. */
+  --ag-high-text: #7e3218;
+  --ag-low-n: #9cc487;   /* night variants: footer only */
+  --ag-mid-n: #e2b660;
+  --ag-high-n: #ee8d63;
+
+  /* Diverging anomaly scale, water to rust (m = minus, p = plus). Fills only, never thin lines. */
+  --ag-div-m3: #24506f;
+  --ag-div-m2: #4a7ea3;
+  --ag-div-m1: #9fbbd0;
+  --ag-div-0: #e2dfd4;
+  --ag-div-p1: #d9a98a;
+  --ag-div-p2: #b5653f;
+  --ag-div-p3: #7e3218;
+
+  /* Type families */
+  --ag-display: "Instrument Serif", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --ag-sans: "Instrument Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --ag-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --ag-sans-hi: "Noto Sans Devanagari", "Instrument Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --ag-display-hi: "Tiro Devanagari Hindi", "Instrument Serif", "Iowan Old Style", Georgia, serif;
+
+  /* Type scale */
+  --ag-fs-hero: clamp(56px, 9vw, 148px);
+  --ag-fs-h2: clamp(38px, 6.2vw, 92px);
+  --ag-fs-h3: 19px;
+  --ag-fs-body: 16px;
+  --ag-fs-small: 14px;
+  --ag-fs-label: 12px;
+  --ag-fs-big-number: clamp(96px, 16vw, 200px);
+
+  /* Space */
+  --ag-s-1: 4px;
+  --ag-s-2: 8px;
+  --ag-s-3: 12px;
+  --ag-s-4: 16px;
+  --ag-s-5: 24px;
+  --ag-s-6: 32px;
+  --ag-s-7: 48px;
+  --ag-s-8: 72px;
+  --ag-s-9: 112px;
+  --ag-section-pad: clamp(72px, 10vw, 148px);
+
+  /* Shape and depth */
+  --ag-r-tip: 10px;
+  --ag-r-pop: 12px;
+  --ag-r-card: 16px;
+  --ag-r-sheet: 24px;
+  --ag-r-film: 28px;
+  --ag-r-pill: 999px;
+  --ag-sh-card: 0 1px 2px rgba(14, 27, 18, .06), 0 8px 24px rgba(14, 27, 18, .06);
+  --ag-sh-pop: 0 8px 24px rgba(14, 27, 18, .12);
+  --ag-sh-menu: 0 24px 60px -24px rgba(14, 27, 18, .45);
+
+  /* Layout. Breakpoints (560 / 720 / 1100 / 1440) cannot be tokens: media queries cannot read variables. */
+  --ag-wide: 1240px;
+  --ag-gutter: max(clamp(16px, 4.2vw, 56px), env(safe-area-inset-left, 0px));
+  --ag-gutter-r: max(clamp(16px, 4.2vw, 56px), env(safe-area-inset-right, 0px));
+
+  /* Motion: the only easings and durations anywhere. */
+  --ag-ease: cubic-bezier(.22,1,.36,1);        /* content: accordions, reveals, hovers, popovers */
+  --ag-ease-sheet: cubic-bezier(.32,.72,0,1);  /* surfaces: sheets, dialogs, drawers, menus */
+  --ag-t-fast: .2s;     /* hover, press */
+  --ag-t-mid: .35s;     /* accordions, menus, tooltips, popovers */
+  --ag-t-sheet: .5s;    /* sheets, dialogs, drawers opening */
+  --ag-t-close: .38s;   /* sheets, dialogs, drawers closing */
+  --ag-t-reveal: .8s;   /* a section rising into view */
+
+  color-scheme: light;
+
+  /* Aliases: the old short names, kept for one major version. */
+  --paper: var(--ag-paper);
+  --paper-2: var(--ag-paper-2);
+  --paper-3: var(--ag-paper-3);
+  --card: var(--ag-card);
+  --ink: var(--ag-ink);
+  --ink-2: var(--ag-ink-2);
+  --ink-3: var(--ag-ink-3);
+  --rule: var(--ag-rule);
+  --rule-2: var(--ag-rule-2);
+  --leaf: var(--ag-leaf);
+  --night: var(--ag-night);
+  --on-night: var(--ag-on-night);
+  --on-night-2: var(--ag-on-night-2);
+  --on-night-3: var(--ag-on-night-3);
+  --night-rule: var(--ag-night-rule);
+  --sprout: var(--ag-sprout);
+  --water: var(--ag-water);
+  --water-2: var(--ag-water-2);
+  --low: var(--ag-low);
+  --mid: var(--ag-mid);
+  --high: var(--ag-high);
+  --low-n: var(--ag-low-n);
+  --mid-n: var(--ag-mid-n);
+  --high-n: var(--ag-high-n);
+  --display: var(--ag-display);
+  --sans: var(--ag-sans);
+  --mono: var(--ag-mono);
+  --gutter: var(--ag-gutter);
+  --gutter-r: var(--ag-gutter-r);
+  --wide: var(--ag-wide);
+  --ease: var(--ag-ease);
+  --ease-sheet: var(--ag-ease-sheet);
+  --t-fast: var(--ag-t-fast);
+  --t-mid: var(--ag-t-mid);
+  --t-sheet: var(--ag-t-sheet);
+  --t-close: var(--ag-t-close);
+  --t-reveal: var(--ag-t-reveal);
+}

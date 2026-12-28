@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-KNH61EZ4Wh7jLXBelVEOichLDcbTXK086Ca/U2lc5+k=' 'sha256-qOhFsq0QMV2REqNwk5hGH5bZE9SkX6gt6yeyKdYPv+U='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self' https://data.agrisync.tech; worker-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>आज आलू में ख़तरा · AgriSync</title>
+<meta name="description" content="आलू के किसानों के लिए खेत की ख़बर और संस्थाओं के लिए आज़माइश की जानकारी।">
+<link rel="canonical" href="https://agrisync.tech/hi/use/farmers/today/">
+<link rel="alternate" hreflang="en" href="https://agrisync.tech/use/farmers/today/">
+<link rel="alternate" hreflang="hi" href="https://agrisync.tech/hi/use/farmers/today/">
+<link rel="alternate" hreflang="x-default" href="https://agrisync.tech/use/farmers/today/">
+<meta property="og:url" content="https://agrisync.tech/hi/use/farmers/today/">
+<meta property="og:title" content="आज आलू में ख़तरा · AgriSync">
+<meta property="og:description" content="आलू के किसानों के लिए खेत की ख़बर और संस्थाओं के लिए आज़माइश की जानकारी।">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AgriSync">
+<meta property="og:image" content="https://agrisync.tech/og/use-farmers-today.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AgriSync: आज आलू में ख़तरा">
+<meta name="twitter:card" content="summary_large_image">
+
+
+
+<style>/* AgriSync design system 1.0.0 : tokens (design-system-spec section 3).
+   Core tokens carry the --ag- prefix. The short names below stay as aliases for one major version. */
+:root {
+  /* Colour */
+  --ag-paper: #f4f2ec;
+  --ag-paper-2: #ebe8df;
+  --ag-paper-3: #e2dfd4;
+  --ag-card: #fbfaf6;
+  --ag-ink: #0e1b12;
+  --ag-ink-2: #3c4a40;
+  --ag-ink-3: #5f6a60;
+  --ag-rule: rgba(14, 27, 18, .14);
+  --ag-rule-2: rgba(14, 27, 18, .08);
+  --ag-leaf: #3f5e39;
+  --ag-night: #0b160f;
+  --ag-on-night: #f1efe7;
+  --ag-on-night-2: rgba(241, 239, 231, .68);
+  --ag-on-night-3: rgba(241, 239, 231, .42);
+  --ag-night-rule: rgba(241, 239, 231, .16);
+  --ag-sprout: #c3dc9c;
+  --ag-water: #2f5f86;
+  --ag-water-2: #5b86a8;
+
+  /* Levels: fills are for graphics (3:1), text inks are for words (4.5:1). Never colour alone. */
+  --ag-low: #4a8a6a;
+  --ag-mid: #a8761c;
+  --ag-high: #7e3218;
+  --ag-low-text: #3f6b33;
+  --ag-mid-text: #85600f;  /* spec said #8a6414: 4.38:1 on paper-2, fails AA. This is 4.66. */
+  --ag-high-text: #7e3218;
+  --ag-low-n: #9cc487;   /* night variants: footer only */
+  --ag-mid-n: #e2b660;
+  --ag-high-n: #ee8d63;
+
+  /* Diverging anomaly scale, water to rust (m = minus, p = plus). Fills only, never thin lines. */
+  --ag-div-m3: #24506f;
+  --ag-div-m2: #4a7ea3;
+  --ag-div-m1: #9fbbd0;
+  --ag-div-0: #e2dfd4;
+  --ag-div-p1: #d9a98a;
+  --ag-div-p2: #b5653f;
+  --ag-div-p3: #7e3218;
+
+  /* Type families */
+  --ag-display: "Instrument Serif", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --ag-sans: "Instrument Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --ag-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --ag-sans-hi: "Noto Sans Devanagari", "Instrument Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --ag-display-hi: "Tiro Devanagari Hindi", "Instrument Serif", "Iowan Old Style", Georgia, serif;
+
+  /* Type scale */
+  --ag-fs-hero: clamp(56px, 9vw, 148px);
+  --ag-fs-h2: clamp(38px, 6.2vw, 92px);
+  --ag-fs-h3: 19px;
+  --ag-fs-body: 16px;
+  --ag-fs-small: 14px;
+  --ag-fs-label: 12px;
+  --ag-fs-big-number: clamp(96px, 16vw, 200px);
+
+  /* Space */
+  --ag-s-1: 4px;
+  --ag-s-2: 8px;
+  --ag-s-3: 12px;
+  --ag-s-4: 16px;
+  --ag-s-5: 24px;
+  --ag-s-6: 32px;
+  --ag-s-7: 48px;
+  --ag-s-8: 72px;
+  --ag-s-9: 112px;
+  --ag-section-pad: clamp(72px, 10vw, 148px);
+
+  /* Shape and depth */
+  --ag-r-tip: 10px;
+  --ag-r-pop: 12px;
+  --ag-r-card: 16px;
+  --ag-r-sheet: 24px;
+  --ag-r-film: 28px;
+  --ag-r-pill: 999px;
+  --ag-sh-card: 0 1px 2px rgba(14, 27, 18, .06), 0 8px 24px rgba(14, 27, 18, .06);
+  --ag-sh-pop: 0 8px 24px rgba(14, 27, 18, .12);
+  --ag-sh-menu: 0 24px 60px -24px rgba(14, 27, 18, .45);
+
+  /* Layout. Breakpoints (560 / 720 / 1100 / 1440) cannot be tokens: media queries cannot read variables. */
+  --ag-wide: 1240px;
+  --ag-gutter: max(clamp(16px, 4.2vw, 56px), env(safe-area-inset-left, 0px));
+  --ag-gutter-r: max(clamp(16px, 4.2vw, 56px), env(safe-area-inset-right, 0px));
+
+  /* Motion: the only easings and durations anywhere. */
+  --ag-ease: cubic-bezier(.22,1,.36,1);        /* content: accordions, reveals, hovers, popovers */
+  --ag-ease-sheet: cubic-bezier(.32,.72,0,1);  /* surfaces: sheets, dialogs, drawers, menus */
+  --ag-t-fast: .2s;     /* hover, press */
+  --ag-t-mid: .35s;     /* accordions, menus, tooltips, popovers */
+  --ag-t-sheet: .5s;    /* sheets, dialogs, drawers opening */
+  --ag-t-close: .38s;   /* sheets, dialogs, drawers closing */
+  --ag-t-reveal: .8s;   /* a section rising into view */
+
+  color-scheme: light;
+
+  /* Aliases: the old short names, kept for one major version. */
+  --paper: var(--ag-paper);
+  --paper-2: var(--ag-paper-2);
+  --paper-3: var(--ag-paper-3);
+  --card: var(--ag-card);
+  --ink: var(--ag-ink);
+  --ink-2: var(--ag-ink-2);
+  --ink-3: var(--ag-ink-3);
+  --rule: var(--ag-rule);
+  --rule-2: var(--ag-rule-2);
+  --leaf: var(--ag-leaf);
+  --night: var(--ag-night);
+  --on-night: var(--ag-on-night);
+  --on-night-2: var(--ag-on-night-2);
+  --on-night-3: var(--ag-on-night-3);
+  --night-rule: var(--ag-night-rule);
+  --sprout: var(--ag-sprout);
+  --water: var(--ag-water);
+  --water-2: var(--ag-water-2);
+  --low: var(--ag-low);
+  --mid: var(--ag-mid);
+  --high: var(--ag-high);
+  --low-n: var(--ag-low-n);
+  --mid-n: var(--ag-mid-n);
+  --high-n: var(--ag-high-n);
+  --display: var(--ag-display);
+  --sans: var(--ag-sans);
+  --mono: var(--ag-mono);
+  --gutter: var(--ag-gutter);
+  --gutter-r: var(--ag-gutter-r);
+  --wide: var(--ag-wide);
+  --ease: var(--ag-ease);
+  --ease-sheet: var(--ag-ease-sheet);
+  --t-fast: var(--ag-t-fast);
+  --t-mid: var(--ag-t-mid);
+  --t-sheet: var(--ag-t-sheet);
+  --t-close: var(--ag-t-close);
+  --t-reveal: var(--ag-t-reveal);
+}
+
+/* AgriSync design system 1.0.0 : base (type, focus, motion, Hindi). Needs tokens.css first. */
+html {
+  scroll-padding-top: 84px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--ag-paper);
+  color: var(--ag-ink);
+  font-family: var(--ag-sans);
+  font-size: var(--ag-fs-body);
+  line-height: 1.55;
+}
+
+/* Headings: condensed caps in sans, the second half of a heading in display italic. */
+h1, h2, h3 { margin: 0; font-family: var(--ag-sans); font-weight: 600; font-stretch: 78%; text-transform: uppercase; }
+h1 { font-size: var(--ag-fs-hero); line-height: .95; }
+h2 { font-size: var(--ag-fs-h2); line-height: 1; }
+h3 { font-size: var(--ag-fs-h3); line-height: 1.2; }
+h1 em, h2 em, h3 em { font-family: var(--ag-display); font-style: italic; font-weight: 400; font-stretch: 100%; text-transform: none; }
+small, .ag-small { font-size: var(--ag-fs-small); }
+
+/* Labels: mono, uppercase, tracked, never under 12 px. */
+.ag-label { font-family: var(--ag-mono); font-size: var(--ag-fs-label); letter-spacing: .12em; text-transform: uppercase; }
+
+/* Every number is tabular. */
+.num { font-variant-numeric: tabular-nums; }
+
+:focus-visible { outline: 2px solid var(--ag-leaf); outline-offset: 2px; }
+/* On night surfaces the leaf ring is only ~2.5:1; sprout is above 3:1 there. */
+.night :focus-visible, .ag-foot :focus-visible { outline-color: var(--ag-sprout); }
+
+/* Hindi: no caps, no tracking (it breaks the headstroke), taller lines; weight replaces condensed caps. */
+:lang(hi) {
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.65;
+  font-family: var(--ag-sans-hi);
+}
+:lang(hi) h1, :lang(hi) h2, :lang(hi) h3 { font-stretch: 100%; line-height: 1.3; }
+:lang(hi) em, :lang(hi) .ag-display { font-family: var(--ag-display-hi); }
+
+/* Reduced motion: nothing moves, changes are opacity only. */
+@media (prefers-reduced-motion: reduce) {
+  :root { --ag-t-fast: .01ms; --ag-t-mid: .01ms; --ag-t-sheet: .01ms; --ag-t-close: .01ms; --ag-t-reveal: .01ms; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
+
+/* AgriSync design system 1.0.0 : nav, family panel, phone menu, footer (design-system-spec section 2).
+   Needs tokens.css and base.css first. Markup comes from nav.html.j2; behaviour from nav.js.
+   Motion uses only the tokens. The existing nav class names (.nav .brand .links .sheet .menu-btn) are kept. */
+
+.skip {
+  position: absolute; left: 12px; top: -64px; z-index: 80; padding: 12px 18px; border-radius: var(--ag-r-pill);
+  background: var(--ag-ink); color: var(--ag-paper); font: 600 14px/1 var(--ag-sans); text-decoration: none;
+}
+.skip:focus { top: calc(env(safe-area-inset-top, 0px) + 12px); }
+
+.nav {
+  position: fixed; z-index: 50; left: 0; right: 0; top: env(safe-area-inset-top, 0px);
+  padding: 12px max(12px, env(safe-area-inset-right, 0px)) 0 max(12px, env(safe-area-inset-left, 0px));
+  pointer-events: none;
+}
+.nav-in {
+  position: relative; pointer-events: auto; max-width: var(--ag-wide); margin: 0 auto; display: flex; align-items: center; gap: 16px;
+  min-height: 56px; padding: 6px 6px 6px 18px; border-radius: var(--ag-r-pill);
+  background: rgba(11, 22, 15, .42); color: var(--ag-on-night);
+  border: 1px solid rgba(241, 239, 231, .14);
+  -webkit-backdrop-filter: blur(18px) saturate(140%); backdrop-filter: blur(18px) saturate(140%);
+  transition: background-color var(--ag-t-mid) var(--ag-ease), color var(--ag-t-mid) var(--ag-ease), border-color var(--ag-t-mid) var(--ag-ease), box-shadow var(--ag-t-mid) var(--ag-ease);
+}
+.nav.on-paper .nav-in {
+  background: rgba(244, 242, 236, .82); color: var(--ag-ink); border-color: var(--ag-rule);
+  box-shadow: 0 10px 30px -18px rgba(14, 27, 18, .35);
+}
+/* Over a full-bleed film hero: clear glass, light ink. Only pages with a film hero use it. */
+.nav.on-film .nav-in {
+  background: rgba(11, 22, 15, 0); border-color: rgba(244, 242, 236, 0); box-shadow: none; color: var(--ag-on-night);
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+}
+/* Clear glass sits on dark film, so its own controls take the night focus ring. */
+.nav.on-film .brand:focus-visible, .nav.on-film .links a:focus-visible, .nav.on-film .ag-site:focus-visible,
+.nav.on-film .ag-site-nojs:focus-visible, .nav.on-film .nav-right > :focus-visible { outline-color: var(--ag-sprout); }
+
+.brand { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; flex: none; color: inherit; }
+.brand svg { width: 22px; height: 22px; }
+.brand span { font: 400 23px/1 var(--ag-display); letter-spacing: -.01em; }
+
+/* Site switch: the current site's name and a chevron. Without script it is a plain link to agrisync.tech/#sites. */
+.ag-site, .ag-site-nojs {
+  display: none; align-items: center; gap: 8px; min-height: 44px; margin: 0 0 0 -4px; padding: 0 14px 0 16px;
+  border: 0; border-left: 1px solid color-mix(in srgb, currentColor 35%, transparent); border-radius: 0 var(--ag-r-pill) var(--ag-r-pill) 0;
+  background: transparent; color: inherit; text-decoration: none; cursor: pointer; white-space: nowrap;
+  font: 500 11px/1 var(--ag-mono); letter-spacing: .14em; text-transform: uppercase;
+  transition: background-color var(--ag-t-fast) var(--ag-ease);
+}
+.ag-site:hover, .ag-site-nojs:hover, .ag-site[aria-expanded="true"] { background: rgba(127, 140, 120, .16); }
+.ag-site-chev { width: 12px; height: 12px; flex: none; transition: transform var(--ag-t-mid) var(--ag-ease); }
+.ag-site[aria-expanded="true"] .ag-site-chev { transform: rotate(180deg); }
+@media (min-width: 560px) {
+  .ag-site-nojs { display: inline-flex; }
+  html.js .ag-site { display: inline-flex; }
+  html.js .ag-site-nojs { display: none; }
+}
+
+/* Family panel: drops from the bar under the switch, clip-path from the top (a surface, so sheet easing). */
+.ag-family {
+  position: absolute; z-index: 60; left: 0; top: calc(100% + 8px); width: min(640px, calc(100vw - 24px));
+  background: var(--ag-paper); color: var(--ag-ink); border: 1px solid var(--ag-rule); border-radius: var(--ag-r-sheet);
+  box-shadow: var(--ag-sh-menu); padding: 8px 12px 14px; max-height: calc(100svh - 96px); overflow-y: auto; overscroll-behavior: contain;
+  visibility: hidden; clip-path: inset(0 -48px 100% -48px);
+  transition: clip-path var(--ag-t-close) var(--ag-ease-sheet), visibility 0s linear var(--ag-t-close);
+}
+.ag-family.open {
+  visibility: visible; clip-path: inset(0 -48px -72px -48px);
+  transition: clip-path var(--ag-t-sheet) var(--ag-ease-sheet), visibility 0s;
+}
+.ag-fam-cols { display: grid; gap: 4px 24px; }
+@media (min-width: 720px) { .ag-fam-cols { grid-template-columns: 1fr 1fr; } }
+.ag-k { margin: 0; padding: 12px 12px 4px; font: 500 12px/1 var(--ag-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ag-ink-3); }
+.ag-family ul, .ag-foot ul { list-style: none; margin: 0; padding: 0; }
+.ag-fam-row {
+  display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2px 10px; min-height: 44px; padding: 8px 12px;
+  border-radius: var(--ag-r-tip); color: var(--ag-ink); text-decoration: none;
+  transition: background-color var(--ag-t-fast) var(--ag-ease);
+}
+.ag-fam-row:hover { background: var(--ag-paper-2); }
+.ag-fam-name { font: 400 21px/1.15 var(--ag-display); }
+.ag-fam-blurb { grid-column: 1 / -1; font-size: 13px; line-height: 1.4; color: var(--ag-ink-3); }
+.ag-fam-row[aria-current="page"] { background: var(--ag-paper-2); box-shadow: inset 3px 0 0 var(--ag-leaf); }
+.ag-fam-row[aria-current="page"] .ag-fam-name { color: var(--ag-leaf); }
+
+/* Local links, from 1100 px. */
+.links { display: none; gap: 2px; margin: 0 auto; }
+.links a {
+  position: relative; display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; color: inherit;
+  font: 500 13.5px/1 var(--ag-sans); padding: 0 12px; border-radius: var(--ag-r-pill);
+  opacity: .78; white-space: nowrap;
+  transition: opacity var(--ag-t-fast) var(--ag-ease), background-color var(--ag-t-fast) var(--ag-ease);
+}
+.links a:hover { opacity: 1; background: rgba(127, 140, 120, .16); }
+/* The page or the section on screen: full strength, underlined. */
+.links a::after {
+  content: ""; position: absolute; left: 12px; right: 12px; bottom: 8px; height: 1.5px; border-radius: 1px;
+  background: currentColor; transform: scaleX(0); transition: transform var(--ag-t-mid) var(--ag-ease);
+}
+.links a[aria-current] { opacity: 1; }
+.links a[aria-current]::after { transform: none; }
+
+.nav-right { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+/* The one pill: the site's single primary action. */
+.dash-btn {
+  display: none; height: 44px; padding: 0 18px; border-radius: var(--ag-r-pill); align-items: center; text-decoration: none; white-space: nowrap;
+  font: 600 13.5px/1 var(--ag-sans); background: var(--ag-on-night); color: var(--ag-ink);
+  transition: background-color var(--ag-t-mid) var(--ag-ease), color var(--ag-t-mid) var(--ag-ease);
+}
+.nav.on-paper .dash-btn { background: var(--ag-ink); color: var(--ag-paper); }
+.nav.on-film .dash-btn { background: var(--ag-paper); color: var(--ag-ink); }
+/* Language link (हिं / EN) and the sign-in link. */
+.ag-lang, .ag-signin {
+  display: inline-flex; align-items: center; justify-content: center; height: 44px; min-width: 44px; padding: 0 12px;
+  border-radius: var(--ag-r-pill); color: inherit; text-decoration: none; white-space: nowrap; font: 600 13.5px/1 var(--ag-sans);
+  transition: background-color var(--ag-t-fast) var(--ag-ease), border-color var(--ag-t-mid) var(--ag-ease);
+}
+.ag-lang:hover { background: rgba(127, 140, 120, .16); }
+.ag-signin { display: none; padding: 0 16px; border: 1px solid rgba(127, 140, 120, .45); }
+.ag-signin:hover { background: rgba(127, 140, 120, .16); }
+.nav.on-film .ag-signin { border-color: rgba(244, 242, 236, .5); }
+@media (min-width: 720px) { .ag-signin { display: inline-flex; } }  /* below this it lives in the menu sheet: the bar has no room */
+html:not(.js) .menu-btn { display: none; }  /* inert without script */
+.menu-btn {
+  height: 44px; width: 44px; padding: 0; border-radius: var(--ag-r-pill); border: 0; background: rgba(127, 140, 120, .18); color: inherit;
+  display: inline-grid; place-items: center; cursor: pointer;
+  transition: background-color var(--ag-t-fast) var(--ag-ease), color var(--ag-t-fast) var(--ag-ease);
+}
+.menu-btn svg { grid-area: 1 / 1; width: 18px; height: 18px; }
+.menu-btn .i-x, .menu-btn[aria-expanded="true"] .i-menu { display: none; }
+.menu-btn[aria-expanded="true"] .i-x { display: block; }
+.menu-btn[aria-expanded="true"] { background: var(--ag-ink); color: var(--ag-paper); }
+.nav.on-film .menu-btn { background: rgba(244, 242, 236, .16); }
+@media (min-width: 720px) { .dash-btn { display: inline-flex; } }
+@media (min-width: 1100px) {
+  .links { display: flex; }
+  .menu-btn { display: none; }
+}
+
+/* Phone menu: drops out of the bar, revealed from the top edge down (the sides of the clip sit wide so the shadow shows).
+   Its groups follow in turn. The menu button turns into the close. */
+.sheet {
+  position: fixed; z-index: 49;
+  top: calc(env(safe-area-inset-top, 0px) + 12px + 56px + 8px);
+  left: max(12px, env(safe-area-inset-left, 0px)); right: max(12px, env(safe-area-inset-right, 0px));
+  max-height: calc(100svh - env(safe-area-inset-top, 0px) - 12px - 56px - 8px - 12px);
+  overflow-y: auto; overscroll-behavior: contain; pointer-events: auto;
+  background: var(--ag-paper); color: var(--ag-ink); border: 1px solid var(--ag-rule); border-radius: var(--ag-r-sheet);
+  box-shadow: var(--ag-sh-menu);
+  padding: 6px 20px 20px; display: flex; flex-direction: column; gap: 14px;
+  visibility: hidden; clip-path: inset(0 -48px 100% -48px);
+  transition: clip-path var(--ag-t-close) var(--ag-ease-sheet), visibility 0s linear var(--ag-t-close);
+}
+.sheet.open {
+  visibility: visible; clip-path: inset(0 -48px -72px -48px);
+  transition: clip-path var(--ag-t-sheet) var(--ag-ease-sheet), visibility 0s;
+}
+.sheet .ag-k { padding-left: 0; }
+.sheet nav { display: grid; }
+.sheet-local a {
+  text-decoration: none; display: flex; align-items: center; min-height: 44px; padding: 10px 0; border-bottom: 1px solid var(--ag-rule);
+  font: 400 27px/1.1 var(--ag-display); color: var(--ag-ink);
+}
+.sheet-local a[aria-current] { color: var(--ag-leaf); }
+.ag-fam-compact {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 2px 10px; min-height: 44px; padding: 8px 0; border-bottom: 1px solid var(--ag-rule-2);
+  color: var(--ag-ink); text-decoration: none;
+}
+.ag-fam-compact .ag-fam-name { font: 400 19px/1.2 var(--ag-display); }
+.ag-fam-compact .ag-fam-blurb { flex-basis: 100%; }
+.ag-fam-compact[aria-current="page"] .ag-fam-name { color: var(--ag-leaf); }
+.sheet-actions { display: grid; gap: 10px; }
+.sheet-actions a {
+  display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: var(--ag-r-pill); text-decoration: none;
+  font: 600 14px/1 var(--ag-sans);
+}
+.sheet-pill { background: var(--ag-ink); color: var(--ag-paper); }
+.sheet-signin { border: 1px solid var(--ag-rule); color: var(--ag-ink); }
+.sheet .sheet-group { opacity: 0; transform: translateY(-8px); transition: opacity var(--ag-t-fast) var(--ag-ease), transform var(--ag-t-fast) var(--ag-ease); }
+.sheet.open .sheet-group { opacity: 1; transform: none; transition: opacity var(--ag-t-mid) var(--ag-ease), transform var(--ag-t-mid) var(--ag-ease); }
+.sheet.open .sheet-group:nth-child(1) { transition-delay: calc(var(--ag-t-fast) * .15); }
+.sheet.open .sheet-group:nth-child(2) { transition-delay: calc(var(--ag-t-fast) * .3); }
+.sheet.open .sheet-group:nth-child(3) { transition-delay: calc(var(--ag-t-fast) * .45); }
+@media (min-width: 1100px) { .sheet { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .sheet .sheet-group, .sheet.open .sheet-group, .ag-site[aria-expanded="true"] .ag-site-chev { transform: none; }
+}
+
+/* Family footer: night surface; the wordmark is fitted to the column by nav.js. */
+.ag-foot { background: var(--ag-night); color: var(--ag-on-night); overflow: hidden; padding: 56px var(--ag-gutter-r) env(safe-area-inset-bottom, 0px) var(--ag-gutter); }
+.ag-foot-wrap { max-width: var(--ag-wide); margin: 0 auto; }
+.ag-foot-line { margin: 0 0 32px; max-width: 46ch; font-size: var(--ag-fs-small); color: var(--ag-on-night-2); }
+.ag-foot-groups { display: flex; flex-wrap: wrap; gap: 24px 56px; }
+.ag-foot .ag-k { padding: 0 0 8px; color: var(--ag-on-night-2); }
+.ag-foot li a {
+  display: inline-flex; align-items: center; min-height: 44px; color: var(--ag-on-night); text-decoration: none;
+  font-size: var(--ag-fs-small); transition: color var(--ag-t-fast) var(--ag-ease);
+}
+.ag-foot li a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.ag-foot li a[aria-current="page"] { color: var(--ag-sprout); }
+.ag-foot-ver { margin: 32px 0 0; font: 500 12px/1.4 var(--ag-mono); letter-spacing: .06em; color: var(--ag-on-night-2); }
+.ag-wordmark {
+  font: 400 clamp(96px, 29vw, 448px)/.8 var(--ag-display); letter-spacing: -.045em; margin: 40px 0 -.12em;
+  white-space: nowrap; color: var(--ag-on-night); text-align: center; padding: 0 .06em; -webkit-user-select: none; user-select: none;
+}
+
+/* Hindi: no tracking, no caps, taller lines, and the Devanagari display face for the serif names. */
+:lang(hi) .ag-site, :lang(hi) .ag-site-nojs, :lang(hi) .ag-k, :lang(hi) .ag-foot-ver { letter-spacing: 0; text-transform: none; }
+:lang(hi) .ag-fam-name, :lang(hi) .sheet-local a { font-family: var(--ag-display-hi); line-height: 1.5; }
+:lang(hi) .ag-fam-blurb { line-height: 1.6; }
+
+/* The heading's exit drives both states, including when script is disabled. */
+.ag-capsule { display: none; }
+#ag-explore:not(:popover-open) { display: none; }
+@supports (animation-timeline: view()) {
+  @supports selector(:popover-open) {
+    body:has(.ag-cap-hero) { timeline-scope: --ag-heading; }
+    .ag-cap-hero { view-timeline: --ag-heading block; view-timeline-inset: 84px 0px; }
+    .ag-capsule {
+      box-sizing: border-box; position: fixed; inset: 12px 8px auto; z-index: 51;
+      max-width: 1024px; margin-inline: auto; min-height: 56px;
+      display: flex; align-items: center; gap: 6px; padding: 5px 6px 5px 16px;
+      background: var(--ag-paper); color: var(--ag-ink); border: 1px solid var(--ag-rule);
+      border-radius: 32px; box-shadow: var(--ag-sh-card); visibility: hidden;
+    }
+    .ag-cap-title { flex: 1; min-width: 48px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: clamp(14px,2vw,20px); }
+    .ag-cap-pill, .ag-cap-explore { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center;
+      min-width: 44px; min-height: 44px; padding: 0 clamp(8px,1.7vw,18px);
+      border: 0; border-radius: 24px; font: 600 clamp(12px,1.6vw,15px)/1.25 var(--ag-sans); cursor: pointer; }
+    .ag-cap-pill { background: var(--ag-ink); color: var(--ag-paper); text-decoration: none; text-align: center; max-width: 46%; }
+    .ag-cap-explore { gap: 5px; color: inherit; background: var(--ag-paper-2); }
+    @keyframes ag-bar-away { from { visibility: visible; } to { visibility: hidden; } }
+    @keyframes ag-cap-fade { from { opacity: 0; } to { opacity: 1; } }
+    body:has(.ag-cap-hero) .nav-in, .ag-capsule {
+      animation: ag-bar-away auto steps(1,end) both;
+      animation-timeline: --ag-heading; animation-range: exit 0% exit 40%;
+    }
+    @keyframes ag-cap-in { from { visibility: hidden; } to { visibility: visible; } }
+    .ag-capsule { animation-name: ag-cap-in; }
+    .ag-cap-title {
+      animation: ag-cap-fade auto linear both;
+      animation-timeline: --ag-heading; animation-range: exit 40% exit 95%;
+    }
+  }
+}
+#ag-explore:popover-open {
+  position: fixed; inset: 78px 10px auto; margin: 0 auto; box-sizing: border-box;
+  width: min(720px,100% - 20px); max-height: calc(100dvh - 110px); overflow: auto;
+  display: grid; gap: 12px; padding: 14px; grid-template-columns: minmax(0,1fr); overscroll-behavior: contain;
+  background: var(--ag-paper); color: var(--ag-ink); border: 1px solid var(--ag-rule);
+  border-radius: 24px; box-shadow: 0 18px 44px -12px rgba(14,27,18,.3);
+}
+#ag-explore a[href^="#"] { display: flex; align-items: center; min-height: 44px; padding-inline: 12px; color: inherit; text-decoration: none; }
+#ag-explore a[href^="#"]:is(:hover,[aria-current]) { background: var(--ag-paper-2); color: var(--ag-leaf); border-radius: 8px; }
+#ag-explore :is(.ag-fam-row,nav) { min-width: 0; overflow-wrap: anywhere; }
+#ag-explore .ag-fam-row { grid-template-columns:minmax(0,1fr) auto; }
+#ag-explore small { font-size: 12px; }
+@media (min-width: 720px) { #ag-explore:popover-open:has(nav+nav) { grid-template-columns: minmax(0,2fr) minmax(0,3fr); } }
+
+/* AgriSync design system 1.0.0 : shared components (design-system-spec section 4).
+   Needs tokens.css and base.css first. Every motion value is a token.
+
+   Markup, in short:
+     <span class="ag-state" data-state="live|asof|archive|offline|beta">Live</span>
+     <span class="ag-level" data-level="low|moderate|high"><span class="ag-level-glyph" aria-hidden="true">○</span> low</span>
+     <div class="ag-big"> .ag-big-value + .ag-big-unit + .ag-big-words + .ag-range(style="--lo:12;--hi:31;") </div>
+     <div class="ag-tile"> .ag-tile-label + .ag-tile-value + .ag-tile-unit + svg.ag-spark + .ag-tile-caption </div>
+     <figure class="ag-chart"> .ag-chart-title + .ag-chart-how + .ag-chart-plot + .ag-legend + .ag-chart-source + details.ag-table </figure>
+     <aside class="ag-archive">, <span class="ag-age">, <ul class="ag-status"> li[data-status="field|built|planned"] > b.ag-status-label + span, <ul class="ag-caveats"> */
+
+/* State chip: Live, As of <day>, Archive . final <date>, Offline since <time>, Beta. */
+.ag-state {
+  display: inline-flex; align-items: center; gap: 7px; min-height: 24px; padding: 0 10px; border-radius: var(--ag-r-pill);
+  font: 500 12px/1 var(--ag-mono); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap;
+  background: var(--ag-paper-2); color: var(--ag-ink-2); border: 1px solid var(--ag-rule);
+}
+.ag-state::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--ag-ink-3); flex: none; }
+.ag-state[data-state="live"] { color: var(--ag-low-text); }
+.ag-state[data-state="live"]::before { background: var(--ag-low); box-shadow: 0 0 0 3px rgba(74, 138, 106, .2); }
+.ag-state[data-state="asof"]::before { background: var(--ag-mid); }
+.ag-state[data-state="archive"] { color: var(--ag-ink-2); }
+.ag-state[data-state="archive"]::before { border-radius: 1px; background: var(--ag-ink-3); }
+.ag-state[data-state="offline"] { color: var(--ag-high-text); }
+.ag-state[data-state="offline"]::before { background: var(--ag-high); }
+.ag-state[data-state="beta"] { color: var(--ag-mid-text); }
+.ag-state[data-state="beta"]::before { background: var(--ag-mid); }
+@media (prefers-reduced-motion: no-preference) {
+  .ag-state[data-state="live"]::before { animation: ag-pulse calc(var(--ag-t-sheet) * 5) var(--ag-ease) infinite; }
+}
+@keyframes ag-pulse { 50% { box-shadow: 0 0 0 6px rgba(74, 138, 106, 0); } }
+.nav .ag-state, .ag-fam-compact .ag-state { min-height: 20px; padding: 0 8px; font-size: 12px; }
+
+/* Level badge: the word, the glyph and the level fill. Never colour alone. */
+.ag-level {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 28px; padding: 0 12px 0 10px; border-radius: var(--ag-r-pill);
+  font: 600 14px/1 var(--ag-sans); border: 1px solid var(--ag-rule); background: var(--ag-card); color: var(--ag-ink);
+}
+.ag-level::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--ag-ink-3); flex: none; }
+.ag-level-glyph { font-family: var(--ag-sans); }
+.ag-level[data-level="low"] { color: var(--ag-low-text); }
+.ag-level[data-level="low"]::before { background: var(--ag-low); }
+.ag-level[data-level="moderate"] { color: var(--ag-mid-text); }
+.ag-level[data-level="moderate"]::before { background: var(--ag-mid); }
+.ag-level[data-level="high"] { color: var(--ag-high-text); }
+.ag-level[data-level="high"]::before { background: var(--ag-high); }
+.ag-level[data-level="low"] { border-color: color-mix(in srgb, var(--ag-low) 45%, transparent); }
+.ag-level[data-level="moderate"] { border-color: color-mix(in srgb, var(--ag-mid) 45%, transparent); }
+.ag-level[data-level="high"] { border-color: color-mix(in srgb, var(--ag-high) 45%, transparent); }
+
+/* Big number: value, unit, the words, the range bar with ticks. */
+.ag-big { display: grid; gap: var(--ag-s-3); }
+.ag-big-value { font: 400 var(--ag-fs-big-number)/.9 var(--ag-display); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.ag-big-unit { font: 500 var(--ag-fs-label)/1 var(--ag-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ag-ink-3); }
+.ag-big-words { margin: 0; max-width: 46ch; font-size: 19px; line-height: 1.4; color: var(--ag-ink-2); }
+.ag-big-words b { font-weight: 600; color: var(--ag-ink); }
+.ag-range { position: relative; height: 10px; border-radius: var(--ag-r-pill); background: var(--ag-paper-3); max-width: 520px; }
+.ag-range::before {            /* the 10 % and 25 % thresholds, as ticks; the scale is 0 to 100 in --max (default 50) */
+  content: ""; position: absolute; inset: -4px 0; pointer-events: none;
+  background:
+    linear-gradient(var(--ag-ink-3), var(--ag-ink-3)) calc(var(--t1, 20) * 1%) 0 / 1px 100% no-repeat,
+    linear-gradient(var(--ag-ink-3), var(--ag-ink-3)) calc(var(--t2, 50) * 1%) 0 / 1px 100% no-repeat;
+}
+.ag-range-fill {
+  position: absolute; top: 0; bottom: 0; left: calc(var(--lo, 0) * 1%); width: calc((var(--hi, 0) - var(--lo, 0)) * 1%);
+  min-width: 6px; border-radius: var(--ag-r-pill); background: var(--ag-ink);
+}
+.ag-range-ticks { display: flex; justify-content: space-between; max-width: 520px; font: 500 12px/1 var(--ag-mono); color: var(--ag-ink-3); }
+
+/* Tile: Apple Health style. */
+.ag-tile {
+  display: grid; gap: 4px; padding: 16px; background: var(--ag-card); border: 1px solid var(--ag-rule);
+  border-radius: var(--ag-r-card); box-shadow: var(--ag-sh-card); min-width: 0;
+}
+.ag-tile-label { font: 500 var(--ag-fs-label)/1.2 var(--ag-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ag-ink-3); overflow-wrap: anywhere; }
+.ag-tile-value { font: 400 44px/1 var(--ag-display); font-variant-numeric: tabular-nums; }
+.ag-tile-unit { font: 500 var(--ag-fs-label)/1 var(--ag-mono); color: var(--ag-ink-3); margin-left: 4px; }
+.ag-spark { display: block; width: 100%; height: 36px; margin-top: 8px; overflow: visible; }
+.ag-spark path { fill: none; stroke: var(--ag-ink); stroke-width: 1.5; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.ag-spark circle { fill: var(--ag-ink); }
+.ag-spark line { stroke: var(--ag-rule); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.ag-tile-caption { font-size: 13px; line-height: 1.4; color: var(--ag-ink-3); }
+
+/* Chart frame: title, how to read, the chart, the provenance legend, the source, and a Table toggle. */
+.ag-chart { margin: 0; display: grid; gap: var(--ag-s-3); }
+.ag-chart-title { font: 600 var(--ag-fs-h3)/1.2 var(--ag-sans); }
+.ag-chart-how { margin: 0; max-width: 62ch; font-size: var(--ag-fs-small); color: var(--ag-ink-2); }
+.ag-chart-plot { position: relative; min-width: 0; overflow-x: auto; }
+.ag-chart-source { margin: 0; font: 500 var(--ag-fs-label)/1.4 var(--ag-mono); color: var(--ag-ink-3); }
+.ag-chart-source a { color: var(--ag-leaf); }
+.ag-table > summary {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: var(--ag-r-pill);
+  border: 1px solid var(--ag-rule); cursor: pointer; list-style: none; font: 600 13.5px/1 var(--ag-sans); color: var(--ag-ink);
+  transition: background-color var(--ag-t-fast) var(--ag-ease);
+}
+.ag-table > summary::-webkit-details-marker { display: none; }
+.ag-table > summary:hover { background: var(--ag-paper-2); }
+.ag-table[open] > summary { background: var(--ag-ink); color: var(--ag-paper); }
+.ag-table table { width: 100%; margin-top: var(--ag-s-3); border-collapse: collapse; font-size: var(--ag-fs-small); font-variant-numeric: tabular-nums; }
+.ag-table th, .ag-table td { padding: 8px 10px; text-align: left; border-bottom: 1px solid var(--ag-rule-2); }
+.ag-table th { font: 500 var(--ag-fs-label)/1.2 var(--ag-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ag-ink-3); }
+.ag-table-wrap { overflow-x: auto; }
+
+/* Provenance marks (spec 3.1): the legend swatches, and the same classes for chart series in SVG. */
+.ag-legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0; padding: 0; list-style: none; font: 500 var(--ag-fs-label)/1.3 var(--ag-mono); color: var(--ag-ink-2); }
+.ag-legend li { display: inline-flex; align-items: center; gap: 8px; }
+.ag-prov { display: inline-block; flex: none; width: 28px; height: 12px; vertical-align: middle; }
+.ag-prov-measured { background: linear-gradient(var(--ag-ink), var(--ag-ink)) center / 100% 1.5px no-repeat; }
+.ag-prov-filled { background: linear-gradient(var(--ag-ink), var(--ag-ink)) center / 100% 1.5px no-repeat; opacity: .45; }
+.ag-prov-forecast { background: repeating-linear-gradient(90deg, var(--ag-ink) 0 5px, transparent 5px 9px) center / 100% 1.5px no-repeat, var(--ag-paper-2); }
+.ag-prov-fault { background: repeating-linear-gradient(45deg, color-mix(in srgb, var(--ag-ink-3) 40%, transparent) 0 2px, transparent 2px 5px); border: 1px solid var(--ag-rule); }
+.ag-prov-unverified { background: none; width: auto; height: auto; font: 500 var(--ag-fs-label)/1.3 var(--ag-mono); color: var(--ag-ink-3); }
+.ag-prov-official { background: none; width: 12px; border: 1.5px solid var(--ag-ink); border-radius: 50%; }
+.ag-prov-regional { background: color-mix(in srgb, var(--ag-ink) 20%, transparent); border-radius: 2px; }
+/* The same marks on SVG series. */
+svg .ag-prov-measured { fill: none; stroke: var(--ag-ink); stroke-width: 1.5; }
+svg .ag-prov-filled { fill: none; stroke: var(--ag-ink); stroke-width: 1.5; stroke-opacity: .45; opacity: 1; }
+svg .ag-prov-forecast { fill: none; stroke: var(--ag-ink); stroke-width: 1.5; stroke-dasharray: 5 4; }
+
+/* Archive banner: under the hero of any frozen page. No "now" words inside it. */
+.ag-archive {
+  display: grid; gap: 6px; padding: 16px 20px; background: var(--ag-paper-2); border: 1px solid var(--ag-rule);
+  border-left: 4px solid var(--ag-ink-3); border-radius: var(--ag-r-card); color: var(--ag-ink-2); font-size: var(--ag-fs-small);
+}
+.ag-archive b { color: var(--ag-ink); }
+.ag-archive a { color: var(--ag-leaf); font-weight: 600; }
+
+/* Data-age chip: "Measured May 2026 . published Oct 2026". */
+.ag-age {
+  display: inline-flex; align-items: center; min-height: 24px; padding: 0 10px; border-radius: var(--ag-r-pill);
+  border: 1px solid var(--ag-rule); background: var(--ag-card); font: 500 12px/1.3 var(--ag-mono); color: var(--ag-ink-2);
+}
+
+/* Status list: In the field, Built (not in the field), Planned. The word carries the meaning; the mark helps. */
+.ag-status { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.ag-status > li { display: grid; grid-template-columns: minmax(9em, auto) 1fr; align-items: baseline; gap: 4px 14px; padding: 12px 0; border-bottom: 1px solid var(--ag-rule); }
+.ag-status-label { font: 600 var(--ag-fs-label)/1.2 var(--ag-mono); letter-spacing: .08em; text-transform: uppercase; }
+.ag-status [data-status="field"] .ag-status-label { color: var(--ag-low-text); }
+.ag-status [data-status="built"] .ag-status-label { color: var(--ag-mid-text); }
+.ag-status [data-status="planned"] .ag-status-label { color: var(--ag-ink-3); }
+@media (max-width: 559px) { .ag-status > li { grid-template-columns: 1fr; } }
+
+/* Caveat list: "Read it this way", 2 to 4 dot items; the first says what is not verified. */
+.ag-caveats { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; max-width: 62ch; }
+.ag-caveats li { position: relative; padding-left: 20px; font-size: var(--ag-fs-small); line-height: 1.5; color: var(--ag-ink-2); }
+.ag-caveats li::before { content: ""; position: absolute; left: 2px; top: .55em; width: 7px; height: 7px; border-radius: 50%; background: var(--ag-ink-3); }
+
+:lang(hi) .ag-state, :lang(hi) .ag-big-unit, :lang(hi) .ag-tile-label, :lang(hi) .ag-table th, :lang(hi) .ag-status-label { letter-spacing: 0; text-transform: none; }
+:lang(hi) .ag-tile-caption, :lang(hi) .ag-big-words { line-height: 1.65; }
+
+/* Long, translated or dated statuses can occupy two lines on a phone. */
+main .ag-state { box-sizing:border-box; max-width:100%; min-height:26px; line-height:1.5; padding-block:3px;
+  white-space:normal; overflow-wrap:normal; }
+main .ag-state[data-state="offline"] { text-transform:none; letter-spacing:0; }
+
+/* AgriSync design system 1.0.0 : inline SVG charts (design-system-spec 3.1 provenance marks, 5.8 chart rules).
+   Needs tokens.css and base.css first. Colour comes from tokens only; nothing here moves.
+
+   Markup (site/agrisync_site/charts.py):
+     <div class="ag-chart-scroll" role="region" tabindex="0" aria-label="..."> <svg class="ag-svg" width height> ... </svg> </div>
+     <table class="ag-chart-table" hidden> ... </table>        (the toggle that shows it belongs to the page)
+   Each SVG has explicit width and height equal to its natural size, so text is never below 12 px; on a phone the
+   region scrolls sideways, the page does not. */
+
+.ag-chart-scroll { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; }
+.ag-chart-scroll:focus-visible { outline: 2px solid var(--ag-leaf); outline-offset: 2px; }
+.ag-svg { display: block; max-width: none; font: 400 12px/1 var(--ag-sans); color: var(--ag-ink-2); }
+:lang(hi) .ag-svg { font-family: var(--ag-sans-hi); }
+.ag-svg text { fill: var(--ag-ink-2); font-size: 12px; }
+
+/* The odds line. measured: solid 1.5 px ink. filled: the same at 45 %. reconstructed: dashed (the dash is an attribute). */
+.ag-svg .ag-line { fill: none; stroke: var(--ag-ink); stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+.ag-svg .ag-line.ag-filled { opacity: .45; }
+.ag-svg .ag-line.ag-reconstructed { stroke: var(--ag-ink-2); stroke-linecap: butt; }
+
+/* What was shown at the time: hollow rings, never joined to the line. */
+.ag-svg .ag-ring { fill: var(--ag-paper); stroke: var(--ag-ink); stroke-width: 1.5; }
+
+/* The 10 to 90 % range, with soft vertical edges. */
+.ag-band { stroke: none; }
+.ag-band-stop { stop-color: var(--ag-ink-3); }
+
+/* Faults: 45 degree hatch, ink-3 at 12 %, with the label written in the chart. */
+.ag-hatch-line { stroke: var(--ag-ink-3); stroke-width: 2; opacity: .12; }
+.ag-fault { stroke: none; }
+.ag-fault-edge { stroke: var(--ag-ink-3); stroke-width: 1; stroke-dasharray: 2 3; }
+.ag-fault-label { fill: var(--ag-ink); font-weight: 500; paint-order: stroke; stroke: var(--ag-paper); stroke-width: 3px; stroke-linejoin: round; }
+
+/* Axes, thresholds. */
+.ag-baseline { stroke: var(--ag-ink-3); stroke-width: 1; }
+.ag-tick { stroke: var(--ag-ink-3); stroke-width: 1; }
+.ag-thr { stroke: var(--ag-ink-3); stroke-width: 1; stroke-dasharray: 1 4; stroke-linecap: round; }
+.ag-svg .ag-thr-label, .ag-svg .ag-axis-label, .ag-svg .ag-row-label { fill: var(--ag-ink-3); }
+.ag-svg .ag-key-text { fill: var(--ag-ink-2); }
+.ag-key { stroke: var(--ag-ink); stroke-width: 1.5; }
+.ag-key.ag-filled { opacity: .45; }
+.ag-key.ag-reconstructed { stroke: var(--ag-ink-2); }
+.ag-key-ring { fill: var(--ag-paper); stroke: var(--ag-ink); stroke-width: 1.5; }
+.ag-key-band { stroke: none; }
+
+/* One focusable rect per day. The value label and the rule appear on hover and keyboard focus, with no script. */
+.ag-day { fill: transparent; stroke: none; outline: none; cursor: crosshair; }
+.ag-day:focus-visible { stroke: var(--ag-leaf); stroke-width: 2; }
+.ag-day-rule { stroke: var(--ag-ink); stroke-width: 1; stroke-dasharray: 3 3; visibility: hidden; pointer-events: none; }
+.ag-svg .ag-day-val { fill: var(--ag-ink); font-weight: 500; visibility: hidden; pointer-events: none;
+  paint-order: stroke; stroke: var(--ag-paper); stroke-width: 3px; stroke-linejoin: round; }
+.ag-day:hover + .ag-day-rule, .ag-day:focus + .ag-day-rule { visibility: visible; }
+.ag-day:hover + .ag-day-rule + .ag-day-val, .ag-day:focus + .ag-day-rule + .ag-day-val { visibility: visible; }
+
+/* Walks: a marker on its own row, with a 24 px hit area. */
+.ag-walk { outline: none; cursor: default; }
+.ag-hit { fill: transparent; stroke: none; }
+.ag-walk:focus-visible .ag-hit { stroke: var(--ag-leaf); stroke-width: 2; }
+.ag-walk-mark { fill: var(--ag-water); stroke: none; }
+.ag-svg .ag-walk-n { fill: var(--ag-water); font-weight: 600; }
+
+/* NDVI: darker for greener. Five steps (the value text is at least 4.5:1 on each, tests/test_charts.py), none of them the only carrier of the number (the value and the table say it). */
+.ag-ndvi-swatch { stroke: var(--ag-ink-3); stroke-width: 1; outline: none; }   /* an edge, so the palest step is still visible */
+.ag-ndvi-swatch:focus-visible { stroke: var(--ag-ink); stroke-width: 2; }
+.ag-ndvi-0 { fill: color-mix(in srgb, var(--ag-leaf) 10%, var(--ag-paper)); }
+.ag-ndvi-1 { fill: color-mix(in srgb, var(--ag-leaf) 30%, var(--ag-paper)); }
+.ag-ndvi-2 { fill: color-mix(in srgb, var(--ag-leaf) 50%, var(--ag-paper)); }
+.ag-ndvi-3 { fill: color-mix(in srgb, var(--ag-leaf) 66%, var(--ag-paper)); }
+.ag-ndvi-4 { fill: var(--ag-leaf); }
+.ag-svg .ag-ndvi-val { fill: var(--ag-ink); font-weight: 500; stroke: none; pointer-events: none; }   /* ink on the pale steps ... */
+.ag-svg .ag-ndvi-val-on-4 { fill: var(--ag-paper); }                                                  /* ... paper on the darkest (6.5:1) */
+
+/* The table twin. */
+.ag-chart-table { width: 100%; border-collapse: collapse; margin-top: var(--ag-s-3); font-size: var(--ag-fs-small); }
+.ag-chart-table[hidden] { display: none; }
+.ag-chart-table caption { text-align: left; padding-bottom: var(--ag-s-2); color: var(--ag-ink-2); }
+.ag-chart-table th, .ag-chart-table td { padding: 6px 10px; text-align: left; border-bottom: 1px solid var(--ag-rule); font-variant-numeric: tabular-nums; }
+.ag-chart-table thead th { font: 500 var(--ag-fs-label)/1.2 var(--ag-mono); color: var(--ag-ink-3); }
+
+/* Site wrapper layout; everything else comes from the design system. */
+.ag-main{max-width:68rem;margin:0 auto;padding:84px 20px 48px;overflow-wrap:anywhere}
+.ag-fn a{display:inline-block;min-width:24px;min-height:24px;line-height:24px;text-align:center}
+.ag-sources{margin-top:48px}
+.ag-contact{margin-top:32px}
+.ag-table-wrap{overflow-x:auto;max-width:100%}
+.ag-seasons{border-collapse:collapse;width:100%}
+.ag-seasons caption{text-align:left;padding-bottom:12px}
+.ag-seasons th,.ag-seasons td{text-align:left;padding:10px 12px;border-bottom:1px solid currentColor;vertical-align:top}
+.ag-seasons a{display:inline-block;min-height:24px}
+/* Home */
+.ag-film{position:relative;margin:0 0 20px;aspect-ratio:16/9;overflow:hidden;background:var(--lq) center/cover,var(--ag-paper-3);border:1px solid var(--ag-rule)}
+.ag-film picture,.ag-film-poster,.ag-film-video{display:block;width:100%;height:100%;object-fit:cover}
+.ag-film-video{position:absolute;inset:0;opacity:0;transition:opacity var(--ag-t-mid) var(--ag-ease)}
+.ag-film-on .ag-film-video{opacity:1}
+.ag-film-pause{position:absolute;right:12px;bottom:12px;min-width:44px;min-height:44px;padding:0 14px;border:1px solid var(--ag-rule);background:var(--ag-card);color:var(--ag-ink);font:500 14px/1 var(--ag-sans);cursor:pointer}
+.ag-film-pause[hidden],.ag-film-video[hidden]{display:none}
+@media (max-width:720px){.ag-film{aspect-ratio:4/5;background-image:var(--lq-sm)}}
+.ag-hero h1{margin:0 0 12px}
+.ag-hero-line{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:0 0 32px;font-size:19px;line-height:1.4}
+.ag-doors{display:grid;gap:12px;margin-bottom:40px}
+.ag-door,.ag-card{display:grid;gap:6px;align-content:start;padding:16px;background:var(--ag-card);border:1px solid var(--ag-rule);color:inherit;text-decoration:none;min-height:44px}
+.ag-door:hover,.ag-card:hover{background:var(--ag-paper-2)}
+.ag-door-title,.ag-card-title{font:400 26px/1.15 var(--ag-display)}
+.ag-door-line,.ag-card-line{color:var(--ag-ink-2);line-height:1.45}
+.ag-cards{display:grid;gap:12px}
+.ag-card .ag-state{justify-self:start}
+.ag-home-seasons,.ag-home-facts,.ag-home-family,.ag-home-about{margin-top:40px}
+.ag-facts{display:grid;gap:12px;margin:0}
+.ag-fact-row{padding:14px 16px;background:var(--ag-card);border:1px solid var(--ag-rule)}
+.ag-fact-row dt{font:500 var(--ag-fs-label)/1.2 var(--ag-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ag-ink-3)}
+.ag-fact-row dd{margin:6px 0 0;font:400 26px/1.2 var(--ag-display)}
+@media (min-width:720px){.ag-doors{grid-template-columns:repeat(3,1fr)}.ag-cards{grid-template-columns:repeat(2,1fr)}.ag-facts{grid-template-columns:repeat(3,1fr)}}
+.ag-card-season{position:relative}
+.ag-card-season .ag-card-title{color:inherit;text-decoration:none}
+.ag-card-season .ag-card-title::after{content:"";position:absolute;inset:0}
+.ag-card-season .ag-fn{position:relative;z-index:1}
+/* Potato season page */
+.ag-sec{margin-top:40px}
+.ag-note{margin:6px 0 0;color:var(--ag-ink-3);font-size:var(--ag-fs-small)}
+.ag-now-chip{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px}
+.ag-dots{display:block;width:100%;max-width:520px;height:auto}
+.ag-dots-tick{stroke:var(--ag-ink-3);stroke-width:1}
+.ag-dots circle{fill:var(--ag-ink-3)}
+.ag-dots circle[data-level="low"]{fill:var(--ag-low)}
+.ag-dots circle[data-level="moderate"]{fill:var(--ag-mid)}
+.ag-dots circle[data-level="high"]{fill:var(--ag-high)}
+.ag-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0;padding:0;list-style:none}
+.ag-links a,.ag-weather a{display:inline-block;min-height:24px;line-height:24px}
+.ag-stages{display:grid;gap:8px;margin:0 0 20px;padding:0;list-style:none;counter-reset:st}
+.ag-stages li{counter-increment:st;padding:10px 14px;background:var(--ag-card);border:1px solid var(--ag-rule)}
+.ag-stages li::before{content:counter(st) ". ";font:500 var(--ag-fs-label)/1 var(--ag-mono);color:var(--ag-ink-3)}
+@media (min-width:720px){.ag-stages{grid-template-columns:repeat(4,1fr)}}
+.ag-chart{margin:20px 0}
+.ag-chart-plot{overflow-x:auto;max-width:100%}
+/* Learn chapters */
+.ag-chapter-no{margin:0 0 4px;font:500 var(--ag-fs-label)/1.2 var(--ag-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ag-ink-3)}
+.ag-chapters{display:grid;gap:12px;margin:20px 0;padding:0;list-style:none}
+.ag-chapter{display:grid;gap:4px;padding:14px 16px;background:var(--ag-card);border:1px solid var(--ag-rule)}
+.ag-chapter a{min-height:24px;line-height:24px}
+.ag-triangle{display:grid;gap:12px;margin:20px 0;padding:0;list-style:none}
+@media (min-width:720px){.ag-triangle{grid-template-columns:repeat(3,1fr)}}
+.ag-record{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.ag-pending,.ag-placeholder{padding:10px 14px;background:var(--ag-card);border:1px dashed var(--ag-rule)}
+.ag-svg .ag-dot{fill:var(--ag-ink-3)}
+.ag-svg .ag-dot[data-level="low"]{fill:var(--ag-low)}
+.ag-svg .ag-dot[data-level="moderate"]{fill:var(--ag-mid)}
+.ag-svg .ag-dot[data-level="high"]{fill:var(--ag-high)}
+.ag-svg .ag-thr{stroke:var(--ag-ink-3);stroke-dasharray:4 4}
+.ag-chart-how,.ag-chart-source{margin:4px 0;color:var(--ag-ink-3);font-size:var(--ag-fs-small)}
+.ag-station{margin:16px 0;max-width:420px}
+.ag-station-img{position:relative}
+.ag-station-img img{display:block;width:100%;height:auto}
+.ag-pin-1{left:34.5%;top:6.0%}
+.ag-pin-2{left:62.0%;top:12.0%}
+.ag-pin-3{left:67.0%;top:21.5%}
+.ag-pin-4{left:33.0%;top:57.0%}
+.ag-pin-5{left:64.0%;top:63.5%}
+.ag-pin-6{left:35.0%;top:71.0%}
+.ag-pin-7{left:88.0%;top:85.0%}
+.ag-pin{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;min-width:24px;min-height:24px;border-radius:50%;background:var(--ag-ink);color:var(--ag-card);font:500 var(--ag-fs-small)/1 var(--ag-mono);text-decoration:none}
+.ag-parts,.ag-comp{display:grid;gap:8px;margin:12px 0;padding-left:20px}
+.ag-part,.ag-comp-item{padding:6px 0}
+.ag-chapter-nav{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin:40px 0 0;padding-top:16px;border-top:1px solid var(--ag-rule)}
+.ag-next{display:inline-block;min-height:24px;padding:8px 16px;background:var(--ag-ink);color:var(--ag-card);text-decoration:none}
+.ag-back{display:inline-block;min-height:24px;line-height:24px}
+/* Use it */
+.ag-use-list{display:grid;gap:12px;margin:20px 0;padding:0;list-style:none}
+.ag-use-list li{display:grid;gap:4px;padding:14px 16px;background:var(--ag-card);border:1px solid var(--ag-rule)}
+.ag-use-list a{min-height:24px;line-height:24px}
+.ag-farmer{max-width:38rem;font-size:18px;line-height:1.6}
+.ag-farmer p,.ag-farmer li,.ag-farmer a,.ag-farmer .ag-fn a,.ag-farmer .ag-note{font-size:18px}
+.ag-farmer .ag-level{display:inline-block;margin:0;font-size:24px}
+.ag-farmer .ag-big-words{margin:8px 0}
+.ag-farmer .ag-todo{margin:0;padding-left:1.2em}
+.ag-farmer .ag-todo li{margin:6px 0}
+.ag-farmer .ag-not-spray{margin:12px 0 0;padding:10px 14px;background:var(--ag-card);border:1px solid var(--ag-rule);font-weight:500}
+.ag-farmer .ag-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border:1px solid var(--ag-ink);background:var(--ag-card);color:var(--ag-ink);font:inherit;text-decoration:none;cursor:pointer}
+.ag-farmer .ag-btn[hidden]{display:none}
+.ag-fresh .saved{display:none}
+.ag-fresh[data-saved="1"] .live{display:none}
+.ag-fresh[data-saved="1"] .saved{display:inline}
+.ag-live-note{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.is-stale{opacity:.88}
+.ag-main .is-stale:is(.ag-level,.ag-big-words){color:var(--ag-ink-2)}
+.ag-range.is-stale .ag-range-fill{filter:grayscale(1)}
+@media (prefers-reduced-motion:no-preference){.is-stale{transition:opacity var(--ag-t-mid) var(--ag-ease)}}
+.ag-dots[hidden]{display:none}
+
+.ag-main .ag-fact .ag-fn{position:relative;line-height:0;padding-inline-end:.73em}
+.ag-main .ag-fact .ag-fn a{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:24px;height:24px;text-decoration:none}
+</style>
+<link rel="stylesheet" href="/ds/v1/print.css" media="print">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://agrisync.tech/#org", "name": "AgriSync", "url": "https://agrisync.tech/", "email": "hello@agrisync.tech", "areaServed": "Hapur, western Uttar Pradesh"}, {"@type": "WebPage", "name": "आज आलू में ख़तरा · AgriSync", "description": "आलू के किसानों के लिए खेत की ख़बर और संस्थाओं के लिए आज़माइश की जानकारी।", "url": "https://agrisync.tech/hi/use/farmers/today/", "inLanguage": "hi", "isPartOf": {"@id": "https://agrisync.tech/#org"}}]}</script>
+<link rel="icon" href="/_ag/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/_ag/fonts/faces.css"><link rel="stylesheet" href="/_ag/family.css"><script defer src="/_ag/family.js"></script></head>
+<body id="ag-page-start">
+<a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
+<script>document.documentElement.classList.add("js")</script>
+<header class="nav on-paper">
+  <div class="nav-in">
+    <a class="brand" href="/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4.5 19.5C4.5 10.5 10 5 19.5 4.5c-.5 9.5-6 15-15 15Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4.5 19.5 14 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="20" cy="20" r="1.8" fill="currentColor"/></svg><span>AgriSync</span></a>
+    <a class="ag-site-nojs" href="/#family-h">साइटें</a>
+    <button type="button" class="ag-site" aria-expanded="false" aria-controls="ag-family">
+      <span>आलू 2026–27</span>
+      <svg class="ag-site-chev" aria-hidden="true" viewBox="0 0 12 12"><path d="m2.5 4.5 3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div id="ag-family" class="ag-family">
+      <nav aria-label="AgriSync साइटें">
+        <div class="ag-fam-cols">
+          <div class="ag-fam-col">
+  <p class="ag-k">सीज़न</p>
+  <ul>    <li><a class="ag-fam-row" data-site="potato" href="/hi/potato/2026-27/" aria-current="page">
+  <span class="ag-fam-name">आलू 2026–27</span>  <span class="ag-fam-blurb">पछेती झुलसा की संभावना और खेत की रीडिंग</span>
+</a></li>    <li><a class="ag-fam-row" data-site="cabbage-2026" href="/hi/cabbage/2026/">
+  <span class="ag-fam-name">पत्तागोभी 2026</span>  <span class="ag-state" data-state="archive">संग्रह</span>  <span class="ag-fam-blurb">पूरा हो चुका सीज़न, जैसा खत्म हुआ</span>
+</a></li>  </ul>
+</div>
+          <div class="ag-fam-col">
+  <p class="ag-k">साइटें</p>
+  <ul>    <li><a class="ag-fam-row" data-site="home" href="/hi/">
+  <span class="ag-fam-name">AgriSync</span>  <span class="ag-fam-blurb">फ़सल के हिसाब से पूरा प्रोजेक्ट</span>
+</a></li>    <li><a class="ag-fam-row" data-site="dash" href="/dashboard/hi/">
+  <span class="ag-fam-name">डैशबोर्ड</span>  <span class="ag-fam-blurb">खेत के स्टेशन की हर रीडिंग</span>
+</a></li>    <li><a class="ag-fam-row" data-site="weather" href="/weather/hi/">
+  <span class="ag-fam-name">मौसम</span>  <span class="ag-state" data-state="beta">बीटा</span>  <span class="ag-fam-blurb">खेत और ज़िले का पूर्वानुमान</span>
+</a></li>    <li><a class="ag-fam-row" data-site="water" href="/groundwater/hi/">
+  <span class="ag-fam-name">भूजल</span>  <span class="ag-fam-blurb">ज़िले भर में भूजल का स्तर</span>
+</a></li>    <li><a class="ag-fam-row" data-site="greenhouse" href="/greenhouse/">
+  <span class="ag-fam-name">ग्रीनहाउस प्रभाव</span>  <span class="ag-fam-blurb">ग्रीनहाउस प्रभाव कैसे काम करता है</span>
+</a></li>  </ul>
+</div>
+        </div>
+      </nav>
+    </div>
+    <nav class="links" aria-label="यह पेज">      <a href="/hi/learn/">सीखें</a>      <a href="/hi/use/">इस्तेमाल करें</a>      <a href="/hi/invest/">निवेश</a>      <a href="/hi/seasons/">सीज़न</a>    </nav>
+    <div class="nav-right">
+      <a class="dash-btn" href="/dashboard/hi/">डैशबोर्ड</a>      <a class="ag-lang" href="/use/farmers/today/" lang="en" hreflang="en" data-lang="en" aria-label="EN · English">EN</a>            <button type="button" class="menu-btn" id="menu-open" aria-expanded="false" aria-controls="menu" aria-label="मेनू खोलें" data-label-open="मेनू खोलें" data-label-close="मेनू बंद करें">
+        <svg class="i-menu" aria-hidden="true" viewBox="0 0 18 18"><path d="M2 6h14M2 12h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <svg class="i-x" aria-hidden="true" viewBox="0 0 16 16"><path d="m3.5 3.5 9 9m0-9-9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="menu" class="sheet" aria-hidden="true">    <div class="sheet-group">
+      <p class="ag-k">इस पेज पर</p>
+      <nav class="sheet-local" aria-label="इस पेज पर">        <a href="/hi/learn/">सीखें</a>        <a href="/hi/use/">इस्तेमाल करें</a>        <a href="/hi/invest/">निवेश</a>        <a href="/hi/seasons/">सीज़न</a>      </nav>
+    </div>    <div class="sheet-group">
+      <p class="ag-k">AgriSync</p>
+      <nav class="sheet-family" aria-label="AgriSync साइटें">        <a class="ag-fam-compact" data-site="home" href="/hi/">
+  <span class="ag-fam-name">AgriSync</span>  <span class="ag-fam-blurb">फ़सल के हिसाब से पूरा प्रोजेक्ट</span>
+</a>        <a class="ag-fam-compact" data-site="potato" href="/hi/potato/2026-27/" aria-current="page">
+  <span class="ag-fam-name">आलू 2026–27</span>  <span class="ag-fam-blurb">पछेती झुलसा की संभावना और खेत की रीडिंग</span>
+</a>        <a class="ag-fam-compact" data-site="cabbage-2026" href="/hi/cabbage/2026/">
+  <span class="ag-fam-name">पत्तागोभी 2026</span>  <span class="ag-state" data-state="archive">संग्रह</span>  <span class="ag-fam-blurb">पूरा हो चुका सीज़न, जैसा खत्म हुआ</span>
+</a>        <a class="ag-fam-compact" data-site="dash" href="/dashboard/hi/">
+  <span class="ag-fam-name">डैशबोर्ड</span>  <span class="ag-fam-blurb">खेत के स्टेशन की हर रीडिंग</span>
+</a>        <a class="ag-fam-compact" data-site="weather" href="/weather/hi/">
+  <span class="ag-fam-name">मौसम</span>  <span class="ag-state" data-state="beta">बीटा</span>  <span class="ag-fam-blurb">खेत और ज़िले का पूर्वानुमान</span>
+</a>        <a class="ag-fam-compact" data-site="water" href="/groundwater/hi/">
+  <span class="ag-fam-name">भूजल</span>  <span class="ag-fam-blurb">ज़िले भर में भूजल का स्तर</span>
+</a>        <a class="ag-fam-compact" data-site="greenhouse" href="/greenhouse/">
+  <span class="ag-fam-name">ग्रीनहाउस प्रभाव</span>  <span class="ag-fam-blurb">ग्रीनहाउस प्रभाव कैसे काम करता है</span>
+</a>      </nav>
+    </div>
+    <div class="sheet-actions sheet-group">
+      <a class="sheet-pill" href="/dashboard/hi/">डैशबोर्ड</a>          </div>
+  </div>
+</header>
+<main id="main" class="ag-main" lang="hi">
+<h1>आज आलू में ख़तरा</h1>
+<div class="ag-farmer" data-sw="/hi/use/farmers/sw.js">
+<p class="ag-now-chip"><span class="ag-state" data-state="asof">रीडिंग का इंतज़ार</span></p>
+<section id="today" class="ag-sec" aria-labelledby="today-h" data-say="बुवाई की योजना लगभग 25 नवंबर 2026 की थी। खेत की नई रीडिंग का इंतज़ार है। यह छिड़काव की सलाह नहीं है।">
+<h2 id="today-h">आज आलू में ख़तरा</h2>
+<p class="ag-big-words">बुवाई की योजना लगभग 25 नवंबर 2026 की थी। खेत की नई रीडिंग का इंतज़ार है।</p>
+<p class="ag-fresh" data-freshness data-saved="0"><span class="live">रीडिंग का इंतज़ार</span><span class="saved">सहेजी हुई प्रति</span></p>
+<p><button type="button" class="ag-btn" data-listen hidden>सुनें</button></p>
+</section>
+
+<section id="todo" class="ag-sec" aria-labelledby="todo-h">
+<h2 id="todo-h">क्या करें</h2>
+<ul class="ag-todo"><li>खेत का चक्कर लगाइए।</li>
+<li>निचली पत्तियों को पलटकर नीचे देखिए।</li></ul>
+<p class="ag-not-spray">यह छिड़काव की सलाह नहीं है</p>
+</section>
+
+<section id="official" class="ag-sec" aria-labelledby="official-h">
+<h2 id="official-h">सरकारी सलाह</h2>
+<p>सरकारी सलाह मानिए: IMD मोदीपुरम, CPRI, अपना KVK।</p>
+<ul class="ag-links">
+<li><a href="https://mausam.imd.gov.in/imd_latest/contents/agromet/advisory/national_english_ERFS.php" rel="noopener">IMD कृषि-मौसम बुलेटिन</a><sup class="ag-fn"><a href="#src-link_imd_modipuram" aria-label="स्रोत: IMD कृषि-मौसम बुलेटिन">†</a></sup></li>
+<li><a href="https://cpri.icar.gov.in/" rel="noopener">सीपीआरआई (CPRI)</a><sup class="ag-fn"><a href="#src-link_cpri" aria-label="स्रोत: सीपीआरआई (CPRI)">†</a></sup></li>
+<li><a href="https://kvk.icar.gov.in/" rel="noopener">केवीके पोर्टल</a><sup class="ag-fn"><a href="#src-link_kvk" aria-label="स्रोत: केवीके पोर्टल">†</a></sup></li>
+</ul>
+</section>
+
+<p class="ag-share"><a class="ag-btn" href="https://wa.me/?text=%E0%A4%96%E0%A5%87%E0%A4%A4%20%E0%A4%95%E0%A5%80%20%E0%A4%A8%E0%A4%88%20%E0%A4%B0%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%82%E0%A4%97%20%E0%A4%89%E0%A4%AA%E0%A4%B2%E0%A4%AC%E0%A5%8D%E0%A4%A7%20%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82%20%E0%A4%B9%E0%A5%88%E0%A4%82%E0%A5%A4%20%E0%A4%AF%E0%A4%B9%20%E0%A4%9B%E0%A4%BF%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A4%BE%E0%A4%B5%20%E0%A4%95%E0%A5%80%20%E0%A4%B8%E0%A4%B2%E0%A4%BE%E0%A4%B9%20%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82%20%E0%A4%B9%E0%A5%88%E0%A5%A4%20https%3A%2F%2Fagrisync.tech%2Fhi%2Fuse%2Ffarmers%2Ftoday%2F" rel="noopener">WhatsApp पर भेजें</a></p>
+</div><section id="sources" class="ag-sources" aria-labelledby="sources-h">
+<h2 id="sources-h">स्रोत</h2>
+<ul>
+<li id="src-link_imd_modipuram">IMD कृषि-मौसम बुलेटिन: भारत मौसम विज्ञान विभाग, कृषि-मौसम सलाह सेवा</li>
+<li id="src-link_cpri">सीपीआरआई (CPRI): ICAR-केंद्रीय आलू अनुसंधान संस्थान, आधिकारिक साइट</li>
+<li id="src-link_kvk">केवीके पोर्टल: ICAR केवीके पोर्टल</li>
+</ul>
+</section>
+<p class="ag-contact">संपर्क <a href="mailto:hello@agrisync.tech">hello@agrisync.tech</a></p>
+</main>
+<footer class="ag-foot night">
+  <div class="ag-foot-wrap">
+    <p class="ag-foot-line">एक व्यक्ति ने बनाया, हापुड़, पश्चिमी उत्तर प्रदेश में एक परिवार के खेत से</p>
+    <nav class="ag-foot-groups" aria-label="सभी AgriSync साइटें">      <div class="ag-foot-col">
+        <p class="ag-k">सीज़न</p>
+        <ul>          <li><a data-site="potato" href="/hi/potato/2026-27/" aria-current="page">आलू 2026–27</a></li>          <li><a data-site="cabbage-2026" href="/hi/cabbage/2026/">पत्तागोभी 2026</a></li>        </ul>
+      </div>      <div class="ag-foot-col">
+        <p class="ag-k">साइटें</p>
+        <ul>          <li><a data-site="home" href="/hi/">AgriSync</a></li>          <li><a data-site="dash" href="/dashboard/hi/">डैशबोर्ड</a></li>          <li><a data-site="weather" href="/weather/hi/">मौसम</a></li>          <li><a data-site="water" href="/groundwater/hi/">भूजल</a></li>          <li><a data-site="greenhouse" href="/greenhouse/">ग्रीनहाउस प्रभाव</a></li>        </ul>
+      </div>    </nav>
+    <p class="ag-foot-ver">© 2026 AgriSync<a class="ag-return" href="#ag-page-start">ऊपर जाएँ <span aria-hidden="true">↑</span></a></p>
+    <p class="ag-wordmark" aria-hidden="true">AgriSync</p>
+  </div>
+</footer>
+<script defer src="/ds/v1/nav.js"></script>
+<script defer src="/static/beacon.8ac142d0d9.js"></script>
+<script defer src="/static/farmer.38d347f6bd.js"></script>
+<script defer src="/static/listen.eb61623f8a.js"></script>
+</body>
+</html>

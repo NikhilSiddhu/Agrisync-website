@@ -1,0 +1,5 @@
+name,area_km2,source
+Hapur district,1145,India-WRIS
+0.25 degree grid cell,680.0,NASA GRACE-DA
+Smallest area GRACE separates,90000,GRACE / GRACE-FO
+GRACE box,243000,GRACE / GRACE-FO

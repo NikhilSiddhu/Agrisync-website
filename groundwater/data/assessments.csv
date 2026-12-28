@@ -1,0 +1,67 @@
+year,level,name,extractable_ham,extraction_ham,stage_pct,category,flags,source_url,page
+2017,district,Amroha,47037.04,49189.05,104.58,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1687259373143689384file.pdf,110
+2017,district,Baghpat,37773.55,35067.77,92.84,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1687259373143689384file.pdf,110
+2017,district,Bulandshahr,158312.47,141664.36,89.48,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1687259373143689384file.pdf,110
+2017,district,Gautam Buddh Nagar,60546.55,66395.26,109.66,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1687259373143689384file.pdf,110
+2017,district,Ghaziabad,37028.97,47530.76,128.36,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1687259373143689384file.pdf,110
+2017,district,Hapur,45780.67,49141.16,107.34,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1687259373143689384file.pdf,110
+2017,district,Meerut,71928.34,60428.57,84.01,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1687259373143689384file.pdf,111
+2020,district,Amroha,50821.88,48990.55,96.4,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf,139
+2020,district,Baghpat,35906.31,35151.61,97.9,,domestic_implausible,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf,139
+2020,district,Bulandshahr,151760.0,138676.25,91.38,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf,139
+2020,district,Gautam Buddh Nagar,61235.19,62164.81,101.52,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf,139
+2020,district,Ghaziabad,39537.27,45062.54,113.97,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf,139
+2020,district,Hapur,49239.51,49330.07,100.18,,domestic_implausible,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf,139
+2020,district,Meerut,79096.17,61453.22,77.69,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf,140
+2022,district,Amroha,50455.1,47390.04,93.93,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686215995950835934file.pdf,154
+2022,district,Baghpat,33433.21,34533.64,103.29,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686215995950835934file.pdf,154
+2022,district,Bulandshahr,144590.97,139261.6,96.31,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686215995950835934file.pdf,154
+2022,district,Gautam Buddh Nagar,47661.1,49434.12,103.72,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686215995950835934file.pdf,154
+2022,district,Ghaziabad,37874.88,46490.4,122.75,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686215995950835934file.pdf,154
+2022,district,Hapur,43691.74,43458.32,99.47,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686215995950835934file.pdf,154
+2022,district,Meerut,76990.66,59145.36,76.82,,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686215995950835934file.pdf,155
+2023,district,Amroha,73366.5,67310.1,91.75,,recharge_jump,https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17056512151889452705file.pdf,191
+2023,district,Baghpat,33550.58,32585.21,97.12,,,https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17056512151889452705file.pdf,191
+2023,district,Bulandshahr,145062.77,138628.73,95.56,,,https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17056512151889452705file.pdf,191
+2023,district,Gautam Buddh Nagar,47178.39,49440.49,104.79,,,https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17056512151889452705file.pdf,191
+2023,district,Ghaziabad,37507.76,46191.34,123.15,,,https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17056512151889452705file.pdf,191
+2023,district,Hapur,45956.32,45035.34,98.0,,domestic_implausible,https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17056512151889452705file.pdf,191
+2023,district,Meerut,75403.27,58262.16,77.27,,,https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17056512151889452705file.pdf,192
+2024,district,Amroha,50307.38,48240.68,95.89,,,https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17387543101433268167file.pdf,195
+2024,district,Baghpat,32735.71,31407.67,95.94,,,https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17387543101433268167file.pdf,195
+2024,district,Bulandshahr,145393.42,138101.49,94.98,,,https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17387543101433268167file.pdf,195
+2024,district,Gautam Buddh Nagar,44663.98,47817.71,107.06,,,https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17387543101433268167file.pdf,195
+2024,district,Ghaziabad,38539.92,47805.78,124.04,,,https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17387543101433268167file.pdf,195
+2024,district,Hapur,46636.03,44644.87,95.73,,domestic_implausible,https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17387543101433268167file.pdf,195
+2024,district,Meerut,77691.2,59761.67,76.92,,,https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17387543101433268167file.pdf,196
+2025,district,Amroha,49625.42,46188.96,93.08,,,https://cgwb.gov.in/cgwbpnm/download/1741,199
+2025,district,Baghpat,32081.15,30768.84,95.91,,,https://cgwb.gov.in/cgwbpnm/download/1741,199
+2025,district,Bulandshahr,147761.22,137622.32,93.14,,,https://cgwb.gov.in/cgwbpnm/download/1741,199
+2025,district,Gautam Buddh Nagar,46373.89,48788.68,105.21,,,https://cgwb.gov.in/cgwbpnm/download/1741,199
+2025,district,Ghaziabad,37947.69,46960.59,123.75,,,https://cgwb.gov.in/cgwbpnm/download/1741,199
+2025,district,Hapur,47504.82,44619.39,93.93,,domestic_implausible,https://cgwb.gov.in/cgwbpnm/download/1741,199
+2025,district,Meerut,80421.9,63441.9,78.89,,,https://cgwb.gov.in/cgwbpnm/download/1741,200
+2017,block,Dholana,,,,Semi-critical,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686056081379723679file.pdf,107
+2017,block,Garh,,,,Over-exploited,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686056081379723679file.pdf,107
+2017,block,Hapur,,,112.42,Over-exploited,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf,390
+2017,block,Simbholi,,,102.44,Over-exploited,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf,390
+2020,block,Dholana,,,,Semi-critical,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686115196211680191file.pdf,160
+2020,block,Garh,,,,Over-exploited,,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/1686115196211680191file.pdf,160
+2020,block,Hapur,,,96.87,Critical,source_duplicate_suspect,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf,390
+2020,block,Simbholi,,,96.87,Critical,source_duplicate_suspect,http://cgwb.gov.in/cgwbpnm/public/uploads/documents/16872615581345047562file.pdf,390
+2022,block,Dholana,8584.53,7698.81,89.68,Semi-critical,,https://upgwd.gov.in/MediaGallery/ER22Eng.pdf,202; 255; 275
+2022,block,Garh,16092.25,17722.54,110.13,Over-exploited,,https://upgwd.gov.in/MediaGallery/ER22Eng.pdf,202; 255; 275
+2022,block,Hapur,7070.93,6699.45,94.75,Critical,,https://upgwd.gov.in/MediaGallery/ER22Eng.pdf,202; 255; 275
+2022,block,Simbholi,11944.03,11337.52,94.92,Critical,,https://upgwd.gov.in/MediaGallery/ER22Eng.pdf,202; 255; 275
+2023,block,Dholana,8375.27,7451.23,88.97,Semi-critical,domestic_implausible,https://cgwb.gov.in/cgwbpnm/download/1292,294; 327
+2023,block,Garh,16335.03,17052.61,104.39,Over-exploited,domestic_implausible,https://cgwb.gov.in/cgwbpnm/download/1292,294; 327
+2023,block,Hapur,9834.79,9551.56,97.12,Critical,domestic_implausible,https://cgwb.gov.in/cgwbpnm/download/1292,294; 327
+2023,block,Simbholi,11411.23,10979.94,96.22,Critical,domestic_implausible,https://cgwb.gov.in/cgwbpnm/download/1292,294; 327
+2024,block,Dholana,8824.93,7656.69,86.76,Semi-critical,domestic_implausible,https://cgwb.gov.in/cgwbpnm/download/1534,293; 326
+2024,block,Garh,17399.08,17172.61,98.7,Critical,domestic_implausible,https://cgwb.gov.in/cgwbpnm/download/1534,293; 326
+2024,block,Hapur,8867.14,8599.27,96.98,Critical,domestic_implausible,https://cgwb.gov.in/cgwbpnm/download/1534,293; 326
+2024,block,Simbholi,11544.88,11216.3,97.15,Critical,domestic_implausible,https://cgwb.gov.in/cgwbpnm/download/1534,293; 326
+2025,block,Dholana,8932.83,7569.21,84.73,Semi-critical,domestic_implausible,https://cgwb.gov.in/cgwbpnm/download/2125,264; 293
+2025,block,Garh,16254.46,15964.93,98.22,Critical,domestic_implausible,https://cgwb.gov.in/cgwbpnm/download/2125,264; 294
+2025,block,Hapur,9176.23,8578.96,93.49,Critical,domestic_implausible,https://cgwb.gov.in/cgwbpnm/download/2125,264; 294
+2025,block,Simbholi,13141.3,12506.29,95.17,Critical,domestic_implausible,https://cgwb.gov.in/cgwbpnm/download/2125,264; 294

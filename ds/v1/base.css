@@ -1,0 +1,57 @@
+/* AgriSync design system 1.0.0 : base (type, focus, motion, Hindi). Needs tokens.css first. */
+html {
+  scroll-padding-top: 84px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--ag-paper);
+  color: var(--ag-ink);
+  font-family: var(--ag-sans);
+  font-size: var(--ag-fs-body);
+  line-height: 1.55;
+}
+
+/* Headings: condensed caps in sans, the second half of a heading in display italic. */
+h1, h2, h3 { margin: 0; font-family: var(--ag-sans); font-weight: 600; font-stretch: 78%; text-transform: uppercase; }
+h1 { font-size: var(--ag-fs-hero); line-height: .95; }
+h2 { font-size: var(--ag-fs-h2); line-height: 1; }
+h3 { font-size: var(--ag-fs-h3); line-height: 1.2; }
+h1 em, h2 em, h3 em { font-family: var(--ag-display); font-style: italic; font-weight: 400; font-stretch: 100%; text-transform: none; }
+small, .ag-small { font-size: var(--ag-fs-small); }
+
+/* Labels: mono, uppercase, tracked, never under 12 px. */
+.ag-label { font-family: var(--ag-mono); font-size: var(--ag-fs-label); letter-spacing: .12em; text-transform: uppercase; }
+
+/* Every number is tabular. */
+.num { font-variant-numeric: tabular-nums; }
+
+:focus-visible { outline: 2px solid var(--ag-leaf); outline-offset: 2px; }
+/* On night surfaces the leaf ring is only ~2.5:1; sprout is above 3:1 there. */
+.night :focus-visible, .ag-foot :focus-visible { outline-color: var(--ag-sprout); }
+
+/* Hindi: no caps, no tracking (it breaks the headstroke), taller lines; weight replaces condensed caps. */
+:lang(hi) {
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.65;
+  font-family: var(--ag-sans-hi);
+}
+:lang(hi) h1, :lang(hi) h2, :lang(hi) h3 { font-stretch: 100%; line-height: 1.3; }
+:lang(hi) em, :lang(hi) .ag-display { font-family: var(--ag-display-hi); }
+
+/* Reduced motion: nothing moves, changes are opacity only. */
+@media (prefers-reduced-motion: reduce) {
+  :root { --ag-t-fast: .01ms; --ag-t-mid: .01ms; --ag-t-sheet: .01ms; --ag-t-close: .01ms; --ag-t-reveal: .01ms; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}

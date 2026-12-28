@@ -1,0 +1,90 @@
+/* The two simulations (cards 6 and 7). Loaded with them, never in the first view. --gh-* tokens only.
+   The DS table disclosure (details.ag-table) is used as it is; .gh-sim-table only adjusts this copy. */
+.gh-mount { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gh-s-3); margin: var(--gh-s-4) 0; }
+
+/* the picture: a canvas under HTML labels. On a phone it runs almost to the card's edge. */
+.gh-sim-pic { position: relative; height: 320px; overflow: hidden; border-radius: 6px; background: var(--gh-night); }
+.gh-sim-pic canvas { display: block; width: 100%; height: 100%; }
+.gh-sim-label {
+  position: absolute; top: 0; left: 0; max-width: 100%;
+  font: 400 13px/1.35 var(--gh-sys); white-space: nowrap; pointer-events: none;
+}
+.gh-on-dark { color: var(--gh-on-night); }
+.gh-strong { font-weight: 700; }
+.gh-center { text-align: center; white-space: normal; }
+.gh-chip { padding: 2px 8px; border-radius: var(--gh-r-pill); background: var(--gh-card); color: var(--gh-ink); font-weight: 700; }
+.gh-quiet { font-weight: 400; color: var(--gh-ink-2); }
+/* hours under the curve, which starts 36px in (GUTTER in daynight-view.js) */
+.gh-sim-hours { position: relative; height: 20px; margin-top: calc(-1 * var(--gh-s-2)); font-size: 13px; line-height: 20px; color: var(--gh-ink-2); }
+.gh-sim-hours span { position: absolute; white-space: nowrap; transform: translateX(-50%); }
+.gh-sim-hours span:nth-child(1) { left: 36px; transform: none; }
+.gh-sim-hours span:nth-child(2) { left: calc(27px + 25%); }
+.gh-sim-hours span:nth-child(3) { left: calc(18px + 50%); }
+.gh-sim-hours span:nth-child(4) { left: calc(9px + 75%); }
+.gh-sim-hours span:nth-child(5) { right: 0; transform: none; }
+
+.gh-sim-key { display: flex; flex-wrap: wrap; gap: 4px var(--gh-s-4); margin: 0; padding: 0; list-style: none; font-size: var(--gh-fs-small); color: var(--gh-ink-2); }
+.gh-sim-key li { display: flex; align-items: baseline; gap: 8px; margin: 0; }
+.gh-sim-mark { flex: none; width: 14px; height: 12px; border-radius: 2px; }
+.gh-mark-bar { background: linear-gradient(var(--gh-div-m1), var(--gh-sun)); }
+.gh-mark-cold { background: var(--gh-div-m1); }
+.gh-mark-warm { background: var(--gh-sun); }
+.gh-mark-fixed { background: var(--gh-hot); }
+.gh-mark-rising { background: var(--gh-div-p1); }
+.gh-mark-line { width: 22px; height: 0; border-top: 4px solid var(--gh-hot); border-radius: 0; transform: translateY(-4px); }
+.gh-mark-dash { width: 22px; height: 0; border-top: 2px dashed var(--gh-ink-2); border-radius: 0; transform: translateY(-4px); }
+.gh-sim-note { margin: 0; font-size: var(--gh-fs-small); color: var(--gh-ink-2); }
+
+/* the shared slider */
+.gh-sim-controls { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gh-s-5); }
+.gh-slider-head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--gh-s-3); }
+.gh-slider-label { font-weight: 700; }
+.gh-slider-value { font-weight: 700; text-align: right; }
+.gh-slider-row { display: flex; align-items: center; gap: var(--gh-s-2); }
+.gh-slider button {
+  min-width: 44px; min-height: 44px; border: 1px solid var(--gh-ink-3); border-radius: var(--gh-r-pill);
+  background: var(--gh-card); color: var(--gh-ink); font: inherit; cursor: pointer; touch-action: manipulation;
+}
+.gh-slider button:hover { background: var(--gh-paper-2); }
+.gh-slider button:focus-visible, .gh-slider input:focus-visible { outline: 3px solid var(--gh-leaf); outline-offset: 2px; }
+.gh-dec, .gh-inc { flex: none; font-size: 22px !important; line-height: 1; }
+.gh-slider button[aria-disabled="true"] { color: var(--gh-ink-3); border-color: var(--gh-rule); cursor: default; }
+.gh-slider input {
+  -webkit-appearance: none; appearance: none; flex: 1; min-width: 0; height: 44px; margin: 0;
+  background: none; cursor: pointer; touch-action: pan-y;
+}
+.gh-slider input::-webkit-slider-runnable-track {
+  height: 8px; border-radius: 4px;
+  background: linear-gradient(90deg, var(--gh-ink) calc(var(--gh-at, 0) * 100%), var(--gh-ink-3) 0);
+}
+.gh-slider input::-moz-range-track { height: 8px; border-radius: 4px; background: var(--gh-ink-3); }
+.gh-slider input::-moz-range-progress { height: 8px; border-radius: 4px; background: var(--gh-ink); }
+.gh-slider input::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 28px; height: 28px; margin-top: -10px; border: 3px solid var(--gh-card);
+  border-radius: 50%; background: var(--gh-ink); box-shadow: 0 0 0 1px var(--gh-ink);
+}
+.gh-slider input::-moz-range-thumb { width: 22px; height: 22px; border: 3px solid var(--gh-card); border-radius: 50%; background: var(--gh-ink); box-shadow: 0 0 0 1px var(--gh-ink); }
+.gh-step-row { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; margin-top: 4px; }
+.gh-step-btn { padding: 6px 4px; border-radius: 10px !important; line-height: 1.25 !important; }
+.gh-step-name { display: block; font-size: var(--gh-fs-small); font-weight: 700; }
+.gh-step-note { display: block; font-size: 12px; }
+.gh-slider .gh-step-btn[aria-pressed="true"] { background: var(--gh-ink); border-color: var(--gh-ink); color: var(--gh-paper); }
+
+.gh-sim-table .ag-table-wrap th { letter-spacing: 0; text-transform: none; font-family: var(--gh-sys); }
+.gh-sim-table td, .gh-sim-table tbody th { font-variant-numeric: tabular-nums; color: var(--gh-ink); }
+.gh-mount + .gh-describe { margin-top: 0; }
+
+@media (max-width: 480px) {
+  .gh-sim-pic, .gh-sim-hours { margin-inline: calc(-1 * var(--gh-s-3)); }
+}
+@media (min-width: 768px) {
+  .gh-sim-pic { height: 380px; }
+  .gh-sim-label { font-size: 14px; }
+}
+@media print {
+  .gh-sim-controls, .gh-sim-table { display: none; }
+}
+@media (max-width: 340px) {
+  .gh-sim-hours span:nth-child(even) { display: none; }   /* midnight, noon, midnight: no room for five */
+  .gh-step-btn { padding-inline: 1px; }
+}

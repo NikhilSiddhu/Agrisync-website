@@ -1,0 +1,78 @@
+/* AgriSync design system 1.0.0 : inline SVG charts (design-system-spec 3.1 provenance marks, 5.8 chart rules).
+   Needs tokens.css and base.css first. Colour comes from tokens only; nothing here moves.
+
+   Markup (site/agrisync_site/charts.py):
+     <div class="ag-chart-scroll" role="region" tabindex="0" aria-label="..."> <svg class="ag-svg" width height> ... </svg> </div>
+     <table class="ag-chart-table" hidden> ... </table>        (the toggle that shows it belongs to the page)
+   Each SVG has explicit width and height equal to its natural size, so text is never below 12 px; on a phone the
+   region scrolls sideways, the page does not. */
+
+.ag-chart-scroll { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; }
+.ag-chart-scroll:focus-visible { outline: 2px solid var(--ag-leaf); outline-offset: 2px; }
+.ag-svg { display: block; max-width: none; font: 400 12px/1 var(--ag-sans); color: var(--ag-ink-2); }
+:lang(hi) .ag-svg { font-family: var(--ag-sans-hi); }
+.ag-svg text { fill: var(--ag-ink-2); font-size: 12px; }
+
+/* The odds line. measured: solid 1.5 px ink. filled: the same at 45 %. reconstructed: dashed (the dash is an attribute). */
+.ag-svg .ag-line { fill: none; stroke: var(--ag-ink); stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+.ag-svg .ag-line.ag-filled { opacity: .45; }
+.ag-svg .ag-line.ag-reconstructed { stroke: var(--ag-ink-2); stroke-linecap: butt; }
+
+/* What was shown at the time: hollow rings, never joined to the line. */
+.ag-svg .ag-ring { fill: var(--ag-paper); stroke: var(--ag-ink); stroke-width: 1.5; }
+
+/* The 10 to 90 % range, with soft vertical edges. */
+.ag-band { stroke: none; }
+.ag-band-stop { stop-color: var(--ag-ink-3); }
+
+/* Faults: 45 degree hatch, ink-3 at 12 %, with the label written in the chart. */
+.ag-hatch-line { stroke: var(--ag-ink-3); stroke-width: 2; opacity: .12; }
+.ag-fault { stroke: none; }
+.ag-fault-edge { stroke: var(--ag-ink-3); stroke-width: 1; stroke-dasharray: 2 3; }
+.ag-fault-label { fill: var(--ag-ink); font-weight: 500; paint-order: stroke; stroke: var(--ag-paper); stroke-width: 3px; stroke-linejoin: round; }
+
+/* Axes, thresholds. */
+.ag-baseline { stroke: var(--ag-ink-3); stroke-width: 1; }
+.ag-tick { stroke: var(--ag-ink-3); stroke-width: 1; }
+.ag-thr { stroke: var(--ag-ink-3); stroke-width: 1; stroke-dasharray: 1 4; stroke-linecap: round; }
+.ag-svg .ag-thr-label, .ag-svg .ag-axis-label, .ag-svg .ag-row-label { fill: var(--ag-ink-3); }
+.ag-svg .ag-key-text { fill: var(--ag-ink-2); }
+.ag-key { stroke: var(--ag-ink); stroke-width: 1.5; }
+.ag-key.ag-filled { opacity: .45; }
+.ag-key.ag-reconstructed { stroke: var(--ag-ink-2); }
+.ag-key-ring { fill: var(--ag-paper); stroke: var(--ag-ink); stroke-width: 1.5; }
+.ag-key-band { stroke: none; }
+
+/* One focusable rect per day. The value label and the rule appear on hover and keyboard focus, with no script. */
+.ag-day { fill: transparent; stroke: none; outline: none; cursor: crosshair; }
+.ag-day:focus-visible { stroke: var(--ag-leaf); stroke-width: 2; }
+.ag-day-rule { stroke: var(--ag-ink); stroke-width: 1; stroke-dasharray: 3 3; visibility: hidden; pointer-events: none; }
+.ag-svg .ag-day-val { fill: var(--ag-ink); font-weight: 500; visibility: hidden; pointer-events: none;
+  paint-order: stroke; stroke: var(--ag-paper); stroke-width: 3px; stroke-linejoin: round; }
+.ag-day:hover + .ag-day-rule, .ag-day:focus + .ag-day-rule { visibility: visible; }
+.ag-day:hover + .ag-day-rule + .ag-day-val, .ag-day:focus + .ag-day-rule + .ag-day-val { visibility: visible; }
+
+/* Walks: a marker on its own row, with a 24 px hit area. */
+.ag-walk { outline: none; cursor: default; }
+.ag-hit { fill: transparent; stroke: none; }
+.ag-walk:focus-visible .ag-hit { stroke: var(--ag-leaf); stroke-width: 2; }
+.ag-walk-mark { fill: var(--ag-water); stroke: none; }
+.ag-svg .ag-walk-n { fill: var(--ag-water); font-weight: 600; }
+
+/* NDVI: darker for greener. Five steps (the value text is at least 4.5:1 on each, tests/test_charts.py), none of them the only carrier of the number (the value and the table say it). */
+.ag-ndvi-swatch { stroke: var(--ag-ink-3); stroke-width: 1; outline: none; }   /* an edge, so the palest step is still visible */
+.ag-ndvi-swatch:focus-visible { stroke: var(--ag-ink); stroke-width: 2; }
+.ag-ndvi-0 { fill: color-mix(in srgb, var(--ag-leaf) 10%, var(--ag-paper)); }
+.ag-ndvi-1 { fill: color-mix(in srgb, var(--ag-leaf) 30%, var(--ag-paper)); }
+.ag-ndvi-2 { fill: color-mix(in srgb, var(--ag-leaf) 50%, var(--ag-paper)); }
+.ag-ndvi-3 { fill: color-mix(in srgb, var(--ag-leaf) 66%, var(--ag-paper)); }
+.ag-ndvi-4 { fill: var(--ag-leaf); }
+.ag-svg .ag-ndvi-val { fill: var(--ag-ink); font-weight: 500; stroke: none; pointer-events: none; }   /* ink on the pale steps ... */
+.ag-svg .ag-ndvi-val-on-4 { fill: var(--ag-paper); }                                                  /* ... paper on the darkest (6.5:1) */
+
+/* The table twin. */
+.ag-chart-table { width: 100%; border-collapse: collapse; margin-top: var(--ag-s-3); font-size: var(--ag-fs-small); }
+.ag-chart-table[hidden] { display: none; }
+.ag-chart-table caption { text-align: left; padding-bottom: var(--ag-s-2); color: var(--ag-ink-2); }
+.ag-chart-table th, .ag-chart-table td { padding: 6px 10px; text-align: left; border-bottom: 1px solid var(--ag-rule); font-variant-numeric: tabular-nums; }
+.ag-chart-table thead th { font: 500 var(--ag-fs-label)/1.2 var(--ag-mono); color: var(--ag-ink-3); }

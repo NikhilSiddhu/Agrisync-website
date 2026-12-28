@@ -1,0 +1,13 @@
+measure,years,n_years,mean_c,source
+season_cabbage_tmin,1951-1980,30,20.75,"IMD grid, Srivastava et al. (2009)"
+season_cabbage_tmin,1996-2025,30,21.51,"IMD grid, Srivastava et al. (2009)"
+winter_tmax,1951-1980,30,22.99,"IMD grid, Srivastava et al. (2009)"
+winter_tmax,1996-2024,29,22.11,"IMD grid, Srivastava et al. (2009)"
+season_potato_tmin,1951-1980,30,9.91,"IMD grid, Srivastava et al. (2009)"
+season_potato_tmin,1996-2024,29,10.58,"IMD grid, Srivastava et al. (2009)"
+annual_mean,1951-1980,30,24.9,"IMD grid, Srivastava et al. (2009)"
+annual_mean,1996-2025,30,25.06,"IMD grid, Srivastava et al. (2009)"
+annual_tmax,1951-1980,30,31.78,"IMD grid, Srivastava et al. (2009)"
+annual_tmax,1996-2025,30,31.54,"IMD grid, Srivastava et al. (2009)"
+annual_tmin,1951-1980,30,18.02,"IMD grid, Srivastava et al. (2009)"
+annual_tmin,1996-2025,30,18.58,"IMD grid, Srivastava et al. (2009)"

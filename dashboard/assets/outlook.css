@@ -1,0 +1,130 @@
+.ag-outlook{
+  --ao-sans:var(--ag-sans,"Instrument Sans",system-ui,sans-serif);
+  --ao-serif:var(--ag-display,"Instrument Serif",Georgia,serif);
+  --ao-mono:var(--ag-mono,"DM Mono",monospace);
+  container:ao-panel / inline-size;
+  isolation:isolate;box-sizing:border-box;margin:clamp(22px,3vw,42px) auto;
+  width:100%;max-width:1180px;overflow:hidden;border-radius:16px;
+  color:#f4f2ec;background:#0c1e16;font:400 16px/1.5 var(--ao-sans);
+  text-align:left;text-transform:none;letter-spacing:0;overflow-wrap:anywhere;
+}
+.ag-outlook:lang(hi){
+  --ao-sans:var(--ag-sans-hi,"Noto Sans Devanagari",sans-serif);
+  --ao-serif:var(--ag-display-hi,"Tiro Devanagari Hindi",serif);
+}
+.ag-outlook *{box-sizing:border-box}
+.ag-outlook [hidden]{display:none!important}
+.ag-outlook .ao-stage{
+  position:relative;isolation:isolate;display:grid;grid-template-columns:40% 56%;gap:4%;
+  padding:clamp(28px,3.7cqw,46px);align-items:center;
+  background:linear-gradient(165deg,#0a1b14,#153931);
+}
+.ag-outlook .ao-copy,.ag-outlook .ao-chart{min-width:0}
+.ag-outlook .ao-copy p,.ag-outlook .ao-details p{margin:0;padding:0;color:inherit}
+.ag-outlook .ao-copy .ao-kicker,.ag-outlook .ao-chart figcaption{
+  display:flex;align-items:center;gap:10px;font:400 12px/1.5 var(--ao-mono);
+  letter-spacing:.085em;text-transform:uppercase;color:#d3e8b4;
+}
+.ag-outlook .ao-kicker::before{content:"";width:19px;height:1px;background:currentColor}
+.ag-outlook .ao-copy .ao-title{
+  margin:15px 0 14px;padding:0;color:inherit;font:400 clamp(40px,5.4cqw,65px)/1 var(--ao-serif);
+  font-stretch:100%;letter-spacing:-.018em;text-transform:none;
+}
+.ag-outlook .ao-title em{font:400 1em/1 var(--ao-serif);color:inherit;letter-spacing:-.015em;text-transform:none}
+.ag-outlook .ao-copy .ao-basis{max-width:36ch;font:400 15px/1.55 var(--ao-sans);color:#e1e6de}
+.ag-outlook .ao-selection{display:flex;align-items:center;gap:clamp(14px,2.2cqw,28px);margin-top:21px;flex-wrap:wrap}
+.ag-outlook .ao-number{font:400 clamp(54px,6.3cqw,76px)/1 var(--ag-display,"Instrument Serif",serif);letter-spacing:-.02em;color:#d8eca9}
+.ag-outlook .ao-number small{font:400 .48em/1.3 var(--ag-display,"Instrument Serif",serif);vertical-align:top}
+.ag-outlook .ao-meta{display:grid;gap:4px;font:400 14px/1.4 var(--ao-sans);font-variant-numeric:tabular-nums}
+.ag-outlook .ao-meta [data-ao-models]{color:#d0daca}
+.ag-outlook .ao-chart{margin:0;padding:0;background:none;border:none;box-shadow:none}
+.ag-outlook .ao-chart figcaption{justify-content:space-between;flex-wrap:wrap;margin:0 2% 14px;color:#f4f2ec}
+.ag-outlook .ao-plot{position:relative}
+.ag-outlook .ao-plot .ao-curve{display:block;width:100%;height:auto;overflow:visible}
+.ag-outlook .ao-curve text{
+  text-anchor:middle;fill:#fffdf2;stroke:#15352b;stroke-width:3.5px;
+  paint-order:stroke;stroke-linejoin:round;font:400 clamp(16px,2cqw,21px)/1 var(--ao-mono);
+}
+.ag-outlook .ao-grid path{stroke:#eef4dc;opacity:.27;stroke-dasharray:3 5}
+.ag-outlook .ao-points{fill:#f7fcce}
+.ag-outlook .ao-extrema circle{fill:#f6f4d7;stroke:#10291c;stroke-width:2px}
+.ag-outlook .ao-extrema text{font:400 40px var(--ag-display,"Instrument Serif",Georgia,serif)}
+.ag-outlook .ao-cursor{display:none}
+.ag-outlook .ao-cursor path{stroke:#ffe3a1;stroke-dasharray:4 4;stroke-width:2}
+.ag-outlook .ao-cursor circle{fill:#ffedbc;stroke:#102719;stroke-width:3}
+.ag-outlook[data-ao-selected] .ao-cursor{display:inline}
+.ag-outlook .ao-plot input.ao-slider{
+  appearance:none;position:absolute;inset:0 auto 0 6.6667%;width:86.6666%;height:100%;opacity:0;
+  margin:0;padding:0;border:none;cursor:crosshair;touch-action:pan-y;
+}
+.ag-outlook input.ao-slider::-webkit-slider-thumb{appearance:none;width:1px;height:100%}
+.ag-outlook input.ao-slider::-moz-range-thumb{border:0;width:1px;height:100%}
+.ag-outlook .ao-plot:has(:focus-visible),.ag-outlook .ao-link:focus-visible{outline:2px solid #dbf2b0;outline-offset:5px}
+.ag-outlook .ao-bottom{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  padding:20px clamp(28px,3.7cqw,46px);border-top:1px solid #d4e2ca35;
+}
+.ag-outlook .ao-details{display:flex;flex-wrap:wrap;column-gap:22px;row-gap:4px;flex:1 1 26em}
+.ag-outlook .ao-details p{font:400 14px/1.5 var(--ao-sans);font-variant-numeric:tabular-nums}
+.ag-outlook .ao-details .ao-valid{color:#cfe9ae}
+.ag-outlook[data-ao-state="expired"] .ao-details .ao-valid{color:#ffdc96}
+.ag-outlook .ao-details .ao-source{flex-basis:100%;color:#bdcabf}
+.ag-outlook .ao-bottom a.ao-link{
+  display:inline-flex;align-items:center;gap:16px;min-height:46px;border-radius:100px;text-decoration:none;
+  padding:11px 18px;background:#f4f2ec;color:#0c1e16;font:600 15px/1.3 var(--ao-sans);
+}
+.ag-outlook .ao-link span{font:400 19px/1 system-ui}
+.ag-outlook .ao-bottom a.ao-link:hover{background:#d6edb1}
+.ag-outlook:lang(hi) .ao-copy .ao-title,.ag-outlook:lang(hi) .ao-title em{font-stretch:100%;line-height:1.3;letter-spacing:0}
+.ag-outlook:lang(hi) .ao-copy .ao-title{font-size:clamp(34px,4.45cqw,51px)}
+.ag-outlook:lang(hi) .ao-copy .ao-kicker,.ag-outlook:lang(hi) .ao-chart figcaption{
+  font:400 15px/1.45 var(--ao-sans);letter-spacing:0;text-transform:none;
+}
+@container ao-panel (max-width:790px){
+  .ag-outlook .ao-stage{grid-template-columns:100%;gap:24px;padding:24px clamp(16px,5cqw,36px) 0;background:#0c211b}
+  .ag-outlook .ao-copy .ao-basis{max-width:none}
+  .ag-outlook .ao-copy .ao-title{font-size:clamp(39px,11.2cqw,58px);margin:9px 0}
+  .ag-outlook:lang(hi) .ao-copy .ao-title{font-size:clamp(31px,9.5cqw,49px)}
+  .ag-outlook .ao-selection{margin-top:12px}
+  .ag-outlook .ao-chart{padding-bottom:18px}
+  .ag-outlook .ao-chart figcaption{letter-spacing:.03em;margin:0 0 8px}
+  .ag-outlook .ao-curve text{font-size:21px}
+  .ag-outlook .ao-extrema text{font-size:40px}
+  .ag-outlook .ao-bottom{padding:18px clamp(16px,5cqw,36px) 22px}
+  .ag-outlook .ao-details{flex-basis:22em}
+}
+@container ao-panel (max-width:440px){
+  .ag-outlook .ao-curve text{font-size:26px}
+  .ag-outlook .ao-extrema text{font-size:43px}
+  .ag-outlook .ao-chart figcaption{font-size:11.5px;gap:3px}
+  .ag-outlook .ao-meta{font-size:13px}
+  .ag-outlook .ao-selection{gap:12px}
+  .ag-outlook .ao-number{font-size:50px}
+}
+.ag-outlook .ao-controls{display:flex;gap:14px;align-items:center;justify-content:center;font-size:14px;margin-top:10px}
+.ag-outlook .ao-controls button{background:none;border:1px solid #b2c79a88;border-radius:50%;color:inherit;height:44px;width:44px;font:400 19px/1 system-ui;cursor:pointer}
+.ag-outlook .ao-controls button:hover{background:#b2c79a22}
+.ag-outlook .ao-controls button[aria-disabled=true]{opacity:.52;cursor:default}
+.ag-outlook .ao-controls button:focus-visible{outline-color:currentColor}
+.ag-outlook .ao-bars{stroke:#bfd2b3;stroke-width:1;opacity:.34}
+.ag-outlook .ao-extrema text{font-size:35px}
+.ag-outlook .ao-curve .ao-cursor{pointer-events:none}
+.ag-main:has(.ag-cap-hero) .ag-outlook{border-top:1px solid var(--ag-rule);border-radius:0;border-bottom:1px solid var(--ag-rule);color:var(--ag-ink);background:none}
+.ag-cap-hero~.ag-outlook .ao-stage{background:none;padding-inline:0}
+.ag-cap-hero~.ag-outlook .ao-bottom{border-top:1px solid var(--ag-rule);padding-inline:0}
+.ag-cap-hero~.ag-outlook :is(.ao-kicker,.ao-copy .ao-basis,.ao-chart figcaption,.ao-source,.ao-details .ao-valid,.ao-meta [data-ao-models]){color:var(--ag-ink-2)}
+.ag-cap-hero~.ag-outlook .ao-details .ao-valid{color:var(--ag-leaf)}
+.ag-cap-hero~.ag-outlook[data-ao-state=expired] .ao-details .ao-valid{color:#824315}
+.ag-cap-hero~.ag-outlook .ao-number{color:var(--ag-leaf)}
+.ag-cap-hero~.ag-outlook .ao-copy .ao-title{font-size:clamp(36px,4.1cqw,56px)}
+.ag-cap-hero~.ag-outlook .ao-link{color:var(--ag-paper);background:var(--ag-ink)}
+.ag-cap-hero~.ag-outlook .ao-link:hover{background:var(--ag-leaf)}
+.ag-cap-hero~.ag-outlook .ao-curve text{stroke:var(--ag-paper);fill:var(--ag-ink)}
+.ag-cap-hero~.ag-outlook .ao-plot:has(:focus-visible),.ag-cap-hero~.ag-outlook .ao-link:focus-visible{outline-color:var(--ag-leaf)}
+.ag-cap-hero~.ag-outlook .ao-grid path{stroke:#77846e}
+.ag-cap-hero~.ag-outlook .ao-bars{stroke:#738b5c;stroke-width:12px;opacity:.71;stroke-linecap:round}
+.ag-cap-hero~.ag-outlook .ao-curve polyline{stroke:none}
+.ag-cap-hero~.ag-outlook .ao-extrema circle{fill:var(--ag-paper)}
+.ag-cap-hero~.ag-outlook .ao-cursor path{stroke:#80511d}
+.ag-cap-hero~.ag-outlook .ao-cursor circle{fill:#f5ce84}
+.ag-cap-hero~.ag-outlook .ao-points{fill:var(--ag-leaf)}

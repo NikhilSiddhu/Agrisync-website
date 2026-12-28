@@ -1,0 +1,145 @@
+{
+ "generated_at": "2026-12-24T18:48:19+05:30",
+ "headline": {
+  "en": "The newest official readings are 55 months old. Here is what they showed: about 14 m (46 ft) down before the monsoon of 2022, across 2 wells at 9–19 m (29–63 ft). The trend then was falling about 0.6 m a year (range 0.1–0.7).",
+  "hi": "सबसे नई सरकारी रीडिंग 55 महीने पुरानी हैं। उन्होंने यह दिखाया: मानसून 2022 से पहले भूजल लगभग 14 मीटर (46 फ़ुट) नीचे था, 2 कुओं में 9–19 मीटर (29–63 फ़ुट)। तब हर साल लगभग 0.6 मीटर गिरावट थी (सीमा 0.1–0.7)।"
+ },
+ "wells": {
+  "count": 2,
+  "n_in_headline": 2,
+  "all_hapur_wells": 87,
+  "newest": "2023-01-31",
+  "newest_any": "2026-12-19",
+  "age_state": "stale",
+  "age_months": 55.5,
+  "value_age_state": "stale",
+  "value_age_months": 55.5,
+  "tense": "past",
+  "pre_years": [
+   2022,
+   2022
+  ],
+  "depth_range_m": [
+   8.76,
+   19.33
+  ],
+  "median_m": 14.04,
+  "trend_range": {
+   "low": 0.1389,
+   "high": 0.7153,
+   "median": 0.5515,
+   "label": "falling",
+   "n_wells": 2
+  },
+  "provenance": {
+   "unit": "m",
+   "source": "CGWB and UPGW via India-WRIS",
+   "kind": "measured",
+   "footprint": "wells in Hapur district",
+   "date": "2022-05-15"
+  }
+ },
+ "blocks": {
+  "year": 2025,
+  "as_of": "2025-03-31",
+  "categories": {
+   "Semi-critical": 1,
+   "Critical": 3
+  },
+  "by_block": {
+   "Hapur": "Critical",
+   "Simbhawali": "Critical",
+   "Garh Mukteshwar": "Critical",
+   "Dhaulana": "Semi-critical"
+  },
+  "provenance": {
+   "unit": "blocks",
+   "source": "CGWB groundwater resource assessment 2025",
+   "kind": "official_estimate",
+   "footprint": "assessment block",
+   "date": "2025-03-31"
+  }
+ },
+ "region": {
+  "week": "2026-12-21",
+  "hapur_pct": 17.0667724609375,
+  "punjab_pct": 1.5384615659713745,
+  "india_median": 12.569775581359863,
+  "provenance": {
+   "unit": "percentile",
+   "source": "NASA GRACE-DA (GDAS), hosted by UNL",
+   "kind": "modelled",
+   "footprint": "0.25° cell; gravity detail no finer than about 150,000 km²",
+   "date": "2026-12-21"
+  }
+ },
+ "rain": {
+  "year": 2026,
+  "range_mm": {
+   "low": 710.5,
+   "high": 987.1,
+   "low_source": "era5",
+   "high_source": "chirps"
+  },
+  "by_source": {
+   "era5": {
+    "mm": 710.5,
+    "unit": "mm",
+    "source": "ERA5 via Open-Meteo",
+    "kind": "modelled",
+    "footprint": "0.25° grid cell at Hapur town",
+    "date": "2026-09-30"
+   },
+   "chirps": {
+    "mm": 987.1,
+    "unit": "mm",
+    "source": "CHIRPS v3",
+    "kind": "modelled",
+    "footprint": "0.05° cell (about 5 km) at Hapur town",
+    "date": "2026-09-30"
+   }
+  },
+  "missing": [
+   "imd"
+  ],
+  "n_sources": 2
+ },
+ "sources": {
+  "wris": {
+   "state": "overdue",
+   "newest": "2026-12-19",
+   "next_expected": "2026-12-26",
+   "down_since": null
+  },
+  "gdas": {
+   "state": "live",
+   "newest": "2026-12-21",
+   "next_expected": "2026-12-28",
+   "down_since": null
+  },
+  "era5": {
+   "state": "overdue",
+   "newest": "2026-12-18",
+   "next_expected": "2026-12-25",
+   "down_since": null
+  },
+  "chirps": {
+   "state": "live",
+   "newest": "2026-11-30",
+   "next_expected": "2026-12-30",
+   "down_since": null
+  },
+  "csr": {
+   "state": "overdue",
+   "newest": "2026-10-31",
+   "next_expected": "2026-12-07",
+   "down_since": null
+  },
+  "gsfc": {
+   "state": "frozen",
+   "newest": "2026-06-30",
+   "next_expected": "unknown",
+   "down_since": null
+  }
+ }
+}

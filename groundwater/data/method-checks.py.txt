@@ -1,0 +1,41 @@
+"""Reproduce the two historical Method checks with Python 3, offline.
+
+Save this file with hapur-pz-may.csv and assessments.csv in one directory.
+Run python3 method-checks.py.txt from that directory. Positive slopes
+describe a deepening water table. Both dates below are calendar years.
+"""
+import csv
+from itertools import combinations
+from statistics import median
+
+
+def read(name):
+    with open(name, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+# CGWB, Ground Water Year Book, Uttar Pradesh 2022-23, PDF page 199.
+points = sorted((int(r["year"]), float(r["depth_m"])) for r in read("hapur-pz-may.csv"))
+if [x for x, y in points] != [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022]:
+    raise ValueError("Unexpected May coverage")
+slope = median((b-a)/(j-i) for (i,a),(j,b) in combinations(points, 2))
+print("Hapur-Pz annual change in depth (metres)", round(slope, 4), "CGWB", 0.5249)
+if not abs(slope-0.5249) <= 0.10:
+    raise ValueError("Trend outside comparison tolerance")
+
+# Compare published stage with annual extraction divided by extractable water.
+errors = {}
+for row in read("assessments.csv"):
+    year = int(row["year"])
+    if year not in (2017, 2020, 2022, 2023, 2024, 2025):
+        continue
+    if not all(row[k] for k in ("extraction_ham","extractable_ham","stage_pct")):
+        continue
+    key = year, row["level"], row["name"]
+    if key in errors:
+        raise ValueError("Repeated assessment")
+    calculated = 100 * float(row["extraction_ham"]) / float(row["extractable_ham"])
+    errors[key] = abs(calculated - float(row["stage_pct"]))
+if len(errors) != 58 or not all(d <= 0.05 for d in errors.values()):
+    raise ValueError("Check coverage or extraction totals")
+print("Complete assessments", len(errors), "largest gap in percentage points", round(max(errors.values()),6))

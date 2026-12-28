@@ -1,0 +1,24 @@
+/* AgriSync design system 1.0.0 : print. A4, no nav or film, the address after each link, footnotes kept.
+   Link it with media="print", or alongside the other sheets: every rule here is inside @media print. */
+@media print {
+  @page { size: A4; margin: 16mm 14mm; }
+  html { scroll-padding-top: 0; }
+  body { background: #fff; color: #000; font-size: 11pt; line-height: 1.45; }
+  /* Chrome that has no use on paper. */
+  .nav, .sheet, .skip, .ag-family, .ag-film, .film, .film-ui, video, canvas,
+  .ag-wordmark, [data-print="hide"] { display: none; }
+  /* Sections that rise into view on screen must already be there. */
+  .reveal { opacity: 1; transform: none; }
+  /* The address after the link text, for web links; in-page links and the footer's own list stay clean. */
+  a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 9pt; font-weight: 400; overflow-wrap: anywhere; word-break: break-all; }
+  .ag-foot a[href^="http"]::after { content: none; }
+  /* Keep cards, charts and notes whole across the page break. */
+  .ag-tile, .ag-chart, .ag-archive, .ag-caveats, .ag-status > li, figure, tr { break-inside: avoid; }
+  h1, h2, h3 { break-after: avoid; }
+  /* Footnotes stay. */
+  .footnote, .footnotes, .fn, [id^="fn"] { display: block; }
+  .ag-foot { background: #fff; color: #000; padding: 12pt 0 0; border-top: 1px solid #000; }
+  .ag-foot .ag-k, .ag-foot-line, .ag-foot-ver, .ag-foot li a { color: #000; }
+  .ag-foot-groups { gap: 12pt 36pt; }
+  .ag-foot li a { min-height: 0; }
+}

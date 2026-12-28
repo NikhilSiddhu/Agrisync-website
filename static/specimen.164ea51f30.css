@@ -1,0 +1,11 @@
+/* The two specimens share a print plate and the paper shows through the white. */
+.ag-specimen{margin:0;position:relative;pointer-events:none}
+.ag-plate{display:block;position:relative;overflow:hidden;aspect-ratio:8/9}
+.ag-plate img{display:block;position:absolute;top:0;left:0;width:200%;height:100%;max-width:none;border:0;object-fit:fill}
+.ag-plate.brassica img{left:-100%}
+.ag-specimen figcaption{display:flex;gap:13px;align-items:center;justify-content:center;color:var(--ag-leaf);white-space:nowrap}
+.ag-specimen figcaption span{font:400 10px/1.5 var(--ag-mono);text-transform:uppercase;letter-spacing:.1em}
+.ag-specimen figcaption i{font:italic 400 clamp(19px,1.55vw,24px)/1.2 var(--ag-display);letter-spacing:.01em}
+.ag-specimen figcaption:lang(hi) span{font:400 14px/1.4 var(--ag-sans-hi);letter-spacing:0}
+.ag-home-seasons,.ag-cap-hero,.ag-plate{background-color:var(--ag-paper)}
+.ag-plate img{mix-blend-mode:multiply}

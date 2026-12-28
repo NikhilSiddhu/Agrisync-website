@@ -1,0 +1,1 @@
+(function(){var s=document.currentScript,t=s&&s.getAttribute("data-token");if(!t)return;addEventListener("load",function(){setTimeout(function(){var b=document.createElement("script");b.defer=true;b.src="https://static.cloudflareinsights.com/beacon.min.js";b.setAttribute("data-cf-beacon",JSON.stringify({token:t}));document.head.appendChild(b)},0)})})();
