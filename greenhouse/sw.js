@@ -1,4 +1,4 @@
-const CACHE = 'ag-greenhouse-da1d0219edf67f16';
+const CACHE = 'ag-greenhouse-efa0c997da9c98c9';
 const ROOT = self.registration.scope;
 const PREVIEW = false;
 const SHELL = ["assets/extras.f3c57626e0.js", "assets/language.82239e5d08.js", "assets/nav.1419ff7ff0.js", "assets/night.42573caae8.js", "assets/predict.d3c7dd2a88.js", "assets/print.6937b21f53.css", "assets/share.57e584f3f5.js", "assets/sims.649265479e.js", "assets/stepper.025ab95d5a.js", "assets/story.f53ecbbeda.js", "assets/stripes.a3d8b6554d.js", "assets/toggle.89f7f8f873.js", "data/erf_history.json", "data/global.json", "data/hapur-means.csv", "data/hapur-trends.csv", "data/hapur.json", "data/nights.csv", "data/nights.json", "data/physics_table.json", "data/story.json", "en/index.html", "index.html"];
