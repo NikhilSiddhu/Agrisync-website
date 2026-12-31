@@ -30,6 +30,7 @@ var c=navigator.connection||{},light=!!((c.effectiveType&&c.effectiveType!=="4g"
 var wantsMotion=!light,visible=true;
 var original={poster:poster.getAttribute("src"),small:small.getAttribute("srcset"),alt:poster.alt};
 function label(){
+ f.toggleAttribute("data-paused",v.paused);
  b.querySelector("span").textContent=b.getAttribute(v.paused?"data-play":"data-pause");
 }
 function stop(){v.pause();v.hidden=true;b.hidden=true;f.classList.remove("ag-film-on")}

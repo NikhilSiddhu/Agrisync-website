@@ -55,6 +55,20 @@ function historicalWeeks(rows) {
     result.textContent=row.low+'–'+row.high+' °C';
     week.setAttribute('aria-valuetext',label.textContent+' · '+result.textContent);
   }
+  // Representative weeks make it possible to explore a season using a single
+  // tap. The selected ISO week and its historic range still come from ERA5.
+  const jumps=el('nav','',hero);
+  jumps.className='gh-month-jumps';
+  jumps.setAttribute('aria-label',tr('Jump to a month','महीना चुनें'));
+  const names=tr(['Jan','Apr','Jul','Oct','Dec'],['जन','अप्रै','जुल','अक्टू','दिस']);
+  [2,15,28,41,51].forEach((n,i)=>{
+    if(n>rows.length)return;
+    const jump=button(names[i],jumps,()=>{
+      week.value=String(n);
+      select();
+    });
+    jump.setAttribute('aria-label',tr('Week ','हफ़्ता ')+n+' · '+names[i]);
+  });
   week.addEventListener('input',select);
   select();
 }

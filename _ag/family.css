@@ -66,3 +66,24 @@ body:has(.gh-main,.lab) .nav.at-top.on-paper .nav-in{background:var(--ag-paper)}
 .nav .nav-in .links a[aria-current=location]{opacity:1}
 .ag-main .ag-log-link{display:inline-flex;align-items:center;min-height:44px;gap:.9em;font-weight:550;color:var(--ag-leaf);text-decoration:none}
 .ag-main .ag-log-link:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:4px}
+
+/* Public district records use ratios, with the exact counts in the adjacent table. */
+#main .ag-well-lead{font-weight:550;font-size:clamp(18px,2vw,24px)}
+#main ul.ag-coverage{max-width:850px;margin:24px 0 32px;padding:0;list-style:none}
+#main .ag-coverage li{display:grid;grid-template-columns:minmax(10em,1fr) 2.2fr 7.2em 3.2em;align-items:center;gap:16px;padding:13px 0;margin:0;border-bottom:1px solid var(--ag-rule,#ccccbe);font-variant-numeric:tabular-nums}
+.ag-coverage :is(b,span:nth-child(3)){text-align:right}
+.ag-coverage b{color:#255842}
+.ag-well-track,.ag-well-track i{display:block;border-radius:6px;height:9px;background:#dbded3}
+.ag-well-track i{background:#41795e}
+@media(max-width:720px){
+ #main .ag-coverage li{grid-template-columns:1fr auto 3em;font-size:15px;gap:8px}
+ .ag-well-track{grid-column:1/-1;grid-row:2}
+}
+.ag-wx-jumps{display:flex;gap:10px;justify-content:space-between;margin:14px 4.8% 0}
+.ag-wx-jumps button{display:flex;flex:1;flex-wrap:wrap;align-items:baseline;gap:4px 8px;min-height:44px;padding:10px 12px;border:1px solid #ffffed73;background:#0b211bdd;border-radius:12px;color:#f8faea;cursor:pointer;font:inherit;font-size:15px}
+.ag-wx-jumps strong{font-size:18px;font-weight:550}
+.ag-wx-jumps span{margin-left:auto;color:#d9eac7;font:400 13px var(--ag-mono)}
+.ag-wx-jumps button:is(:hover,:focus-visible){outline:2px solid #e1edb6;outline-offset:2px}
+@media(max-width:810px){.ag-wx-jumps{margin:10px 0 0}}
+@media(max-width:480px){.ag-wx-jumps button{font-size:14px;padding:8px;gap:4px 6px}.ag-wx-jumps strong{font-size:16px}.ag-wx-jumps span{font-size:12px}}
+@media print{.ag-wx-jumps{display:none}}

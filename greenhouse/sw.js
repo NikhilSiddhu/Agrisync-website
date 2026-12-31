@@ -1,7 +1,7 @@
-const CACHE = 'ag-greenhouse-efa0c997da9c98c9';
+const CACHE = 'ag-greenhouse-b63f11d29c23f9e8';
 const ROOT = self.registration.scope;
 const PREVIEW = false;
-const SHELL = ["assets/extras.f3c57626e0.js", "assets/language.82239e5d08.js", "assets/nav.1419ff7ff0.js", "assets/night.42573caae8.js", "assets/predict.d3c7dd2a88.js", "assets/print.6937b21f53.css", "assets/share.57e584f3f5.js", "assets/sims.649265479e.js", "assets/stepper.025ab95d5a.js", "assets/story.f53ecbbeda.js", "assets/stripes.a3d8b6554d.js", "assets/toggle.89f7f8f873.js", "data/erf_history.json", "data/global.json", "data/hapur-means.csv", "data/hapur-trends.csv", "data/hapur.json", "data/nights.csv", "data/nights.json", "data/physics_table.json", "data/story.json", "en/index.html", "index.html"];
+const SHELL = ["assets/extras.5ec2340f29.js", "assets/language.82239e5d08.js", "assets/nav.1419ff7ff0.js", "assets/night.42573caae8.js", "assets/predict.d3c7dd2a88.js", "assets/print.6937b21f53.css", "assets/share.57e584f3f5.js", "assets/sims.649265479e.js", "assets/stepper.025ab95d5a.js", "assets/story.f53ecbbeda.js", "assets/stripes.a3d8b6554d.js", "assets/toggle.89f7f8f873.js", "data/erf_history.json", "data/global.json", "data/hapur-means.csv", "data/hapur-trends.csv", "data/hapur.json", "data/nights.csv", "data/nights.json", "data/physics_table.json", "data/story.json", "en/index.html", "index.html"];
 const KNOWN = new Set([...SHELL, ...["assets/climate.172fb5c5dc.js", "assets/column-view.32771953a7.js", "assets/daynight-view.520fd4959a.js", "assets/daynight.f1a81a4fee.js", "assets/describe.3678764868.js", "assets/fps.a805ddc60a.js", "assets/lab.b7bfc72479.js", "assets/sim.b450135e01.css", "assets/slider.684b3ef403.js", "assets/ssm.548e0f6c77.js", "assets/stage.ee1405d09e.js", "how/en/index.html", "how/index.html", "lab/en/index.html", "lab/index.html"]].map(path=>new URL(path,ROOT).href));
 self.addEventListener('install',event => {
   event.waitUntil((async()=>{

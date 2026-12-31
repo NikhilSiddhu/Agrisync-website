@@ -7,7 +7,7 @@
     const status = panel.querySelector('[data-ao-old]');
     const deadline = Date.parse(panel.querySelector('.ao-valid time').dateTime);
     const updateStatus = () => {
-      const expired = !Number.isFinite(deadline) || Date.now() >= deadline;
+      const expired = panel.dataset.aoState === 'expired' || !Number.isFinite(deadline) || Date.now() >= deadline;
       panel.dataset.aoState = expired ? 'expired' : 'current';
       status.textContent = expired ? status.dataset.aoOld : status.dataset.aoNow;
     };
@@ -74,4 +74,44 @@
   document.addEventListener('ag-refresh',init);
 })();
 
-document.querySelector(".ao-link").addEventListener("click",()=>{document.getElementById("hourly").open=true});
+(() => {
+  const panel = document.getElementById('forecast');
+  const slider = panel?.querySelector('.ao-slider');
+  if (!slider || slider.hidden) return;
+  const hourly = document.querySelector('details#hourly');
+  const jumps = panel.querySelector('.ao-jumps');
+  if (jumps) {
+    jumps.addEventListener('click', event => {
+      const button = event.target.closest('[data-ao-index]');
+      if (!button) return;
+      slider.value = button.dataset.aoIndex;
+      slider.dispatchEvent(new Event('input'));
+    });
+    jumps.hidden = false;
+  }
+  // The potato page shares the chart but links to a separate hourly page.
+  const link = panel.querySelector('a[href="#hourly"]');
+  if (!hourly || !link) return;
+  const rows = [...hourly.querySelectorAll('tbody tr')];
+  function reveal() {
+    hourly.open = true;
+    const selected = rows[slider.valueAsNumber];
+    if (selected) {
+      const region = hourly.querySelector('[role=region]');
+      region.scrollTop += selected.getBoundingClientRect().top - region.getBoundingClientRect().top
+                        - (region.clientHeight - selected.offsetHeight) / 2;
+    }
+  }
+  function mark() {
+    rows.forEach((row, i) => {
+      if (i === slider.valueAsNumber) row.setAttribute('aria-current', 'true');
+      else row.removeAttribute('aria-current');
+    });
+  }
+  mark();
+  slider.addEventListener('input', mark);
+  panel.querySelector('.ao-controls').addEventListener('click', mark);
+  link.addEventListener('click', reveal);
+  if (location.hash === '#hourly') reveal();
+  window.addEventListener('hashchange', () => { if (location.hash === '#hourly') reveal(); });
+})();

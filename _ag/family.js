@@ -45,3 +45,41 @@
   addEventListener('scroll',request,{passive:true});
   request();
 })();
+
+// Jump to the low or high in the plotted 24 hours. Use the chart's existing
+// input handling so the headline, readout, metrics and screen reader agree.
+function addWeatherJumps(){
+  const chart=document.querySelector('.wx-hero .wx-trace');
+  const range=chart?.querySelector('.wx-scrub');
+  if(!range || range.hidden || chart.querySelector('.ag-wx-jumps'))return;
+  const points=Array.from(chart.querySelectorAll('[data-hour]'),p=>p.dataset);
+  if(points.length!==24 || points.some(p=>!p.time || !Number.isFinite(Number(p.temp))))return;
+  const hi=document.documentElement.lang==='hi';
+  const group=document.createElement('div');
+  group.className='ag-wx-jumps';
+  group.role='group';
+  group.setAttribute('aria-label',hi?'24 घंटे का तापमान':'24-hour temperature range');
+  for(const [name,sign] of [[hi?'न्यूनतम':'Low',-1],[hi?'अधिकतम':'High',1]]){
+    const index=points.reduce((a,p,i)=>sign*(Number(p.temp)-Number(points[a].temp))>0?i:a,0);
+    const point=points[index];
+    const btn=document.createElement('button');
+    btn.type='button';
+    btn.setAttribute('aria-label',name+' · '+point.hour);
+    btn.append(name+' ');
+    const value=document.createElement('strong');
+    value.textContent=point.temp+'°';
+    const time=document.createElement('span');
+    time.textContent=point.time;
+    btn.append(value,time);
+    btn.addEventListener('click',()=>{
+      range.value=String(index);
+      range.dispatchEvent(new Event('input',{bubbles:true}));
+      const feedback=chart.querySelector('[data-selection]');
+      if(feedback)feedback.textContent=point.hour;
+    });
+    group.append(btn);
+  }
+  chart.append(group);
+}
+if(document.readyState==='complete')addWeatherJumps();
+else addEventListener('load',addWeatherJumps,{once:true});

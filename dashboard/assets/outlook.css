@@ -128,3 +128,22 @@
 .ag-cap-hero~.ag-outlook .ao-cursor path{stroke:#80511d}
 .ag-cap-hero~.ag-outlook .ao-cursor circle{fill:#f5ce84}
 .ag-cap-hero~.ag-outlook .ao-points{fill:var(--ag-leaf)}
+
+.ag-outlook .ao-copy .ao-kicker{flex-wrap:wrap;row-gap:5px}
+.ag-outlook .ao-expired{color:#ffdc96;font-weight:500}
+.ag-outlook[data-ao-state=current] .ao-expired{display:none}
+.ag-cap-hero~.ag-outlook .ao-expired{color:#824315}
+.ag-cap-hero~.ag-outlook .ao-extrema text{stroke-width:7px}
+.ag-outlook .ao-jumps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:14px 0 0;border-block:1px solid #b2c79a50}
+.ag-outlook .ao-jumps button{background:none;color:inherit;cursor:pointer;text-align:center;border:none;font:inherit;
+ display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1px 12px;font-size:14px;min-height:48px;padding:8px 4px}
+.ag-outlook .ao-jumps button+button{border-left:1px solid #b2c79a50}
+.ag-outlook .ao-jumps button:is(:hover,:focus-visible){background:#b2c79a22;outline-color:currentColor}
+.ag-outlook .ao-jumps strong{font-size:18px;font-weight:550;white-space:nowrap}
+.ag-outlook .ao-jumps time{font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap;text-decoration:underline;text-underline-offset:4px}
+.ag-outlook .ao-controls button{flex-shrink:0}
+@container ao-panel (max-width:480px){
+ .ag-outlook .ao-jumps button{flex-direction:column}
+ .ag-outlook .ao-jumps time{font-size:12px}
+ .ag-outlook .ao-controls{font-size:13px;text-align:center;gap:10px}
+}

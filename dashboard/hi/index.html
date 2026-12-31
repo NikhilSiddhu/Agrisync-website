@@ -5,13 +5,13 @@
 <meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com 'sha256-qOhFsq0QMV2REqNwk5hGH5bZE9SkX6gt6yeyKdYPv+U='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self' https://data.agrisync.tech https://cloudflareinsights.com; worker-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>हापुड़ · खेत का डैशबोर्ड · AgriSync</title>
-<meta name="description" content="उपग्रह से मिली हरियाली की रीडिंग और हवा के तापमान का पूर्वानुमान देखें। इस पेज पर स्टेशन की ताज़ा रीडिंग नहीं हैं।">
+<meta name="description" content="उपग्रह से मिले हरियाली के आँकड़े और तापमान के अनुमान देखें। स्टेशन की ताज़ा रीडिंग उपलब्ध नहीं हैं।">
 <link rel="canonical" href="https://agrisync.tech/dashboard/hi/">
 <link rel="alternate" hreflang="en" href="https://agrisync.tech/dashboard/">
 <link rel="alternate" hreflang="hi" href="https://agrisync.tech/dashboard/hi/">
 <meta property="og:url" content="https://agrisync.tech/dashboard/hi/">
 <meta property="og:title" content="हापुड़ · खेत का डैशबोर्ड · AgriSync">
-<meta property="og:description" content="उपग्रह से मिली हरियाली की रीडिंग और हवा के तापमान का पूर्वानुमान देखें। इस पेज पर स्टेशन की ताज़ा रीडिंग नहीं हैं।">
+<meta property="og:description" content="उपग्रह से मिले हरियाली के आँकड़े और तापमान के अनुमान देखें। स्टेशन की ताज़ा रीडिंग उपलब्ध नहीं हैं।">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AgriSync">
 <style>/* AgriSync design system 1.0.0 : tokens (design-system-spec section 3).
@@ -843,11 +843,11 @@ main .ag-state[data-state="offline"] { text-transform:none; letter-spacing:0; }
 @media print{.dst-control,.ds-trends p{display:none}}
 </style>
 <link rel="stylesheet" href="/dashboard/ds/v1/print.css" media="print">
-<link rel="stylesheet" href="/dashboard/assets/sky.css">
-<script defer src="/dashboard/assets/sky.js"></script>
-<link rel="stylesheet" href="/dashboard/assets/outlook.css">
-<script defer src="/dashboard/assets/outlook.js"></script>
-<link rel="icon" href="/_ag/mark.svg?v=5c15fb5d4d31" type="image/svg+xml"><link rel="stylesheet" href="/_ag/fonts/faces.css?v=5fb2a70dbf36"><link rel="stylesheet" href="/_ag/family.css?v=6330602f4dfd"><script defer src="/_ag/family.js?v=977a6d81263d"></script></head>
+<link rel="stylesheet" href="/dashboard/assets/sky.css?v=f8a35ab81959">
+<script defer src="/dashboard/assets/sky.js?v=edc37daa72e9"></script>
+<link rel="stylesheet" href="/dashboard/assets/outlook.css?v=5ebf7d7d0e3c">
+<script defer src="/dashboard/assets/outlook.js?v=a593974c7735"></script>
+<link rel="icon" href="/_ag/mark.svg?v=5c15fb5d4d31" type="image/svg+xml"><link rel="stylesheet" href="/_ag/fonts/faces.css?v=5fb2a70dbf36"><link rel="stylesheet" href="/_ag/family.css?v=b812de38b5aa"><script defer src="/_ag/family.js?v=aefbad47d7ea"></script></head>
 <body id="ag-page-start">
 <a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
 <script>document.documentElement.classList.add("js")</script>
@@ -925,9 +925,23 @@ main .ag-state[data-state="offline"] { text-transform:none; letter-spacing:0; }
 <div class="ds-heading" id="now">
 <p class="ds-key">खेत का स्टेशन · हापुड़</p>
 <h1 id="now-h">खेत की <em>झलक।</em></h1>
-<p class="ag-lede">उपग्रह से मिली हरियाली की रीडिंग और हवा के तापमान का पूर्वानुमान देखें। इस पेज पर स्टेशन की ताज़ा रीडिंग नहीं हैं।</p>
-<a class="ds-explore" href="#satellite">उपग्रह के आँकड़े <span aria-hidden="true">↓</span></a>
-<a class="ds-diary" href="#forecast">मौसम <span aria-hidden="true">↓</span></a>
+<p class="ag-lede">उपग्रह से मिले हरियाली के आँकड़े और तापमान के अनुमान देखें। स्टेशन की ताज़ा रीडिंग उपलब्ध नहीं हैं।</p>
+
+<div class="ds-index">
+  <a href="#satellite">
+    <span>हरियाली · NDVI
+      <strong>0.452</strong>
+      <time datetime="2026-12-21T11:11:02+05:30">21 दिसंबर 2026 · 11:11 IST</time>
+    </span><svg viewBox="0 0 120 36" aria-hidden="true"><circle cx="3.0" cy="32" r="1.2" fill="none" stroke="currentColor" opacity=".55"/><circle cx="4.5" cy="32" r="1.2" fill="none" stroke="currentColor" opacity=".55"/><circle cx="6.8" cy="32" r="1.2" fill="none" stroke="currentColor" opacity=".55"/><circle cx="10.6" cy="32" r="1.2" fill="none" stroke="currentColor" opacity=".55"/><circle cx="14.4" cy="32" r="1.2" fill="none" stroke="currentColor" opacity=".55"/><circle cx="18.2" cy="20.2" r="1.9" fill="currentColor"/><circle cx="19.7" cy="32" r="1.2" fill="none" stroke="currentColor" opacity=".55"/><circle cx="22.0" cy="32" r="1.2" fill="none" stroke="currentColor" opacity=".55"/><circle cx="25.8" cy="32" r="1.2" fill="none" stroke="currentColor" opacity=".55"/><circle cx="29.6" cy="32" r="1.2" fill="none" stroke="currentColor" opacity=".55"/><circle cx="33.4" cy="19.3" r="1.9" fill="currentColor"/><circle cx="34.9" cy="18.8" r="1.9" fill="currentColor"/><circle cx="37.2" cy="32" r="1.2" fill="none" stroke="currentColor" opacity=".55"/><circle cx="41.0" cy="16.9" r="1.9" fill="currentColor"/><circle cx="44.8" cy="32" r="1.2" fill="none" stroke="currentColor" opacity=".55"/><circle cx="48.6" cy="6.5" r="1.9" fill="currentColor"/><circle cx="50.1" cy="8.0" r="1.9" fill="currentColor"/><circle cx="52.4" cy="8.3" r="1.9" fill="currentColor"/><circle cx="56.2" cy="10.6" r="1.9" fill="currentColor"/><circle cx="60.0" cy="32" r="1.2" fill="none" stroke="currentColor" opacity=".55"/><circle cx="63.8" cy="4.0" r="1.9" fill="currentColor"/><circle cx="65.3" cy="4.9" r="1.9" fill="currentColor"/><circle cx="67.6" cy="6.5" r="1.9" fill="currentColor"/><circle cx="71.4" cy="32" r="1.2" fill="none" stroke="currentColor" opacity=".55"/><circle cx="75.2" cy="8.2" r="1.9" fill="currentColor"/><circle cx="79.0" cy="15.7" r="1.9" fill="currentColor"/><circle cx="80.5" cy="12.9" r="1.9" fill="currentColor"/><circle cx="82.8" cy="32" r="1.2" fill="none" stroke="currentColor" opacity=".55"/><circle cx="90.4" cy="26.0" r="1.9" fill="currentColor"/><circle cx="94.2" cy="25.8" r="1.9" fill="currentColor"/><circle cx="95.7" cy="32" r="1.2" fill="none" stroke="currentColor" opacity=".55"/><circle cx="98.0" cy="25.9" r="1.9" fill="currentColor"/><circle cx="101.8" cy="25.9" r="1.9" fill="currentColor"/><circle cx="105.6" cy="21.1" r="1.9" fill="currentColor"/><circle cx="109.4" cy="19.2" r="1.9" fill="currentColor"/><circle cx="110.9" cy="15.4" r="1.9" fill="currentColor"/><circle cx="113.2" cy="32" r="1.2" fill="none" stroke="currentColor" opacity=".55"/><circle cx="117.0" cy="32" r="1.2" fill="none" stroke="currentColor" opacity=".55"/></svg><span aria-hidden="true">↓</span>
+  </a>
+  <a href="#forecast">
+    <span>24 घंटे का अनुमान<span class="ds-expired"> · अवधि समाप्त</span>
+      <strong>8.9–17.8 °C</strong>
+      <time datetime="2026-12-31T12:18:47+05:30">जारी 31 दिसंबर 2026 · 12:18 IST</time>
+    </span><svg viewBox="0 0 120 36" aria-hidden="true"><path d="M3.0 5.9V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M8.0 4.6V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M12.9 4.0V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M17.9 4.7V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M22.8 6.4V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M27.8 9.4V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M32.7 11.1V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M37.7 13.4V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M42.7 15.4V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M47.6 17.4V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M52.6 19.2V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M57.5 20.5V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M62.5 22.2V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M67.4 23.5V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M72.4 24.8V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M77.3 25.6V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M82.3 26.0V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M87.3 25.9V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M92.2 25.0V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M97.2 23.4V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M102.1 19.5V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M107.1 14.1V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M112.0 9.2V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M117.0 5.2V32" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span aria-hidden="true">↓</span>
+  </a>
+</div>
+
 </div>
 <figure class="ds-station">
 <div class="ds-sheet">
@@ -995,7 +1009,7 @@ main .ag-state[data-state="offline"] { text-transform:none; letter-spacing:0; }
         <button type="button" data-sky-mode="vh" aria-pressed="false"> VH</button>
       </div>
       <label class="sky-track" hidden>कक्षा
-        <select><option value="63">63 · दक्षिणगामी</option><option value="27">27 · उत्तरगामी</option><option value="136">136 · दक्षिणगामी</option><option value="129">129 · उत्तरगामी</option></select>
+        <select><option value="136">136 · दक्षिणगामी</option><option value="129">129 · उत्तरगामी</option><option value="63">63 · दक्षिणगामी</option><option value="27">27 · उत्तरगामी</option></select>
       </label>
     </div>
     <div class="sky-display">
@@ -1016,15 +1030,15 @@ main .ag-state[data-state="offline"] { text-transform:none; letter-spacing:0; }
     </div>
     <div class="sky-legend">
       <p data-sky-note>हरियाली के लिए NDVI को पढ़ें। खाली निशान का मतलब है कि पर्याप्त पिक्सेल नहीं मिले।</p>
-      <p>संग्रहीत डेटा · 28 दिसंबर 2026 · 03:14 IST</p>
+      <p>संग्रहीत डेटा · 31 दिसंबर 2026 · 12:38 IST</p>
     </div>
   </div>
   <div class="sky-summary">
     <div><h3>हरियाली <span>Sentinel-2</span></h3>
-      <p>37 में से 21 गुज़र में हरियाली मापी जा सकी। 24 दिसंबर 2026 को पर्याप्त मान्य पिक्सेल नहीं मिले।</p>
+      <p>38 में से 21 गुज़र में हरियाली मापी जा सकी। 29 दिसंबर 2026 को पर्याप्त मान्य पिक्सेल नहीं मिले।</p>
     </div>
     <div><h3>रडार <span>Sentinel-1</span></h3>
-      <p>4 कक्षाओं से 43 गुज़र। 25 दिसंबर 2026 को सबसे हाल का RVI 1.058 था। एक ही कक्षा के आँकड़ों की तुलना करें।</p>
+      <p>4 कक्षाओं से 45 गुज़र। 30 दिसंबर 2026 को सबसे हाल का RVI 0.444 था। एक ही कक्षा के आँकड़ों की तुलना करें।</p>
     </div>
   </div>
   <details class="ag-history sky-table">
@@ -1034,7 +1048,9 @@ main .ag-state[data-state="offline"] { text-transform:none; letter-spacing:0; }
         <caption>Sentinel-2 · गुज़र के समय · IST</caption>
         <thead><tr><th scope="col">दिन और समय</th><th scope="col">मान्य पिक्सेल</th>
 <th scope="col">NDVI</th></tr></thead>
-        <tbody>          <tr><th scope="row"><time datetime="2026-12-24T11:11:05+05:30" data-month="दिसंबर">24 दिसंबर 2026 · 11:11</time></th><td>0/9</td>
+        <tbody>          <tr><th scope="row"><time datetime="2026-12-29T11:11:04+05:30" data-month="दिसंबर">29 दिसंबर 2026 · 11:11</time></th><td>0/9</td>
+<td data-ndvi>—</td></tr>
+          <tr><th scope="row"><time datetime="2026-12-24T11:11:05+05:30" data-month="दिसंबर">24 दिसंबर 2026 · 11:11</time></th><td>0/9</td>
 <td data-ndvi>—</td></tr>
           <tr><th scope="row"><time datetime="2026-12-21T11:11:02+05:30" data-month="दिसंबर">21 दिसंबर 2026 · 11:11</time></th><td>9/9</td>
 <td data-ndvi>0.452</td></tr>
@@ -1114,7 +1130,11 @@ main .ag-state[data-state="offline"] { text-transform:none; letter-spacing:0; }
         <caption>Sentinel-1 · गुज़र के समय · IST</caption>
         <thead><tr><th scope="col">दिन और समय</th><th scope="col">मान्य पिक्सेल</th>
 <th scope="col">कक्षा</th><th scope="col">RVI</th><th scope="col">VV · dB</th><th scope="col">VH · dB</th></tr></thead>
-        <tbody>          <tr><th scope="row"><time datetime="2026-12-25T06:13:40+05:30" data-month="दिसंबर">25 दिसंबर 2026 · 06:13</time></th><td>9/9</td>
+        <tbody>          <tr><th scope="row"><time datetime="2026-12-30T06:21:45+05:30" data-month="दिसंबर">30 दिसंबर 2026 · 06:21</time></th><td>9/9</td>
+<td data-orbit="136">136 ↓</td><td data-rvi>0.444</td><td data-vv>-6.36</td><td data-vh>-15.40</td></tr>
+          <tr><th scope="row"><time datetime="2026-12-29T18:16:36+05:30" data-month="दिसंबर">29 दिसंबर 2026 · 18:16</time></th><td>9/9</td>
+<td data-orbit="129">129 ↑</td><td data-rvi>0.441</td><td data-vv>-5.24</td><td data-vh>-14.30</td></tr>
+          <tr><th scope="row"><time datetime="2026-12-25T06:13:40+05:30" data-month="दिसंबर">25 दिसंबर 2026 · 06:13</time></th><td>9/9</td>
 <td data-orbit="63">63 ↓</td><td data-rvi>1.058</td><td data-vv>-10.78</td><td data-vh>-15.22</td></tr>
           <tr><th scope="row"><time datetime="2026-12-22T18:24:52+05:30" data-month="दिसंबर">22 दिसंबर 2026 · 18:24</time></th><td>9/9</td>
 <td data-orbit="27">27 ↑</td><td data-rvi>0.639</td><td data-vv>-11.80</td><td data-vh>-19.01</td></tr>
@@ -1209,27 +1229,37 @@ main .ag-state[data-state="offline"] { text-transform:none; letter-spacing:0; }
 <section id="forecast" class="ag-outlook" lang="hi" data-ao-state="current" aria-labelledby="weather-h">
 <div class="ao-stage">
   <div class="ao-copy">
-    <p class="ao-kicker">सार्वजनिक पूर्वानुमान · 24 घंटे</p>
+    <p class="ao-kicker">सार्वजनिक पूर्वानुमान · 24 घंटे<span class="ao-expired">अवधि समाप्त</span></p>
     <h2 class="ao-title" id="weather-h">हापुड़ का <em>मौसम।</em></h2>
     <p class="ao-basis">2 मीटर पर मॉडल का अनुमान। खेत की रीडिंग और स्थानीय सटीकता का आकलन उपलब्ध नहीं हैं।</p>
     <div class="ao-selection" aria-live="polite" aria-atomic="true">
-      <span class="ao-number"><span data-ao-value>18.4</span><small> °C</small></span>
-      <span class="ao-meta"><span data-ao-slot>28/12 · 10:30 IST</span>
-      <span data-ao-models>15 मॉडल</span></span>
+      <span class="ao-number"><span data-ao-value>17.1</span><small> °C</small></span>
+      <span class="ao-meta"><span data-ao-slot>31/12 · 12:30 IST</span>
+      <span data-ao-models>4 मॉडल</span></span>
     </div>
   </div>
   <figure class="ao-chart">
-    <figcaption>हर घंटे हवा का तापमान · °C <span>28/12 – 29/12 IST</span></figcaption>
+    <figcaption>हर घंटे हवा का तापमान · °C <span>31/12 – 01/01 IST</span></figcaption>
     <div class="ao-plot">
-      <svg class="ao-curve" viewBox="0 0 660 254" role="img" aria-label="हर घंटे हवा का तापमान. न्यूनतम 12.9 °C. अधिकतम 20.3 °C.">
-    <g class="ao-grid"><path d="M44.0 40V207"/><text x="44.0" y="237">10:30</text><path d="M193.2 40V207"/><text x="193.2" y="237">16:30</text><path d="M342.4 40V207"/><text x="342.4" y="237">22:30</text><path d="M491.7 40V207"/><text x="491.7" y="237">04:30</text><path d="M616.0 40V207"/><text x="616.0" y="237">09:30</text></g>
-    <g class="ao-bars"><path d="M44.0 75.5V204"/><path d="M68.9 66.5V204"/><path d="M93.7 59.4V204"/><path d="M118.6 53.3V204"/><path d="M143.5 51.0V204"/><path d="M168.3 53.5V204"/><path d="M193.2 60.3V204"/><path d="M218.1 72.9V204"/><path d="M243.0 83.5V204"/><path d="M267.8 91.8V204"/><path d="M292.7 100.1V204"/><path d="M317.6 107.4V204"/><path d="M342.4 113.3V204"/><path d="M367.3 119.6V204"/><path d="M392.2 125.9V204"/><path d="M417.0 131.1V204"/><path d="M441.9 137.3V204"/><path d="M466.8 142.6V204"/><path d="M491.7 146.3V204"/><path d="M516.5 148.2V204"/><path d="M541.4 149.0V204"/><path d="M566.3 148.7V204"/><path d="M591.1 142.8V204"/><path d="M616.0 131.2V204"/></g>
-    <polyline points="44.0,75.5 68.9,66.5 93.7,59.4 118.6,53.3 143.5,51.0 168.3,53.5 193.2,60.3 218.1,72.9 243.0,83.5 267.8,91.8 292.7,100.1 317.6,107.4 342.4,113.3 367.3,119.6 392.2,125.9 417.0,131.1 441.9,137.3 466.8,142.6 491.7,146.3 516.5,148.2 541.4,149.0 566.3,148.7 591.1,142.8 616.0,131.2" fill="none" stroke="#d9eeb3" stroke-width="3" stroke-linejoin="round"/>
-    <g class="ao-points"><circle cx="44.0" cy="75.5" r="2.75" data-ao-temp="18.4" data-ao-date="28/12 · 10:30 IST" data-ao-count="15 मॉडल"/><circle cx="68.9" cy="66.5" r="2.75" data-ao-temp="19.1" data-ao-date="28/12 · 11:30 IST" data-ao-count="15 मॉडल"/><circle cx="93.7" cy="59.4" r="2.75" data-ao-temp="19.6" data-ao-date="28/12 · 12:30 IST" data-ao-count="15 मॉडल"/><circle cx="118.6" cy="53.3" r="2.75" data-ao-temp="20.1" data-ao-date="28/12 · 13:30 IST" data-ao-count="15 मॉडल"/><circle cx="143.5" cy="51.0" r="2.75" data-ao-temp="20.3" data-ao-date="28/12 · 14:30 IST" data-ao-count="15 मॉडल"/><circle cx="168.3" cy="53.5" r="2.75" data-ao-temp="20.1" data-ao-date="28/12 · 15:30 IST" data-ao-count="15 मॉडल"/><circle cx="193.2" cy="60.3" r="2.75" data-ao-temp="19.6" data-ao-date="28/12 · 16:30 IST" data-ao-count="15 मॉडल"/><circle cx="218.1" cy="72.9" r="2.75" data-ao-temp="18.6" data-ao-date="28/12 · 17:30 IST" data-ao-count="15 मॉडल"/><circle cx="243.0" cy="83.5" r="2.75" data-ao-temp="17.8" data-ao-date="28/12 · 18:30 IST" data-ao-count="15 मॉडल"/><circle cx="267.8" cy="91.8" r="2.75" data-ao-temp="17.2" data-ao-date="28/12 · 19:30 IST" data-ao-count="15 मॉडल"/><circle cx="292.7" cy="100.1" r="2.75" data-ao-temp="16.6" data-ao-date="28/12 · 20:30 IST" data-ao-count="15 मॉडल"/><circle cx="317.6" cy="107.4" r="2.75" data-ao-temp="16.0" data-ao-date="28/12 · 21:30 IST" data-ao-count="15 मॉडल"/><circle cx="342.4" cy="113.3" r="2.75" data-ao-temp="15.6" data-ao-date="28/12 · 22:30 IST" data-ao-count="15 मॉडल"/><circle cx="367.3" cy="119.6" r="2.75" data-ao-temp="15.1" data-ao-date="28/12 · 23:30 IST" data-ao-count="15 मॉडल"/><circle cx="392.2" cy="125.9" r="2.75" data-ao-temp="14.6" data-ao-date="29/12 · 00:30 IST" data-ao-count="15 मॉडल"/><circle cx="417.0" cy="131.1" r="2.75" data-ao-temp="14.2" data-ao-date="29/12 · 01:30 IST" data-ao-count="15 मॉडल"/><circle cx="441.9" cy="137.3" r="2.75" data-ao-temp="13.8" data-ao-date="29/12 · 02:30 IST" data-ao-count="15 मॉडल"/><circle cx="466.8" cy="142.6" r="2.75" data-ao-temp="13.4" data-ao-date="29/12 · 03:30 IST" data-ao-count="15 मॉडल"/><circle cx="491.7" cy="146.3" r="2.75" data-ao-temp="13.1" data-ao-date="29/12 · 04:30 IST" data-ao-count="15 मॉडल"/><circle cx="516.5" cy="148.2" r="2.75" data-ao-temp="12.9" data-ao-date="29/12 · 05:30 IST" data-ao-count="15 मॉडल"/><circle cx="541.4" cy="149.0" r="2.75" data-ao-temp="12.9" data-ao-date="29/12 · 06:30 IST" data-ao-count="15 मॉडल"/><circle cx="566.3" cy="148.7" r="2.75" data-ao-temp="12.9" data-ao-date="29/12 · 07:30 IST" data-ao-count="15 मॉडल"/><circle cx="591.1" cy="142.8" r="2.75" data-ao-temp="13.4" data-ao-date="29/12 · 08:30 IST" data-ao-count="15 मॉडल"/><circle cx="616.0" cy="131.2" r="2.75" data-ao-temp="14.2" data-ao-date="29/12 · 09:30 IST" data-ao-count="15 मॉडल"/></g>
-    <g class="ao-extrema"><circle cx="143.5" cy="51.0" r="6.5"/><text x="143.5" y="33.0">20.3°</text><circle cx="541.4" cy="149.0" r="6.5"/><text x="541.4" y="196.0">12.9°</text></g>
+      <svg class="ao-curve" viewBox="0 0 660 254" role="img" aria-label="हर घंटे हवा का तापमान. न्यूनतम 8.9 °C. अधिकतम 17.8 °C.">
+    <g class="ao-grid"><path d="M44.0 40V207"/><text x="44.0" y="237">12:30</text><path d="M193.2 40V207"/><text x="193.2" y="237">18:30</text><path d="M342.4 40V207"/><text x="342.4" y="237">00:30</text><path d="M491.7 40V207"/><text x="491.7" y="237">06:30</text><path d="M616.0 40V207"/><text x="616.0" y="237">11:30</text></g>
+    <g class="ao-bars"><path d="M44.0 59.3V204"/><path d="M68.9 53.9V204"/><path d="M93.7 51.0V204"/><path d="M118.6 54.1V204"/><path d="M143.5 61.8V204"/><path d="M168.3 75.3V204"/><path d="M193.2 82.6V204"/><path d="M218.1 92.8V204"/><path d="M243.0 101.6V204"/><path d="M267.8 110.6V204"/><path d="M292.7 118.8V204"/><path d="M317.6 124.6V204"/><path d="M342.4 132.0V204"/><path d="M367.3 137.7V204"/><path d="M392.2 143.5V204"/><path d="M417.0 147.0V204"/><path d="M441.9 149.0V204"/><path d="M466.8 148.5V204"/><path d="M491.7 144.6V204"/><path d="M516.5 137.5V204"/><path d="M541.4 119.9V204"/><path d="M566.3 96.0V204"/><path d="M591.1 74.4V204"/><path d="M616.0 56.3V204"/></g>
+    <polyline points="44.0,59.3 68.9,53.9 93.7,51.0 118.6,54.1 143.5,61.8 168.3,75.3 193.2,82.6 218.1,92.8 243.0,101.6 267.8,110.6 292.7,118.8 317.6,124.6 342.4,132.0 367.3,137.7 392.2,143.5 417.0,147.0 441.9,149.0 466.8,148.5 491.7,144.6 516.5,137.5 541.4,119.9 566.3,96.0 591.1,74.4 616.0,56.3" fill="none" stroke="#d9eeb3" stroke-width="3" stroke-linejoin="round"/>
+    <g class="ao-points"><circle cx="44.0" cy="59.3" r="2.75" data-ao-temp="17.1" data-ao-date="31/12 · 12:30 IST" data-ao-count="4 मॉडल"/><circle cx="68.9" cy="53.9" r="2.75" data-ao-temp="17.6" data-ao-date="31/12 · 13:30 IST" data-ao-count="4 मॉडल"/><circle cx="93.7" cy="51.0" r="2.75" data-ao-temp="17.8" data-ao-date="31/12 · 14:30 IST" data-ao-count="4 मॉडल"/><circle cx="118.6" cy="54.1" r="2.75" data-ao-temp="17.6" data-ao-date="31/12 · 15:30 IST" data-ao-count="4 मॉडल"/><circle cx="143.5" cy="61.8" r="2.75" data-ao-temp="16.9" data-ao-date="31/12 · 16:30 IST" data-ao-count="4 मॉडल"/><circle cx="168.3" cy="75.3" r="2.75" data-ao-temp="15.6" data-ao-date="31/12 · 17:30 IST" data-ao-count="4 मॉडल"/><circle cx="193.2" cy="82.6" r="2.75" data-ao-temp="14.9" data-ao-date="31/12 · 18:30 IST" data-ao-count="4 मॉडल"/><circle cx="218.1" cy="92.8" r="2.75" data-ao-temp="14.0" data-ao-date="31/12 · 19:30 IST" data-ao-count="4 मॉडल"/><circle cx="243.0" cy="101.6" r="2.75" data-ao-temp="13.2" data-ao-date="31/12 · 20:30 IST" data-ao-count="4 मॉडल"/><circle cx="267.8" cy="110.6" r="2.75" data-ao-temp="12.4" data-ao-date="31/12 · 21:30 IST" data-ao-count="4 मॉडल"/><circle cx="292.7" cy="118.8" r="2.75" data-ao-temp="11.7" data-ao-date="31/12 · 22:30 IST" data-ao-count="4 मॉडल"/><circle cx="317.6" cy="124.6" r="2.75" data-ao-temp="11.1" data-ao-date="31/12 · 23:30 IST" data-ao-count="4 मॉडल"/><circle cx="342.4" cy="132.0" r="2.75" data-ao-temp="10.4" data-ao-date="01/01 · 00:30 IST" data-ao-count="4 मॉडल"/><circle cx="367.3" cy="137.7" r="2.75" data-ao-temp="9.9" data-ao-date="01/01 · 01:30 IST" data-ao-count="4 मॉडल"/><circle cx="392.2" cy="143.5" r="2.75" data-ao-temp="9.4" data-ao-date="01/01 · 02:30 IST" data-ao-count="4 मॉडल"/><circle cx="417.0" cy="147.0" r="2.75" data-ao-temp="9.1" data-ao-date="01/01 · 03:30 IST" data-ao-count="4 मॉडल"/><circle cx="441.9" cy="149.0" r="2.75" data-ao-temp="8.9" data-ao-date="01/01 · 04:30 IST" data-ao-count="4 मॉडल"/><circle cx="466.8" cy="148.5" r="2.75" data-ao-temp="8.9" data-ao-date="01/01 · 05:30 IST" data-ao-count="4 मॉडल"/><circle cx="491.7" cy="144.6" r="2.75" data-ao-temp="9.3" data-ao-date="01/01 · 06:30 IST" data-ao-count="4 मॉडल"/><circle cx="516.5" cy="137.5" r="2.75" data-ao-temp="9.9" data-ao-date="01/01 · 07:30 IST" data-ao-count="4 मॉडल"/><circle cx="541.4" cy="119.9" r="2.75" data-ao-temp="11.6" data-ao-date="01/01 · 08:30 IST" data-ao-count="4 मॉडल"/><circle cx="566.3" cy="96.0" r="2.75" data-ao-temp="13.7" data-ao-date="01/01 · 09:30 IST" data-ao-count="4 मॉडल"/><circle cx="591.1" cy="74.4" r="2.75" data-ao-temp="15.7" data-ao-date="01/01 · 10:30 IST" data-ao-count="4 मॉडल"/><circle cx="616.0" cy="56.3" r="2.75" data-ao-temp="17.4" data-ao-date="01/01 · 11:30 IST" data-ao-count="4 मॉडल"/></g>
+    <g class="ao-extrema"><circle cx="93.7" cy="51.0" r="6.5"/><text x="93.7" y="33.0">17.8°</text><circle cx="441.9" cy="149.0" r="6.5"/><text x="441.9" y="196.0">8.9°</text></g>
     <g class="ao-cursor" aria-hidden="true"><path d="M0 0V204"/><circle r="10"/></g>
     </svg>
       <input class="ao-slider" hidden type="range" min="0" max="23" value="0" step="1" aria-label="अनुमान का घंटा चुनें">
+    </div>
+    <div class="ao-jumps" hidden>
+      <button type="button" data-ao-index="16">
+        <span>न्यूनतम <strong>8.9°</strong></span>
+        <time datetime="2027-01-01T04:30:00+05:30">01/01 · 04:30</time>
+      </button>
+      <button type="button" data-ao-index="2">
+        <span>अधिकतम <strong>17.8°</strong></span>
+        <time datetime="2026-12-31T14:30:00+05:30">31/12 · 14:30</time>
+      </button>
     </div>
     <div class="ao-controls" hidden>
       <button type="button" data-by="-1" aria-label="पिछला घंटा">←</button>
@@ -1239,9 +1269,9 @@ main .ag-state[data-state="offline"] { text-transform:none; letter-spacing:0; }
   </figure>
 </div>
 <div class="ao-bottom"><div class="ao-details">
-  <p>जारी <time datetime="2026-12-28T10:18:09+05:30">28/12/2026 · 10:18 IST</time></p>
+  <p>जारी <time datetime="2026-12-31T12:18:47+05:30">31/12/2026 · 12:18 IST</time></p>
   <p class="ao-valid"><span data-ao-now="मान्य" data-ao-old="अवधि समाप्त">मान्य</span>
-    <time datetime="2026-12-28T13:18:09+05:30">28/12/2026 · 13:18 IST</time></p>
+    <time datetime="2026-12-31T15:18:47+05:30">31/12/2026 · 15:18 IST</time></p>
   <p class="ao-source">मौसम के आँकड़े Open-Meteo.com से · CC BY 4.0</p>
 </div>
   <a class="ao-link" href="#hourly">हर घंटे का अनुमान <span aria-hidden="true">↓</span></a>
@@ -1250,57 +1280,57 @@ main .ag-state[data-state="offline"] { text-transform:none; letter-spacing:0; }
 <details id="hourly" class="ag-history">
   <summary id="hourly-h">हर घंटे का तापमान देखें</summary>
   <div tabindex="0" role="region" aria-labelledby="hourly-h"><table>
-    <caption>हर घंटे हवा का तापमान · 2026 · IST</caption>
+    <caption>हर घंटे हवा का तापमान · 2026–2027 · IST</caption>
     <thead><tr><th scope="col">दिन और समय</th>
       <th scope="col">°C</th><th scope="col">मॉडल</th></tr></thead>
-    <tbody>      <tr><th scope="row"><time datetime="2026-12-28T10:30:00+05:30">28/12 · 10:30</time></th>
-      <td>18.4</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-28T11:30:00+05:30">28/12 · 11:30</time></th>
-      <td>19.1</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-28T12:30:00+05:30">28/12 · 12:30</time></th>
-      <td>19.6</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-28T13:30:00+05:30">28/12 · 13:30</time></th>
-      <td>20.1</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-28T14:30:00+05:30">28/12 · 14:30</time></th>
-      <td>20.3</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-28T15:30:00+05:30">28/12 · 15:30</time></th>
-      <td>20.1</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-28T16:30:00+05:30">28/12 · 16:30</time></th>
-      <td>19.6</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-28T17:30:00+05:30">28/12 · 17:30</time></th>
-      <td>18.6</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-28T18:30:00+05:30">28/12 · 18:30</time></th>
-      <td>17.8</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-28T19:30:00+05:30">28/12 · 19:30</time></th>
-      <td>17.2</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-28T20:30:00+05:30">28/12 · 20:30</time></th>
-      <td>16.6</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-28T21:30:00+05:30">28/12 · 21:30</time></th>
-      <td>16.0</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-28T22:30:00+05:30">28/12 · 22:30</time></th>
-      <td>15.6</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-28T23:30:00+05:30">28/12 · 23:30</time></th>
-      <td>15.1</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-29T00:30:00+05:30">29/12 · 00:30</time></th>
-      <td>14.6</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-29T01:30:00+05:30">29/12 · 01:30</time></th>
-      <td>14.2</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-29T02:30:00+05:30">29/12 · 02:30</time></th>
-      <td>13.8</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-29T03:30:00+05:30">29/12 · 03:30</time></th>
-      <td>13.4</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-29T04:30:00+05:30">29/12 · 04:30</time></th>
-      <td>13.1</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-29T05:30:00+05:30">29/12 · 05:30</time></th>
-      <td>12.9</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-29T06:30:00+05:30">29/12 · 06:30</time></th>
-      <td>12.9</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-29T07:30:00+05:30">29/12 · 07:30</time></th>
-      <td>12.9</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-29T08:30:00+05:30">29/12 · 08:30</time></th>
-      <td>13.4</td><td>15</td></tr>
-      <tr><th scope="row"><time datetime="2026-12-29T09:30:00+05:30">29/12 · 09:30</time></th>
-      <td>14.2</td><td>15</td></tr>
+    <tbody>      <tr><th scope="row"><time datetime="2026-12-31T12:30:00+05:30">31/12/2026 · 12:30</time></th>
+      <td>17.1</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2026-12-31T13:30:00+05:30">31/12/2026 · 13:30</time></th>
+      <td>17.6</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2026-12-31T14:30:00+05:30">31/12/2026 · 14:30</time></th>
+      <td>17.8</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2026-12-31T15:30:00+05:30">31/12/2026 · 15:30</time></th>
+      <td>17.6</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2026-12-31T16:30:00+05:30">31/12/2026 · 16:30</time></th>
+      <td>16.9</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2026-12-31T17:30:00+05:30">31/12/2026 · 17:30</time></th>
+      <td>15.6</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2026-12-31T18:30:00+05:30">31/12/2026 · 18:30</time></th>
+      <td>14.9</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2026-12-31T19:30:00+05:30">31/12/2026 · 19:30</time></th>
+      <td>14.0</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2026-12-31T20:30:00+05:30">31/12/2026 · 20:30</time></th>
+      <td>13.2</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2026-12-31T21:30:00+05:30">31/12/2026 · 21:30</time></th>
+      <td>12.4</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2026-12-31T22:30:00+05:30">31/12/2026 · 22:30</time></th>
+      <td>11.7</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2026-12-31T23:30:00+05:30">31/12/2026 · 23:30</time></th>
+      <td>11.1</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2027-01-01T00:30:00+05:30">01/01/2027 · 00:30</time></th>
+      <td>10.4</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2027-01-01T01:30:00+05:30">01/01/2027 · 01:30</time></th>
+      <td>9.9</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2027-01-01T02:30:00+05:30">01/01/2027 · 02:30</time></th>
+      <td>9.4</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2027-01-01T03:30:00+05:30">01/01/2027 · 03:30</time></th>
+      <td>9.1</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2027-01-01T04:30:00+05:30">01/01/2027 · 04:30</time></th>
+      <td>8.9</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2027-01-01T05:30:00+05:30">01/01/2027 · 05:30</time></th>
+      <td>8.9</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2027-01-01T06:30:00+05:30">01/01/2027 · 06:30</time></th>
+      <td>9.3</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2027-01-01T07:30:00+05:30">01/01/2027 · 07:30</time></th>
+      <td>9.9</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2027-01-01T08:30:00+05:30">01/01/2027 · 08:30</time></th>
+      <td>11.6</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2027-01-01T09:30:00+05:30">01/01/2027 · 09:30</time></th>
+      <td>13.7</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2027-01-01T10:30:00+05:30">01/01/2027 · 10:30</time></th>
+      <td>15.7</td><td>4</td></tr>
+      <tr><th scope="row"><time datetime="2027-01-01T11:30:00+05:30">01/01/2027 · 11:30</time></th>
+      <td>17.4</td><td>4</td></tr>
 </tbody>
   </table></div>
 </details>
